@@ -40,7 +40,7 @@ class SiteSettings extends Page implements HasForms
     /** Every key this page edits (its form's field names). */
     private const KEYS = [
         'site_name', 'site_title', 'site_description', 'site_keywords', 'site_url', 'default_og_image', 'favicon', 'apple_touch_icon',
-        'company_email', 'company_phone', 'company_address', 'company_hours', 'footer_tagline', 'availability_label',
+        'company_email', 'company_phone', 'company_address', 'company_hours', 'footer_tagline', 'availability_label', 'call_button', 'call_button_label',
         'social_instagram', 'social_behance', 'social_linkedin', 'social_dribbble', 'social_x', 'social_facebook',
         'google_analytics_id', 'google_tag_manager_id', 'meta_pixel_id', 'google_site_verification',
         'smtp_host', 'smtp_port', 'smtp_username', 'smtp_password', 'smtp_encryption',
@@ -59,6 +59,8 @@ class SiteSettings extends Page implements HasForms
         $values['smtp_password'] = null;
         // Clip sound is on unless it has been switched off.
         $values['greeting_sound'] = Setting::get('greeting_sound', true);
+        // The call button is on unless it has been switched off.
+        $values['call_button'] = Setting::get('call_button', true);
         $this->form->fill($values);
     }
 
@@ -103,6 +105,11 @@ class SiteSettings extends Page implements HasForms
                         Forms\Components\Textarea::make('footer_tagline')->rows(2),
                         Forms\Components\TextInput::make('availability_label')->label('Availability badge')
                             ->helperText('The “Available for new projects” pill in the footer. Leave empty to hide it.'),
+                        SchemaComponents\Fieldset::make('Floating “Call now” button')->columns(2)->schema([
+                            Forms\Components\Toggle::make('call_button')->label('Show the call button on every page')->inline(false)
+                                ->helperText('It calls the Phone number above, and is hidden while that’s empty.'),
+                            Forms\Components\TextInput::make('call_button_label')->label('Button text')->placeholder('Call now')->maxLength(30),
+                        ]),
                     ]),
                     SchemaComponents\Tabs\Tab::make('Social')->icon('heroicon-o-share')->schema([
                         SchemaComponents\Grid::make(2)->schema([

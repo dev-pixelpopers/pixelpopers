@@ -26,6 +26,8 @@ export type ServiceConcept = {
   PackageCard: ComponentType<{ pkg: Package; index: number; labels?: PackageLabels }>;
   /** The concept section already shows the process (hover/tap cards), so the long-form skips it. */
   processInConcept?: boolean;
+  /** The concept places "Why us" among its own sections, so the long-form skips it. */
+  whyUsInConcept?: boolean;
   /** The page's own "What's included" design, in place of the standard cards. */
   Included?: ComponentType<{ service: ServiceDetail }>;
   /** Page background, when it differs from the site cream. */
@@ -40,7 +42,7 @@ export type ServiceConcept = {
 export const serviceConcepts: Record<ServiceSlug | "mobile-app-development", ServiceConcept> = {
   "brand-identity": { Sections: BrandSections, PackageCard: BrandPackage, processInConcept: true },
   "ui-ux-design": { Sections: UiuxSections, PackageCard: UiuxPackage, processInConcept: true, pageClassName: "bg-paper" },
-  "digital-marketing": { Sections: MarketingSections, PackageCard: MarketingPackage, processInConcept: true },
+  "digital-marketing": { Sections: MarketingSections, PackageCard: MarketingPackage, processInConcept: true, whyUsInConcept: true },
   "web-development": { Sections: WebSections, PackageCard: WebPackage },
   "motion-graphic": { Sections: MotionSections, PackageCard: MotionPackage },
   "content-writing": { Sections: ContentSections, PackageCard: ContentPackage },

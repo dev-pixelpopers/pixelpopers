@@ -256,6 +256,9 @@ export const getSite = cache(async () => {
     footer_tagline: "A funky creative studio making brands impossible to scroll past — from strategy to the last pixel.",
     availability_label: "Available for new projects" as string | null,
     company_phone: null as string | null,
+    // Site settings → Company: the floating “Call now” button (on unless switched off; needs a phone number).
+    call_button: true as boolean,
+    call_button_label: "Call now" as string | null,
     // Site settings → SEO defaults → Favicon. Empty = the built-in /favicon.ico.
     favicon: null as string | null,
     apple_touch_icon: null as string | null,
@@ -291,6 +294,10 @@ export const getSite = cache(async () => {
   // Empty settings keep the built-in value, except the availability badge, which can be cleared to hide it.
   const merged = { ...fallback };
   for (const [key, value] of Object.entries(res.data)) {
+    if (key === "call_button") {
+      if (value !== null && value !== undefined) merged.call_button = value !== false && String(value) !== "0";
+      continue;
+    }
     if (key === "greeting_sound") {
       if (value !== null && value !== undefined) merged.greeting_sound = value !== false && String(value) !== "0";
       continue;
@@ -402,6 +409,12 @@ export const getProject = cache(async (slug: string): Promise<{ project: Project
 
 export const getShowreel = cache(() => collection<ShowreelProject[]>("/showreel", siteContent.projects));
 export const getClients = cache(() => collection<Client[]>("/clients", siteContent.clients));
+
+/** A review / award badge in the footer (Content → Footer badges). No image = a text pill. */
+export type FooterBadge = { id: number; name: string; image: string | null; url: string | null; height: number; newTab: boolean };
+
+/** Footer badges, in order. Without the CMS there are none (a badge needs its real link). */
+export const getFooterBadges = cache(() => collection<FooterBadge[]>("/footer-badges", []));
 
 type CmsTeamMember = Owner & { bio: { short: string | null; long: string | null } };
 

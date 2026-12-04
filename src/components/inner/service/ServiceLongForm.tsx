@@ -4,6 +4,7 @@ import SplitWords from "@/components/ui/SplitWords";
 import type { ReactNode } from "react";
 import type { ServiceDetail } from "@/lib/service-content";
 import { serviceHeadings } from "@/lib/service-headings";
+import WhyUs from "./WhyUs";
 
 /** Accent → utility classes. Spelled out in full so Tailwind can see them. */
 export const accentClasses = {
@@ -31,8 +32,11 @@ const pad = (n: number) => String(n).padStart(2, "0");
 export default function ServiceLongForm({
   service,
   hideProcess = false,
+  hideWhyUs = false,
   included,
 }: {
+  /** Pages that show "Why us" among their own sections skip it here. */
+  hideWhyUs?: boolean;
   service: ServiceDetail;
   /** A bespoke page's own "What's included" design, shown in place of the standard cards. */
   included?: ReactNode;
@@ -169,25 +173,8 @@ export default function ServiceLongForm({
       </section>
       ) : null}
 
-      {/* ── Why us ─────────────────────────────────────────────────── */}
-      {show("why_us") ? (
-      <section
-        aria-labelledby="why-title"
-        data-wm="why"
-        className="grid gap-10 rounded-[clamp(1.5rem,2.1vw,2.5rem)] bg-ink p-[clamp(2rem,5vw,6rem)] text-cream lg:grid-cols-[minmax(0,560fr)_minmax(0,740fr)] lg:gap-24"
-      >
-        <h2 id="why-title" data-wm="why-text" className="font-display text-h3 leading-[1.15] uppercase">
-          {service.whyUs.heading}
-        </h2>
-        <div className="flex flex-col gap-6 font-copy text-copy leading-[1.67] font-light text-cream/85">
-          {service.whyUs.paragraphs.map((p, i) => (
-            <p key={i} data-wm="why-text">
-              {p}
-            </p>
-          ))}
-        </div>
-      </section>
-      ) : null}
+      {/* ── Why us (pages that place it among their own sections skip it here) ── */}
+      {show("why_us") && !hideWhyUs ? <WhyUs service={service} /> : null}
     </div>
   );
 }

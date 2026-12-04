@@ -6,6 +6,7 @@ import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site";
 
 import { SiteBodyCode, SiteHeadCode } from "@/components/layout/CustomCode";
 import VisitorWelcome from "@/components/layout/VisitorWelcome";
+import CallButton from "@/components/layout/CallButton";
 import { getContactPage, getSite } from "@/lib/content";
 
 import "./globals.css";
@@ -214,6 +215,8 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
           </noscript>
         ) : null}
         {children}
+        {/* Site settings → Company: the floating call button (dials the company phone). */}
+        {site.call_button ? <CallButton phone={site.company_phone} label={site.call_button_label} /> : null}
         <VisitorWelcome gifs={gifs} chat={chat} />
         {gtmId ? <Script id="gtm" strategy="lazyOnload" src={`https://www.googletagmanager.com/gtm.js?id=${gtmId}`} /> : null}
         {/* SEO → Scripts & tags: snippets for the end of every page's <body>. */}

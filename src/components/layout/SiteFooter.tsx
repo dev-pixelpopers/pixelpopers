@@ -6,6 +6,7 @@ import Link from "next/link";
 
 import BrandLogo from "@/components/ui/BrandLogo";
 import { submitForm } from "@/lib/forms";
+import type { FooterBadge } from "@/lib/content";
 
 type FooterLink = { label: string; href: string; pill?: string; newTab?: boolean };
 
@@ -154,7 +155,32 @@ type SiteFooterProps = {
   hiddenPages?: readonly string[];
   /** The Navigation list, in order (Settings → Navigation); already filtered. */
   links?: FooterLink[];
+  /** Review / award badges (Content → Footer badges), in order. */
+  badges?: FooterBadge[];
 };
+
+/** One footer badge: the uploaded badge image (or the name as a pill until there is one), linked when it has a link. */
+function Badge({ badge }: { badge: FooterBadge }) {
+  const look = badge.image ? (
+    // eslint-disable-next-line @next/next/no-img-element -- badges are small, often SVG, and come straight from the CMS
+    <img src={badge.image} alt={badge.name} loading="lazy" decoding="async" style={{ height: badge.height }} className="block w-auto max-w-[14rem] object-contain" />
+  ) : (
+    <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-bold text-cream">
+      <span aria-hidden className="text-sunbeam">✓</span>
+      {badge.name}
+    </span>
+  );
+  if (!badge.url) return look;
+  return (
+    <a
+      href={badge.url}
+      {...(badge.newTab ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+      className="block rounded-md transition-transform duration-300 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sunbeam"
+    >
+      {look}
+    </a>
+  );
+}
 
 export default function SiteFooter({
   tagline = "A funky creative studio making brands impossible to scroll past — from strategy to the last pixel.",
@@ -162,6 +188,7 @@ export default function SiteFooter({
   services = defaultServiceLinks,
   hiddenPages = [],
   links,
+  badges = [],
 }: SiteFooterProps) {
   // "/about#studio" belongs to "about", so it goes when About is off.
   const shown = (link: FooterLink) => !hiddenPages.includes(link.href.split(/[/#?]/)[1] ?? "");
@@ -199,6 +226,15 @@ export default function SiteFooter({
             </span>
             {availability}
           </span>
+          ) : null}
+          {badges.length ? (
+            <ul aria-label="Reviews and awards" className="flex flex-wrap items-center gap-x-5 gap-y-3 pt-1">
+              {badges.map((badge) => (
+                <li key={badge.id}>
+                  <Badge badge={badge} />
+                </li>
+              ))}
+            </ul>
           ) : null}
         </div>
 

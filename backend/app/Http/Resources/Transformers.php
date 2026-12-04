@@ -3,6 +3,7 @@
 namespace App\Http\Resources;
 
 use App\Models\Client;
+use App\Models\FooterBadge;
 use App\Models\Comment;
 use App\Models\Page;
 use App\Models\Post;
@@ -145,6 +146,18 @@ class Transformers
     public static function showreel(ShowreelItem $item): array
     {
         return ['id' => $item->slug, 'title' => $item->title, 'video' => $item->video, 'poster' => $item->poster];
+    }
+
+    public static function footerBadge(FooterBadge $b): array
+    {
+        return [
+            'id' => $b->id,
+            'name' => $b->name,
+            'image' => $b->image ?: null,
+            'url' => $b->url ?: null,
+            'height' => $b->height ?: 56,
+            'newTab' => (bool) $b->new_tab,
+        ];
     }
 
     public static function client(Client $c): array

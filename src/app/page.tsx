@@ -11,7 +11,7 @@ import ServicesSection from "@/components/sections/ServicesSection";
 // import ShowcaseSection from "@/components/sections/ShowcaseSection";
 import StudioSection from "@/components/sections/StudioSection";
 import ProjectSlider from "@/components/slider/ProjectSlider";
-import { getClients, getHiddenPages, getHome, getPosts, getServiceLinks, getServiceTiles, getShowreel, getSite, getTeam, getCategories, getNavigation, socialLinks, withCompanyEmail } from "@/lib/content";
+import { getClients, getFooterBadges, getHiddenPages, getHome, getPosts, getServiceLinks, getServiceTiles, getShowreel, getSite, getTeam, getCategories, getNavigation, socialLinks, withCompanyEmail } from "@/lib/content";
 import { homeAgency, homeBlog, homeContact, homeHero, homeLeadership, homeStudio } from "@/lib/home-content";
 import { SITE_URL, fitTitle } from "@/lib/site";
 import { PageCode } from "@/components/layout/CustomCode";
@@ -100,7 +100,7 @@ export default async function Home() {
           <LeadershipSection content={sections.leadership ?? homeLeadership} owners={team.owners} />
           {blog ? <BlogSection content={blog} posts={featured.map((p) => ({ ...p, body: [], comments: [] }))} tones={categoryTone} /> : null}
         </main>
-        <SiteFooter tagline={site.footer_tagline} availability={site.availability_label} services={await getServiceLinks()} hiddenPages={hiddenPages} links={nav.footer} />
+        <SiteFooter tagline={site.footer_tagline} availability={site.availability_label} services={await getServiceLinks()} hiddenPages={hiddenPages} links={nav.footer} badges={await getFooterBadges()} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData(site, team.owners)) }}

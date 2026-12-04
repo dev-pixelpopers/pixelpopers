@@ -29,6 +29,7 @@ Route::prefix('v1')->group(function () {
 
     Route::get('/showreel', [ContentController::class, 'showreel']);
     Route::get('/clients', [ContentController::class, 'clients']);
+    Route::get('/footer-badges', [ContentController::class, 'footerBadges']);
     Route::get('/team', [ContentController::class, 'team']);
     Route::get('/testimonials', [ContentController::class, 'testimonials']);
 

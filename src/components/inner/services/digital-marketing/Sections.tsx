@@ -17,6 +17,7 @@ import {
 } from "./Parts";
 import HeroSubheading from "@/components/inner/service/HeroSubheading";
 import { dmCopy } from "./copy";
+import WhyUs from "@/components/inner/service/WhyUs";
 
 /*
   Concept: the page is a growth dashboard. Figma frame 371:21 "03.3 — Service:
@@ -477,6 +478,13 @@ export default function Sections({ service }: { service: ServiceDetail }) {
         </div>
         <Description heading={copy.seo.subheading} text={copy.seo.text} center />
       </section>
+
+      {/* ── Why us (Services → Digital Marketing → Why us, tools & stats), just above "How we do it" ── */}
+      {service.hidden?.includes("why_us") ? null : (
+        <div className={`shell ${sectionGap}`}>
+          <WhyUs service={service} />
+        </div>
+      )}
 
       {/* ── Process as story ads — hover / tap skips to the next frame ── */}
       {service.hidden?.includes("process") ? null : (

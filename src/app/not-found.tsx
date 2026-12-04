@@ -6,7 +6,7 @@ import SiteFooter from "@/components/layout/SiteFooter";
 import SiteHeader from "@/components/layout/SiteHeader";
 import GlowOrb from "@/components/ui/GlowOrb";
 import PopButton from "@/components/ui/PopButton";
-import { getHiddenPages, getNavigation, getServiceLinks, getSite, socialLinks } from "@/lib/content";
+import { getHiddenPages, getFooterBadges, getNavigation, getServiceLinks, getSite, socialLinks } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Page not found",
@@ -129,7 +129,7 @@ export default async function NotFound() {
         ) : null}
       </main>
 
-      <SiteFooter tagline={site.footer_tagline} availability={site.availability_label} services={services} hiddenPages={hiddenPages} links={nav.footer} />
+      <SiteFooter tagline={site.footer_tagline} availability={site.availability_label} services={services} hiddenPages={hiddenPages} links={nav.footer} badges={await getFooterBadges()} />
     </>
   );
 }

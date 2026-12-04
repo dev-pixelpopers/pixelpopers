@@ -148,11 +148,27 @@ export const squashPop = (duration = 0.6) => ({
 });
 
 /** "94+" → 94 / "+" ; "3.2×" → 3.2 / "×". */
+/**
+ * A stat's number and what's around it: "+212%" → prefix "+", 212, suffix "%";
+ * "$86K", "3.4×", "1,500", "−38%" likewise. `value` is null when there's no
+ * number to count (e.g. "24/7"-style text is still counted from its first number).
+ */
 export function parseStat(text: string) {
-  const m = text.match(/^([\d.]+)(.*)$/);
-  const value = m ? Number(m[1]) : 0;
-  const decimals = m && m[1].includes(".") ? m[1].split(".")[1].length : 0;
-  return { value, decimals, suffix: m ? m[2] : text };
+  const m = text.match(/^(\D*?)(\d[\d,]*(?:\.\d+)?)([\s\S]*)$/);
+  if (!m) return { prefix: "", value: null, decimals: 0, grouped: false, suffix: text };
+  const digits = m[2].replace(/,/g, "");
+  return {
+    prefix: m[1],
+    value: Number(digits),
+    decimals: digits.includes(".") ? digits.split(".")[1].length : 0,
+    grouped: m[2].includes(","),
+    suffix: m[3],
+  };
+}
+
+/** A counted number written back in the stat's own style (decimals, thousands commas). */
+export function formatStat(n: number, decimals: number, grouped: boolean) {
+  return grouped ? n.toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals }) : n.toFixed(decimals);
 }
 
 /**
@@ -168,20 +184,24 @@ export function popStats(tl: gsap.core.Timeline, stats: HTMLElement[], at: numbe
     const value = values[i];
     if (!value) return;
     const t = at + i * 0.22;
-    const { value: target, decimals, suffix } = parseStat(value.dataset.value ?? value.textContent ?? "");
-    const counter = { n: 0 };
-    tl.to(value, squashPop(0.7), t).to(
-      counter,
-      {
-        n: target,
-        duration: 0.6,
-        ease: "power2.out",
-        onUpdate: () => {
-          value.textContent = `${counter.n.toFixed(decimals)}${suffix}`;
+    const { prefix, value: target, decimals, grouped, suffix } = parseStat(value.dataset.value ?? value.textContent ?? "");
+    tl.to(value, squashPop(0.7), t);
+    // Only a stat with a number counts up; anything else just pops in as written.
+    if (target !== null) {
+      const counter = { n: 0 };
+      tl.to(
+        counter,
+        {
+          n: target,
+          duration: 0.6,
+          ease: "power2.out",
+          onUpdate: () => {
+            value.textContent = `${prefix}${formatStat(counter.n, decimals, grouped)}${suffix}`;
+          },
         },
-      },
-      t,
-    );
+        t,
+      );
+    }
     const label = one(stat, "[data-wm='stat-label']");
     if (label) tl.fromTo(label, { y: 24, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.4, ease: "power2.out" }, t + 0.15);
     burst(tl, one(stat, "[data-wm='burst']"), t + 0.18, reach);

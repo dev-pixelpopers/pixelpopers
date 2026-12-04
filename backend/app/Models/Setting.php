@@ -24,6 +24,8 @@ class Setting extends Model
         'social_instagram', 'social_behance', 'social_linkedin', 'social_dribbble', 'social_x', 'social_facebook',
         'google_analytics_id', 'google_tag_manager_id', 'meta_pixel_id', 'google_site_verification',
         'footer_tagline', 'availability_label',
+        // The floating “Call now” button (Site settings → Company).
+        'call_button', 'call_button_label',
         // Settings → Navigation (see App\Support\Navigation).
         'nav_main', 'nav_footer',
         // Visitor greetings (Site settings → Greetings).

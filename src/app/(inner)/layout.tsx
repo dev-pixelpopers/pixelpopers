@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import SiteHeader from "@/components/layout/SiteHeader";
 import SiteFooter from "@/components/layout/SiteFooter";
-import { getHiddenPages, getNavigation, getServiceLinks, getSite, socialLinks } from "@/lib/content";
+import { getHiddenPages, getFooterBadges, getNavigation, getServiceLinks, getSite, socialLinks } from "@/lib/content";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -21,7 +21,7 @@ export default async function InnerLayout({ children }: LayoutProps<"/">) {
       <main id="main" className="flex-1">
         {children}
       </main>
-      <SiteFooter tagline={site.footer_tagline} availability={site.availability_label} services={services} hiddenPages={hiddenPages} links={nav.footer} />
+      <SiteFooter tagline={site.footer_tagline} availability={site.availability_label} services={services} hiddenPages={hiddenPages} links={nav.footer} badges={await getFooterBadges()} />
     </>
   );
 }

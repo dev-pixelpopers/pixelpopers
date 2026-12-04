@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Http\Resources\Transformers as T;
 use App\Models\Client;
 use App\Models\CustomScript;
+use App\Models\FooterBadge;
 use App\Models\Page;
 use App\Models\Post;
 use App\Models\PostCategory;
@@ -104,6 +105,13 @@ class ContentController extends Controller
     {
         return $this->respond(ContentCache::remember('clients', fn () => Client::published()->ordered()->get()
             ->map(fn (Client $c) => T::client($c))->all()));
+    }
+
+    /** Content → Footer badges: review and award badges for the footer, in order. */
+    public function footerBadges(): JsonResponse
+    {
+        return $this->respond(ContentCache::remember('footer-badges', fn () => FooterBadge::published()->ordered()->get()
+            ->map(fn (FooterBadge $b) => T::footerBadge($b))->all()));
     }
 
     public function team(): JsonResponse
