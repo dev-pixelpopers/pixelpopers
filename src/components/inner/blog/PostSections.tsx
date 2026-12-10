@@ -102,7 +102,10 @@ export function PostTags({ tags }: { tags: string[] }) {
 
 /** Figma "Author card" (grape, giant Modak P) plus the long-form author bio paragraph. */
 export function AuthorCard({ author, authorBios = defaultAuthorBios, owners }: { author: string; authorBios?: Record<string, { short: string; long: string }>; owners?: readonly Owner[] }) {
+  // A post saved without an author (it's optional in the CMS) has no card.
+  if (!author) return null;
   const owner = ownerOf(author, owners);
+  // An author without a bio in Team members still gets the card, just no bio text.
   const bio = authorBios[author];
   return (
     <section
@@ -137,15 +140,19 @@ export function AuthorCard({ author, authorBios = defaultAuthorBios, owners }: {
             >
               {author}
             </h2>
-            <p className="mt-2 max-w-[31.25rem] font-copy text-[clamp(0.9375rem,0.9375vw,1.125rem)] leading-[1.56] font-light text-white/85">
-              {bio.short}
-            </p>
+            {bio?.short ? (
+              <p className="mt-2 max-w-[31.25rem] font-copy text-[clamp(0.9375rem,0.9375vw,1.125rem)] leading-[1.56] font-light text-white/85">
+                {bio.short}
+              </p>
+            ) : null}
           </div>
         </div>
       </div>
-      <p className="font-copy text-[clamp(1.0625rem,1.146vw,1.375rem)] leading-[1.73] font-light text-ink">
-        {bio.long}
-      </p>
+      {bio?.long ? (
+        <p className="font-copy text-[clamp(1.0625rem,1.146vw,1.375rem)] leading-[1.73] font-light text-ink">
+          {bio.long}
+        </p>
+      ) : null}
     </section>
   );
 }

@@ -456,13 +456,41 @@ export const getQuotes = cache(async (layout: readonly Quote[]): Promise<Quote[]
 
 type CmsPost = Post & { categoryTone?: Tone; authorBio?: unknown; related?: Post[]; seo?: unknown; updatedAt?: string };
 
-export const getPosts = cache(() => collection<Post[]>("/posts", blogStatic.posts));
+/** Used for a post saved without a cover image (the cover is optional in the CMS). */
+const FALLBACK_COVER: Post["cover"] = { src: "/assets/inner/laptop-blog.webp", alt: "", width: 736, height: 841 };
+
+/**
+ * Fills in what the CMS lets an editor leave empty — cover (or its size),
+ * author, excerpt, description, tags, read time — so a post saved with only
+ * the required fields renders instead of crashing the blog pages (a crash
+ * there fails the build / keeps the old page live, so the post never shows).
+ */
+function completePost<P extends Post>(p: P): P {
+  const cover = p.cover?.src
+    ? { ...p.cover, alt: p.cover.alt ?? "", width: Number(p.cover.width) || 1600, height: Number(p.cover.height) || 900 }
+    : FALLBACK_COVER;
+  return {
+    ...p,
+    cover,
+    author: p.author ?? "",
+    category: p.category ?? "",
+    excerpt: p.excerpt ?? p.description ?? "",
+    description: p.description ?? p.excerpt ?? "",
+    tags: p.tags ?? [],
+    readTime: p.readTime || 5,
+    date: p.date ?? new Date().toISOString().slice(0, 10),
+    body: p.body ?? [],
+    comments: p.comments ?? [],
+  };
+}
+
+export const getPosts = cache(async () => (await collection<Post[]>("/posts", blogStatic.posts)).map(completePost));
 
 export const getPost = cache(async (slug: string): Promise<{ post: Post; related: Post[] } | null> => {
   const res = await fromCms<CmsPost>(`/posts/${slug}`);
   if (res.ok) {
     const { related = [], ...post } = res.data;
-    return { post: post as Post, related };
+    return { post: completePost(post as Post), related: related.map(completePost) };
   }
   if (res.reason === "missing") return null;
   const post = blogStatic.getPost(slug);
