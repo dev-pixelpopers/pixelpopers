@@ -13,21 +13,20 @@ class EditPost extends EditRecord
     protected function getHeaderActions(): array
     {
         return [
+            Actions\Action::make('view')->label('View on website')->icon('heroicon-o-arrow-top-right-on-square')->color('gray')
+                ->url(fn () => rtrim((string) config('app.frontend_url'), '/').'/blog/'.$this->record->slug, shouldOpenInNewTab: true)
+                ->visible(fn () => $this->record->is_published),
             Actions\DeleteAction::make(),
         ];
     }
 
     protected function mutateFormDataBeforeFill(array $data): array
     {
-        $data['body'] = PostResource::toBuilder($data['body'] ?? []);
-
-        return $data;
+        return PostResource::fillData($data);
     }
 
     protected function mutateFormDataBeforeSave(array $data): array
     {
-        $data['body'] = PostResource::fromBuilder($data['body'] ?? []);
-
-        return $data;
+        return PostResource::completeData($data);
     }
 }

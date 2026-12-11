@@ -11,8 +11,6 @@ class CreatePost extends CreateRecord
 
     protected function mutateFormDataBeforeCreate(array $data): array
     {
-        $data['body'] = PostResource::fromBuilder($data['body'] ?? []);
-
-        return $data;
+        return PostResource::completeData($data);
     }
 }

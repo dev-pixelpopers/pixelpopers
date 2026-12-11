@@ -82,6 +82,50 @@ class BlogEditingToolsTest extends TestCase
         $this->assertSame('Nice — thanks', $comment->fresh()->body);
     }
 
+    public function test_a_post_is_written_in_one_simple_editor(): void
+    {
+        $this->actingAs(User::first());
+
+        Livewire::test(\App\Filament\Resources\PostResource\Pages\CreatePost::class)
+            ->fillForm([
+                'title' => 'Why Speed Sells',
+                'article' => '<p>Fast sites <strong>sell more</strong>. See <a href="https://web.dev">web.dev</a>.</p>'
+                    .'<h2>Three quick wins</h2><ul><li><p>Compress images</p></li><li><p>Cache pages</p></li></ul>'
+                    .'<blockquote><p>Every second counts.</p></blockquote><h3>A small note</h3><p>Plain closing line.</p>',
+                'post_category_id' => PostCategory::first()->id,
+                'is_published' => true,
+            ])
+            ->call('create')
+            ->assertHasNoFormErrors();
+
+        $post = Post::where('slug', 'why-speed-sells')->firstOrFail();
+        $this->assertSame(['p', 'h2', 'list', 'quote', 'rich', 'p'], array_column($post->body, 'type'));
+        $this->assertSame('Fast sites <strong>sell more</strong>. See <a href="https://web.dev" target="_blank" rel="noopener noreferrer">web.dev</a>.', $post->body[0]['text']);
+        $this->assertSame(['Compress images', 'Cache pages'], $post->body[2]['items']);
+        $this->assertSame('Plain closing line.', $post->body[5]['text']);
+        $this->assertSame('Fast sites sell more. See web.dev.', $post->excerpt);
+        $this->assertSame($post->excerpt, $post->description);
+        $this->assertGreaterThanOrEqual(1, $post->read_time);
+
+        // It opens again in the same simple editor.
+        Livewire::test(\App\Filament\Resources\PostResource\Pages\EditPost::class, ['record' => $post->getRouteKey()])
+            ->assertFormSet(['advanced' => false])
+            ->call('save')->assertHasNoFormErrors();
+        $this->assertSame(['p', 'h2', 'list', 'quote', 'rich', 'p'], array_column($post->fresh()->body, 'type'));
+    }
+
+    public function test_posts_with_stat_cards_open_in_the_block_layout(): void
+    {
+        $this->actingAs(User::first());
+        $post = Post::all()->first(fn (Post $p) => collect($p->body)->contains('type', 'stats'));
+
+        Livewire::test(\App\Filament\Resources\PostResource\Pages\EditPost::class, ['record' => $post->getRouteKey()])
+            ->assertFormSet(['advanced' => true])
+            // Switching back is refused while the post has stat cards.
+            ->fillForm(['advanced' => false])
+            ->assertFormSet(['advanced' => true]);
+    }
+
     /** A tiny .docx: bold title line, meta lines, a paragraph with a link, a bold heading and a bulleted list. */
     private function makeDocx(): string
     {
