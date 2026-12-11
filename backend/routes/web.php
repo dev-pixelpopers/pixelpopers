@@ -19,3 +19,17 @@ Route::get('/storage/{path}', function (string $path) {
 
     return response()->file($file, ['Cache-Control' => 'public, max-age=31536000, immutable']);
 })->where('path', '.*')->name('storage.public');
+
+// The admin top bar's "Refresh website" button.
+Route::post('/admin/refresh-website', function () {
+    abort_unless(auth()->check(), 403);
+    ['ok' => $ok, 'message' => $message] = \App\Support\ContentCache::refreshFrontend();
+    \Filament\Notifications\Notification::make()
+        ->title($ok ? 'Website refreshed' : 'Couldn’t refresh the website')
+        ->body($message)
+        ->{$ok ? 'success' : 'danger'}()
+        ->persistent(! $ok)
+        ->send();
+
+    return back();
+})->name('admin.refresh-website');

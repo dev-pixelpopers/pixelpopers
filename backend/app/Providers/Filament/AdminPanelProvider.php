@@ -38,6 +38,8 @@ class AdminPanelProvider extends PanelProvider
                 'info' => Color::hex('#6a4b97'),
             ])
             ->sidebarCollapsibleOnDesktop()
+            // "Refresh website" in the top bar, on every admin page.
+            ->renderHook(\Filament\View\PanelsRenderHook::USER_MENU_BEFORE, fn () => view('filament.refresh-website'))
             ->navigationGroups([
                 NavigationGroup::make('Content'),
                 NavigationGroup::make('Blog'),

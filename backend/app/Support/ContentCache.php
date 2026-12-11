@@ -55,6 +55,34 @@ class ContentCache
         return (int) Cache::get(self::VERSION_KEY, 1);
     }
 
+    /**
+     * The admin's "Refresh website" button: drops the API cache and asks the
+     * website to rebuild every page now (not just the ones using CMS data).
+     *
+     * @return array{ok: bool, message: string}
+     */
+    public static function refreshFrontend(): array
+    {
+        Cache::forever(self::VERSION_KEY, self::version() + 1);
+        $url = (string) Setting::get('frontend_revalidate_url', '');
+        $secret = (string) Setting::get('frontend_revalidate_secret', '');
+        if ($url === '' || $secret === '') {
+            return ['ok' => false, 'message' => 'Add the website’s revalidation URL and shared secret in Site settings → Frontend first.'];
+        }
+
+        try {
+            $response = Http::timeout(15)->withHeaders(['x-revalidate-secret' => $secret])->post($url, ['tag' => 'cms', 'all' => true]);
+        } catch (Throwable $exception) {
+            return ['ok' => false, 'message' => 'Couldn’t reach the website: '.$exception->getMessage()];
+        }
+
+        return match (true) {
+            $response->successful() => ['ok' => true, 'message' => 'Every page will be rebuilt with the latest content on its next visit.'],
+            $response->status() === 401 => ['ok' => false, 'message' => 'The website rejected the shared secret. It must match REVALIDATE_SECRET in the website’s environment.'],
+            default => ['ok' => false, 'message' => 'The website answered with an error (HTTP '.$response->status().').'],
+        };
+    }
+
     private static function revalidateFrontend(): void
     {
         self::$revalidateQueued = false;
