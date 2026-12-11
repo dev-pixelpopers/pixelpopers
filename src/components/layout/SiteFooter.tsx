@@ -107,7 +107,7 @@ function Newsletter() {
         Stay Poppin’
       </h3>
       <p className="mt-2 text-[clamp(0.875rem,0.9vw,1rem)] leading-relaxed text-cream/70">
-        Fresh ideas on branding, design and growth — straight to your inbox.
+        Fresh ideas on branding, design and growth - straight to your inbox.
       </p>
 
       <form onSubmit={handleSubmit} className="mt-5 flex flex-col gap-3 sm:flex-row xl:flex-col">
@@ -138,7 +138,7 @@ function Newsletter() {
       <p aria-live="polite" className="mt-3 text-xs leading-relaxed text-cream/50">
         {status === "done" || status === "error"
           ? message
-          : "No spam, ever. One popping email a month — unsubscribe anytime."}
+          : "No spam, ever. One popping email a month - unsubscribe anytime."}
       </p>
     </div>
   );
@@ -183,7 +183,7 @@ function Badge({ badge }: { badge: FooterBadge }) {
 }
 
 export default function SiteFooter({
-  tagline = "A funky creative studio making brands impossible to scroll past — from strategy to the last pixel.",
+  tagline = "A funky creative studio making brands impossible to scroll past - from strategy to the last pixel.",
   availability = "Available for new projects",
   services = defaultServiceLinks,
   hiddenPages = [],
@@ -212,7 +212,7 @@ export default function SiteFooter({
       <div className="shell grid gap-x-[clamp(2rem,4vw,5rem)] gap-y-12 pt-[clamp(3.5rem,7vw,7rem)] pb-[clamp(2.5rem,5vw,5rem)] lg:grid-cols-12">
         {/* ── Brand ─────────────────────────────────────────────────────── */}
         <div className="flex flex-col items-start gap-6 lg:col-span-6 xl:col-span-4">
-          <a href="#top" aria-label="Pixel Popers — back to top">
+          <a href="#top" aria-label="Pixel Popers - back to top">
             <BrandLogo onDark className="w-[clamp(9rem,12vw,14rem)]" />
           </a>
           <p className="max-w-[24rem] text-body leading-[1.64] text-cream/70">

@@ -67,9 +67,9 @@ export type Project = {
 };
 
 export const workMeta = {
-  title: "Our Work | Brand, Web & Motion Case Studies — Pixel Popers",
+  title: "Our Work | Brand, Web & Motion Case Studies - Pixel Popers",
   description:
-    "Selected Pixel Popers projects: brand identities, websites, UI/UX, motion and marketing campaigns for cafés, fintech, beauty, real estate and more — with the results behind them.",
+    "Selected Pixel Popers projects: brand identities, websites, UI/UX, motion and marketing campaigns for cafés, fintech, beauty, real estate and more - with the results behind them.",
 };
 
 export const workHero = {
@@ -102,13 +102,13 @@ export const projects: Project[] = [
     accent: "lagoon",
     cover: { src: "/assets/inner/work/snack-bar-cover.webp", w: 1680, h: 800, alt: "Snack Bar launch campaign: a 3D still life of colourful snacks, vases and flowers on floating screens" },
     coverBg: "#2e9a3e",
-    description: "Bold flavour meets cutting-edge tech — brand refresh, website & launch campaign.",
+    description: "Bold flavour meets cutting-edge tech - brand refresh, website & launch campaign.",
     featured: true,
     timeline: "10 weeks",
     sticker: "Sold out launch week",
     intro: {
       challenge:
-        "A much-loved snack brand had outgrown its homemade look. Fans adored the flavours, but the packaging, website and socials told three different stories — and none of them felt as bold as the product.",
+        "A much-loved snack brand had outgrown its homemade look. Fans adored the flavours, but the packaging, website and socials told three different stories - and none of them felt as bold as the product.",
       approach:
         "We turned “bold flavour meets cutting-edge tech” into a loud, candy-bright system: chunky type, 3D still lifes and a website that feels like a vending machine you can scroll.",
     },
@@ -119,7 +119,7 @@ export const projects: Project[] = [
         { name: "Chilli", hex: "#E5483B" },
         { name: "Cream", hex: "#F7EEDD", dark: true },
       ],
-      type: { display: "Display — Chunky rounded grotesk", body: "Body — Neo grotesk, 3 weights" },
+      type: { display: "Display - Chunky rounded grotesk", body: "Body - Neo grotesk, 3 weights" },
     },
     results: [
       { value: "+240%", label: "Online orders" },
@@ -127,7 +127,7 @@ export const projects: Project[] = [
       { value: "4", label: "Days to sell out launch stock" },
     ],
     quote: {
-      text: "They made our snacks look as good as they taste — the launch sold out before the weekend.",
+      text: "They made our snacks look as good as they taste - the launch sold out before the weekend.",
       author: "Co-founder, Snack Bar",
       since: "Client since 2024",
     },
@@ -136,7 +136,7 @@ export const projects: Project[] = [
       challenge:
         "Snack Bar started as a market stall and grew into a nationwide online shop almost by accident. Along the way it collected a patchwork of logos, three different greens and a website built on a free template that buckled every time a TikTok went viral. Customers loved the flavours, but first-time visitors struggled to understand what the brand stood for, and wholesale buyers kept asking for assets the team simply did not have. With a new range of plant-based snacks ready to launch, the founders needed a brand that could shout across a crowded shelf, a shop that could survive a traffic spike, and a campaign big enough to make the launch feel like an event rather than another product drop.",
       approach:
-        "We ran a one-day sprint with the founders to agree the brand’s personality — cheeky, generous and a little bit futuristic — and distilled it into a single line: bold flavour meets cutting-edge tech. That line drove everything. We redrew the logo in a chunky rounded grotesk, built a candy-bright palette anchored by a confident green, and art-directed a series of 3D still lifes where snacks sit among vases, flowers and floating screens. The new website runs on a fast headless stack with a playful product picker, while motion designers turned the still lifes into short loops for paid social, out-of-home screens and the launch countdown.",
+        "We ran a one-day sprint with the founders to agree the brand’s personality - cheeky, generous and a little bit futuristic - and distilled it into a single line: bold flavour meets cutting-edge tech. That line drove everything. We redrew the logo in a chunky rounded grotesk, built a candy-bright palette anchored by a confident green, and art-directed a series of 3D still lifes where snacks sit among vases, flowers and floating screens. The new website runs on a fast headless stack with a playful product picker, while motion designers turned the still lifes into short loops for paid social, out-of-home screens and the launch countdown.",
       results:
         "The refreshed brand launched with a two-week teaser campaign that reached more than two million views across social and digital out-of-home. Online orders rose by 240% in the first month, the new range sold out in four days, and the site handled launch-day traffic without a wobble. Retail buyers now receive a tidy asset pack and guidelines, which has already helped Snack Bar land two new stockists. The motion library keeps paying off too: the team reuses the loops for seasonal flavours, so every drop still feels like a launch.",
       clientQuote:
@@ -149,7 +149,7 @@ export const projects: Project[] = [
     ],
     galleryHeading: "Flavour you can see",
     delivered: {
-      intro: "A full refresh from logo to launch loop — everything the team needs to keep the noise going.",
+      intro: "A full refresh from logo to launch loop - everything the team needs to keep the noise going.",
       items: ["Brand workshop", "Logo refresh", "Colour palette", "3D art direction", "Website design", "Headless build", "Motion loops", "Paid social", "Launch campaign", "Brand guidelines"],
     },
     phases: [
@@ -179,14 +179,14 @@ export const projects: Project[] = [
     cover: { src: fifthSipImg, w: 857, h: 1200, alt: "Fifth Sip brand kit: forest-green cups, takeaway bag, orange coffee bag and menus on an ember tray" },
     coverBg: "#e8f1f5",
     description:
-      "A specialty café brand built around the moment coffee becomes a ritual — wordmark, packaging and a social kit now on shelves in 40+ stores.",
+      "A specialty café brand built around the moment coffee becomes a ritual - wordmark, packaging and a social kit now on shelves in 40+ stores.",
     timeline: "6 weeks",
     sticker: "Live in 40+ stores",
     intro: {
       challenge:
-        "A new specialty café needed to stand out on a crowded high street — and on even more crowded Instagram feeds. They had great coffee, but no story, no system and packaging that looked like everyone else’s.",
+        "A new specialty café needed to stand out on a crowded high street - and on even more crowded Instagram feeds. They had great coffee, but no story, no system and packaging that looked like everyone else’s.",
       approach:
-        "We built the brand around the idea of “the fifth sip” — the moment coffee stops being a habit and becomes a ritual. A deep forest green, a burnt orange accent and a hand-drawn wordmark carry that story across cups, bags, menus and social.",
+        "We built the brand around the idea of “the fifth sip” - the moment coffee stops being a habit and becomes a ritual. A deep forest green, a burnt orange accent and a hand-drawn wordmark carry that story across cups, bags, menus and social.",
     },
     brand: {
       detail: { src: "/assets/inner/work/fifth-sip-detail.webp", w: 1000, h: 720, alt: "Fifth Sip orange decaf coffee bag beside the green takeaway bag and menu" },
@@ -195,7 +195,7 @@ export const projects: Project[] = [
         { name: "Ember", hex: "#E2672F" },
         { name: "Oat", hex: "#F3E9DA", dark: true },
       ],
-      type: { display: "Display — Hand-drawn wordmark", body: "Body — Grotesk, 4 weights" },
+      type: { display: "Display - Hand-drawn wordmark", body: "Body - Grotesk, 4 weights" },
     },
     results: [
       { value: "+180%", label: "Instagram engagement" },
@@ -203,16 +203,16 @@ export const projects: Project[] = [
       { value: "40+", label: "Stores carrying the brand" },
     ],
     quote: {
-      text: "They didn’t just design a logo — they gave our café a personality people want to take photos of.",
+      text: "They didn’t just design a logo - they gave our café a personality people want to take photos of.",
       author: "Founder, Fifth Sip Café",
       since: "Client since 2025",
     },
     story: {
-      lead: "Six weeks, one café, one big idea — and a brand now carried by more than forty stores. Here is how it came together, step by step.",
+      lead: "Six weeks, one café, one big idea - and a brand now carried by more than forty stores. Here is how it came together, step by step.",
       challenge:
-        "Fifth Sip arrived on a high street that already had four coffee shops within two hundred metres, two of them national chains with deep pockets and instantly recognisable cups. The founders had sourced exceptional single-origin beans, trained their baristas properly and designed a calm, beautiful space — but none of that was visible from the pavement or the phone screen. Their temporary branding was a stock serif logo on a brown kraft cup, and it looked exactly like everyone else’s. Footfall was steady but forgettable, social posts rarely reached beyond friends and family, and a planned range of retail coffee bags had no packaging at all. With a wholesale conversation already under way with a regional grocer, they needed a brand that could work at café scale and on a supermarket shelf — and they needed it in six weeks, not six months.",
+        "Fifth Sip arrived on a high street that already had four coffee shops within two hundred metres, two of them national chains with deep pockets and instantly recognisable cups. The founders had sourced exceptional single-origin beans, trained their baristas properly and designed a calm, beautiful space - but none of that was visible from the pavement or the phone screen. Their temporary branding was a stock serif logo on a brown kraft cup, and it looked exactly like everyone else’s. Footfall was steady but forgettable, social posts rarely reached beyond friends and family, and a planned range of retail coffee bags had no packaging at all. With a wholesale conversation already under way with a regional grocer, they needed a brand that could work at café scale and on a supermarket shelf - and they needed it in six weeks, not six months.",
       approach:
-        "We started with two days of discovery: interviews with the founders, a morning behind the counter and a walk along the street photographing every competitor’s cup, sign and bag. One line from a regular stuck with us — the first sip wakes you up, but by the fifth you’re actually enjoying it. That became the brand idea: the fifth sip is the moment coffee stops being a habit and becomes a ritual. From there we built a deep forest green to signal calm and quality, a burnt ember orange for warmth and appetite, and a soft oat neutral that lets product photography breathe. The hand-drawn wordmark gives the brand a human signature, while a sturdy grotesk keeps menus and labels easy to read. We designed the cup first, because it travels further than any advert, then rolled the system out across retail bags, menu boards, takeaway packaging and a library of social templates the team can update without a designer.",
+        "We started with two days of discovery: interviews with the founders, a morning behind the counter and a walk along the street photographing every competitor’s cup, sign and bag. One line from a regular stuck with us - the first sip wakes you up, but by the fifth you’re actually enjoying it. That became the brand idea: the fifth sip is the moment coffee stops being a habit and becomes a ritual. From there we built a deep forest green to signal calm and quality, a burnt ember orange for warmth and appetite, and a soft oat neutral that lets product photography breathe. The hand-drawn wordmark gives the brand a human signature, while a sturdy grotesk keeps menus and labels easy to read. We designed the cup first, because it travels further than any advert, then rolled the system out across retail bags, menu boards, takeaway packaging and a library of social templates the team can update without a designer.",
       results:
         "Fifth Sip launched its new identity on a Saturday morning with a queue around the corner. In the first three months Instagram engagement rose by 180%, driven largely by customers photographing their cups and tagging the café. Retail bag sales grew 3.2 times compared with the old plain packaging, and the regional grocer signed a listing that has since grown to more than forty stores. Just as importantly, the team now has guidelines, templates and print-ready files that let them launch seasonal blends in days instead of weeks. The brand has room to grow, too: a second site is planned for next year, and the same system already covers signage, merchandise and a loyalty card without needing a redesign.",
       clientQuote:
@@ -225,7 +225,7 @@ export const projects: Project[] = [
     ],
     galleryHeading: "Every touchpoint, on brand",
     delivered: {
-      intro: "From the first workshop to the last sticker on the cup sleeve — the full brand kit, ready for launch day.",
+      intro: "From the first workshop to the last sticker on the cup sleeve - the full brand kit, ready for launch day.",
       items: ["Brand strategy", "Wordmark & monogram", "Colour palette", "Typography", "Cup & sleeve design", "Coffee bag packaging", "Menu boards", "Takeaway bags", "Social templates", "Brand guidelines"],
     },
     phases: [
@@ -255,7 +255,7 @@ export const projects: Project[] = [
     cover: { src: "/assets/inner/tien-coffee.webp", w: 736, h: 736, alt: "Tiên Coffee brand grid: green matcha cans, a printed apron, a QR menu and the stacked wordmark" },
     coverBg: "#3fb7c7",
     description:
-      "A Vietnamese coffee brand with street-food swagger — a playful identity, cans and a social feed that sells out every new drop.",
+      "A Vietnamese coffee brand with street-food swagger - a playful identity, cans and a social feed that sells out every new drop.",
     timeline: "5 weeks",
     sticker: "Every drop sold out",
     intro: {
@@ -271,7 +271,7 @@ export const projects: Project[] = [
         { name: "Matcha", hex: "#9BC86B", dark: true },
         { name: "Rice", hex: "#F4F1E8", dark: true },
       ],
-      type: { display: "Display — Stacked block wordmark", body: "Body — Geometric sans, 3 weights" },
+      type: { display: "Display - Stacked block wordmark", body: "Body - Geometric sans, 3 weights" },
     },
     results: [
       { value: "+310%", label: "Instagram followers" },
@@ -286,11 +286,11 @@ export const projects: Project[] = [
     story: {
       lead: "A street-stall attitude, a can you want to keep and a feed that sells out every drop.",
       challenge:
-        "Tiên Coffee serves proper Vietnamese coffee — slow-dripped phin brews, salted egg cream and an iced matcha that regulars queue for. But the brand had been pieced together from a borrowed logo, mismatched cups and a social feed of phone snaps taken at closing time. New customers walking past saw just another café, and the owners were about to launch canned drinks for delivery apps without any packaging design at all. They wanted to keep the warmth and chaos of a street stall while looking sharp enough for a busy city centre and a shelf full of competitors.",
+        "Tiên Coffee serves proper Vietnamese coffee - slow-dripped phin brews, salted egg cream and an iced matcha that regulars queue for. But the brand had been pieced together from a borrowed logo, mismatched cups and a social feed of phone snaps taken at closing time. New customers walking past saw just another café, and the owners were about to launch canned drinks for delivery apps without any packaging design at all. They wanted to keep the warmth and chaos of a street stall while looking sharp enough for a busy city centre and a shelf full of competitors.",
       approach:
         "We spent an afternoon on the stools out front, watching how people ordered, photographed and shared their drinks. The brand grew from that energy: a stacked, chunky wordmark that reads like a hand-painted shop sign, a bottle-green and matcha palette, and a modular grid that turns every post into a little poster. We designed the cans so they look great in a hand and on a delivery-app thumbnail, created staff aprons and tees that customers kept asking to buy, and built a set of social templates for drink drops, menu changes and events that the team can fill in minutes.",
       results:
-        "Within three months Tiên’s Instagram following had more than tripled, and twelve limited drink drops in a row have sold out — usually before lunchtime. Weekend footfall doubled, delivery orders now carry the brand into homes and offices across the city, and the merchandise line has become a small revenue stream of its own. Most importantly, the team runs the feed themselves: the templates make it quick to post, and every post looks unmistakably Tiên.",
+        "Within three months Tiên’s Instagram following had more than tripled, and twelve limited drink drops in a row have sold out - usually before lunchtime. Weekend footfall doubled, delivery orders now carry the brand into homes and offices across the city, and the merchandise line has become a small revenue stream of its own. Most importantly, the team runs the feed themselves: the templates make it quick to post, and every post looks unmistakably Tiên.",
       clientQuote:
         "“We used to dread posting anything. Now the team fights over who gets to announce the next drop. People recognise our cans across the street, and customers actually ask to buy the aprons.”",
     },
@@ -301,7 +301,7 @@ export const projects: Project[] = [
     ],
     galleryHeading: "Street-stall swagger",
     delivered: {
-      intro: "A brand that works on a shop sign, a can and a phone screen — plus the templates to keep it fresh.",
+      intro: "A brand that works on a shop sign, a can and a phone screen - plus the templates to keep it fresh.",
       items: ["Brand strategy", "Stacked wordmark", "Colour palette", "Can packaging", "Cup design", "Staff merch", "Social templates", "Photo art direction", "Menu design"],
     },
     phases: [
@@ -330,14 +330,14 @@ export const projects: Project[] = [
     cover: { src: "/assets/inner/radiance.webp", w: 1024, h: 1174, alt: "Radiance campaign: a softly lit portrait beside the line “Radiance that feels alive”", position: "50% 40%" },
     coverBg: "#f5c255",
     description:
-      "A skincare launch that turned slow, tactile beauty into scroll-stopping motion — reels, product films and out-of-home that glow.",
+      "A skincare launch that turned slow, tactile beauty into scroll-stopping motion - reels, product films and out-of-home that glow.",
     timeline: "7 weeks",
     sticker: "4.1M reel views",
     intro: {
       challenge:
         "A premium skincare brand was launching a new serum into a market drowning in identical before-and-after ads. They needed something calmer, richer and impossible to scroll past.",
       approach:
-        "We slowed everything down: warm, low-key lighting, serif typography that breathes and motion that lingers on texture — the glow of skin, the drip of a serum, the curl of steam.",
+        "We slowed everything down: warm, low-key lighting, serif typography that breathes and motion that lingers on texture - the glow of skin, the drip of a serum, the curl of steam.",
     },
     brand: {
       detail: { src: "/assets/inner/radiance.webp", w: 1024, h: 1174, alt: "Close-up of the Radiance campaign portrait", position: "70% 40%" },
@@ -346,7 +346,7 @@ export const projects: Project[] = [
         { name: "Amber", hex: "#C98A4B" },
         { name: "Glow", hex: "#F6E7D6", dark: true },
       ],
-      type: { display: "Display — High-contrast serif", body: "Body — Humanist sans, light" },
+      type: { display: "Display - High-contrast serif", body: "Body - Humanist sans, light" },
     },
     results: [
       { value: "4.1M", label: "Reel views" },
@@ -361,13 +361,13 @@ export const projects: Project[] = [
     story: {
       lead: "Slow beauty, fast results: a launch campaign built on texture, light and patience.",
       challenge:
-        "Radiance had spent two years perfecting a vitamin-rich serum, but its launch was landing in the noisiest corner of social media. Competitors shouted with split-screen before-and-afters, discount codes and influencer unboxings. Radiance’s founders wanted the opposite feeling — calm, tactile and premium — without sacrificing reach. The brand also had almost no motion assets: a handful of product stills and a website hero that had never been animated. With a fixed launch date, a modest media budget and retail partners waiting for out-of-home creative, every asset had to work hard across reels, stories, product pages and digital billboards.",
+        "Radiance had spent two years perfecting a vitamin-rich serum, but its launch was landing in the noisiest corner of social media. Competitors shouted with split-screen before-and-afters, discount codes and influencer unboxings. Radiance’s founders wanted the opposite feeling - calm, tactile and premium - without sacrificing reach. The brand also had almost no motion assets: a handful of product stills and a website hero that had never been animated. With a fixed launch date, a modest media budget and retail partners waiting for out-of-home creative, every asset had to work hard across reels, stories, product pages and digital billboards.",
       approach:
-        "We built the campaign around one line, “Radiance that feels alive”, and a single visual rule: let things breathe. Our art director cast and lit a portrait series with warm, low-key light, while our motion team shot macro product films of serum drops, skin texture and steam. A high-contrast serif and generous spacing gave every frame an editorial feel. We cut each film into a family of formats — six-second bumpers, fifteen-second reels, longer product stories and slow-moving billboards — and wrote captions that explain ingredients plainly instead of promising miracles.",
+        "We built the campaign around one line, “Radiance that feels alive”, and a single visual rule: let things breathe. Our art director cast and lit a portrait series with warm, low-key light, while our motion team shot macro product films of serum drops, skin texture and steam. A high-contrast serif and generous spacing gave every frame an editorial feel. We cut each film into a family of formats - six-second bumpers, fifteen-second reels, longer product stories and slow-moving billboards - and wrote captions that explain ingredients plainly instead of promising miracles.",
       results:
         "The launch reels passed four million views in six weeks and outperformed every piece of content Radiance had published before. Launch-month sales were 64% higher than forecast, paid social returned 2.7 times its spend, and two retail partners extended the out-of-home run. The motion library has become the brand’s visual backbone: product pages now feature short loops, and new launches reuse the lighting and type system so the whole range feels like one family.",
       clientQuote:
-        "“They understood that our product is about feeling, not shouting. The films are beautiful, but they also sell — which is exactly what we needed from a launch.”",
+        "“They understood that our product is about feeling, not shouting. The films are beautiful, but they also sell - which is exactly what we needed from a launch.”",
     },
     gallery: [
       { src: "/assets/inner/radiance.webp", w: 1024, h: 1174, alt: "Radiance portrait with warm side lighting", position: "60% 35%" },
@@ -405,7 +405,7 @@ export const projects: Project[] = [
     cover: { src: "/assets/inner/liquidity.webp", w: 736, h: 552, alt: "Liquidity website hero: “Instant liquidity with on-demand channels for any node” above a glowing network diagram" },
     coverBg: "#6a4b97",
     description:
-      "A fintech dashboard and marketing site that makes on-demand liquidity feel simple — demo requests doubled in the first month.",
+      "A fintech dashboard and marketing site that makes on-demand liquidity feel simple - demo requests doubled in the first month.",
     timeline: "8 weeks",
     sticker: "Demo requests ×2",
     intro: {
@@ -421,7 +421,7 @@ export const projects: Project[] = [
         { name: "Signal", hex: "#2EC4D6" },
         { name: "Paper", hex: "#F7F8FA", dark: true },
       ],
-      type: { display: "Display — Neo grotesk, semi-bold", body: "Body — Inter-style UI sans" },
+      type: { display: "Display - Neo grotesk, semi-bold", body: "Body - Inter-style UI sans" },
     },
     results: [
       { value: "2×", label: "Demo requests" },
@@ -434,13 +434,13 @@ export const projects: Project[] = [
       since: "Client since 2025",
     },
     story: {
-      lead: "Making complex infrastructure feel simple — on the website and inside the product.",
+      lead: "Making complex infrastructure feel simple - on the website and inside the product.",
       challenge:
         "Liquidity provides on-demand payment channels for businesses running Lightning Network nodes. The technology is genuinely clever, but the old website opened with protocol diagrams and acronyms, and the dashboard assumed users already knew how channel balancing works. Sales calls kept starting with the same basic questions, the bounce rate on paid traffic sat above seventy per cent, and the product team had a backlog of support tickets from operators who got lost opening their first channel. The company was preparing for a funding round and needed a site that investors, finance teams and engineers could all understand.",
       approach:
         "We interviewed customers, sales staff and two prospects who had walked away, then mapped the questions each audience asked in the order they asked them. The new website answers those questions one by one: a plain-English promise, a visual explainer of how liquidity flows, proof from existing customers and clear pricing. In the product we simplified navigation, introduced a guided channel-opening flow and designed a health view that turns raw numbers into clear colours and suggestions. A light design system with documented components keeps the marketing site and the dashboard visually aligned.",
       results:
-        "Demo requests doubled in the first month after launch, and the bounce rate on paid landing pages fell by 38%. Inside the product, new operators can open a channel in three clicks, and onboarding-related support tickets dropped sharply. The sales team now sends the explainer page ahead of calls, so conversations start with use cases rather than definitions — and the funding deck borrowed its diagrams straight from the new site.",
+        "Demo requests doubled in the first month after launch, and the bounce rate on paid landing pages fell by 38%. Inside the product, new operators can open a channel in three clicks, and onboarding-related support tickets dropped sharply. The sales team now sends the explainer page ahead of calls, so conversations start with use cases rather than definitions - and the funding deck borrowed its diagrams straight from the new site.",
       clientQuote:
         "“Fast, funny and frighteningly good. Pixel Popers turned our jargon into a story people actually want to read, and the dashboard redesign cut our onboarding questions overnight.”",
     },
@@ -478,17 +478,17 @@ export const projects: Project[] = [
     categories: ["marketing"],
     discipline: "Real estate launch campaign",
     accent: "blush",
-    cover: { src: "/assets/inner/fortis-homes.webp", w: 736, h: 920, alt: "Fortis Homes poster: a bronze door handle and a residential tower with “One key to limitless living — 2 & 3 BHK”", position: "50% 30%" },
+    cover: { src: "/assets/inner/fortis-homes.webp", w: 736, h: 920, alt: "Fortis Homes poster: a bronze door handle and a residential tower with “One key to limitless living - 2 & 3 BHK”", position: "50% 30%" },
     coverBg: "#f27793",
     description:
-      "A launch campaign for new 2 & 3 BHK residences — print, paid social and a landing page that filled the sales calendar in weeks.",
+      "A launch campaign for new 2 & 3 BHK residences - print, paid social and a landing page that filled the sales calendar in weeks.",
     timeline: "6 weeks",
     sticker: "70% pre-sold",
     intro: {
       challenge:
         "A developer was launching a new residential tower in a busy suburb where every hoarding promised “luxury living”. They needed qualified buyers, fast.",
       approach:
-        "We built the campaign around one idea — a single key to everything you need — with a crisp editorial look, honest floor-plan details and a landing page that books site visits in two taps.",
+        "We built the campaign around one idea - a single key to everything you need - with a crisp editorial look, honest floor-plan details and a landing page that books site visits in two taps.",
     },
     brand: {
       detail: { src: "/assets/inner/fortis-homes.webp", w: 736, h: 920, alt: "Detail of the Fortis Homes bronze door handle", position: "30% 35%" },
@@ -497,7 +497,7 @@ export const projects: Project[] = [
         { name: "Sky", hex: "#2F6FB3" },
         { name: "Linen", hex: "#FBF6EC", dark: true },
       ],
-      type: { display: "Display — Light geometric sans", body: "Body — Grotesk, regular & bold" },
+      type: { display: "Display - Light geometric sans", body: "Body - Grotesk, regular & bold" },
     },
     results: [
       { value: "1.9k", label: "Qualified leads" },
@@ -514,7 +514,7 @@ export const projects: Project[] = [
       challenge:
         "Fortis Homes was launching a tower of 2 and 3 BHK apartments in a fast-growing suburb, competing with half a dozen projects that all used the same glossy renders and the same vague promises. Previous launches had relied on newspaper inserts and broker networks, producing plenty of calls but few serious buyers. The sales team wanted fewer, better leads; the marketing budget needed to stretch across print, outdoor and digital; and everything had to be ready for a pre-launch event just six weeks away.",
       approach:
-        "We focused on what buyers actually ask: where is it, what does it cost, how big are the rooms and when can I visit? The creative idea — “one key to limitless living” — framed the address as the key to schools, transport and green space nearby. A calm editorial layout with a bronze accent set Fortis apart from busy competitor ads. We produced posters, hoardings and brochures, then built a fast landing page with honest floor plans, an EMI calculator and a two-tap site-visit booking form connected to the sales CRM. Paid social targeted young families within commuting distance, with creative tested weekly.",
+        "We focused on what buyers actually ask: where is it, what does it cost, how big are the rooms and when can I visit? The creative idea - “one key to limitless living” - framed the address as the key to schools, transport and green space nearby. A calm editorial layout with a bronze accent set Fortis apart from busy competitor ads. We produced posters, hoardings and brochures, then built a fast landing page with honest floor plans, an EMI calculator and a two-tap site-visit booking form connected to the sales CRM. Paid social targeted young families within commuting distance, with creative tested weekly.",
       results:
         "The campaign generated more than 1,900 qualified leads in its first two months, at a cost per lead 45% lower than the developer’s previous launch. The site-visit calendar was full within three weeks, and seventy per cent of units were pre-sold before construction reached the halfway mark. The sales team now uses the landing page as its main presentation tool, and the campaign system has been adapted for Fortis’s next two projects.",
       clientQuote:
@@ -563,7 +563,7 @@ export const projects: Project[] = [
       challenge:
         "A design studio’s own website was slow, hard to update and nothing like the playful work they made for clients. New case studies took a developer and a week to publish.",
       approach:
-        "We designed a site that behaves like the studio thinks — a drag-to-design hero, bold editorial type — and built it on a headless stack with a CMS that lets anyone publish in minutes.",
+        "We designed a site that behaves like the studio thinks - a drag-to-design hero, bold editorial type - and built it on a headless stack with a CMS that lets anyone publish in minutes.",
     },
     brand: {
       detail: { src: "/assets/inner/elevate.webp", w: 1600, h: 951, alt: "Elevate “Drop your design” hero on a laptop", position: "45% 40%" },
@@ -572,7 +572,7 @@ export const projects: Project[] = [
         { name: "Signal red", hex: "#E0322B" },
         { name: "White", hex: "#FFFFFF", dark: true },
       ],
-      type: { display: "Display — Condensed grotesk", body: "Body — Neutral sans, 2 weights" },
+      type: { display: "Display - Condensed grotesk", body: "Body - Neutral sans, 2 weights" },
     },
     results: [
       { value: "98", label: "Lighthouse performance" },
@@ -580,7 +580,7 @@ export const projects: Project[] = [
       { value: "10", label: "Minutes to publish a case study" },
     ],
     quote: {
-      text: "Our site finally feels like us — and anyone on the team can publish a new project before lunch.",
+      text: "Our site finally feels like us - and anyone on the team can publish a new project before lunch.",
       author: "Managing Partner, Elevate",
       since: "Client since 2024",
     },
@@ -591,7 +591,7 @@ export const projects: Project[] = [
       approach:
         "We started with the content model, sitting with the team to understand how they describe projects, people and services. The design centres on a drag-to-design hero where visitors can move layout blocks around, paired with oversized editorial type and generous white space so the work does the talking. We built the site on a headless stack with static generation, optimised images and minimal JavaScript, then configured a block-based CMS with live previews. Every component was documented, so the team can assemble new pages without breaking the design.",
       results:
-        "The new site scores 98 for Lighthouse performance on mobile and loads in under a second on a typical connection. Enquiries rose by 72% in the first quarter, and the studio now publishes a case study in about ten minutes — so the portfolio stays current. The drag-to-design hero has become a talking point in pitches, and two clients have asked for something similar on their own sites.",
+        "The new site scores 98 for Lighthouse performance on mobile and loads in under a second on a typical connection. Enquiries rose by 72% in the first quarter, and the studio now publishes a case study in about ten minutes - so the portfolio stays current. The drag-to-design hero has become a talking point in pitches, and two clients have asked for something similar on their own sites.",
       clientQuote:
         "“We finally have a website we are proud to send people to. It’s fast, it’s fun, and our designers update it themselves without asking a developer for help.”",
     },
@@ -630,7 +630,7 @@ export const projects: Project[] = [
     accent: "grape",
     cover: { src: "/assets/inner/ui-shop.webp", w: 1600, h: 900, alt: "Closet Club store screens: product grids, checkout and a “Declutter your closet” hero" },
     coverBg: "#6a4b97",
-    description: "A pre-loved fashion marketplace redesigned around trust and speed — checkout completion up by almost half.",
+    description: "A pre-loved fashion marketplace redesigned around trust and speed - checkout completion up by almost half.",
     timeline: "9 weeks",
     sticker: "Checkout +46%",
     intro: {
@@ -644,7 +644,7 @@ export const projects: Project[] = [
         { name: "Coral", hex: "#FF6F61" },
         { name: "Chalk", hex: "#F6F3F7", dark: true },
       ],
-      type: { display: "Display — Rounded geometric sans", body: "Body — UI sans, 3 weights" },
+      type: { display: "Display - Rounded geometric sans", body: "Body - UI sans, 3 weights" },
     },
     results: [
       { value: "+46%", label: "Checkout completion" },
@@ -694,12 +694,12 @@ export const projects: Project[] = [
     accent: "lav",
     cover: { src: "/assets/inner/motion.webp", w: 1120, h: 980, alt: "Pulse video editor interface with keyframe curves and a timeline on a violet gradient" },
     coverBg: "#b79be0",
-    description: "A motion language and launch film for a browser-based video editor — the trailer became its best-performing ad.",
+    description: "A motion language and launch film for a browser-based video editor - the trailer became its best-performing ad.",
     timeline: "6 weeks",
     sticker: "Trailer 1.2M views",
     intro: {
       challenge: "A browser-based video editor was launching version 2.0, but its marketing used static screenshots that made a fast, fluid tool look flat.",
-      approach: "We defined a motion language — springy easing, keyframe curves as a visual motif — and used it across a launch film, product tour and in-app micro-interactions.",
+      approach: "We defined a motion language - springy easing, keyframe curves as a visual motif - and used it across a launch film, product tour and in-app micro-interactions.",
     },
     brand: {
       detail: { src: "/assets/inner/motion.webp", w: 1120, h: 980, alt: "Pulse keyframe curve editor", position: "40% 40%" },
@@ -708,7 +708,7 @@ export const projects: Project[] = [
         { name: "Graphite", hex: "#1E1E24" },
         { name: "Pulse", hex: "#2EE6A6", dark: true },
       ],
-      type: { display: "Display — Wide grotesk", body: "Body — Mono for UI labels" },
+      type: { display: "Display - Wide grotesk", body: "Body - Mono for UI labels" },
     },
     results: [
       { value: "1.2M", label: "Trailer views" },
@@ -718,7 +718,7 @@ export const projects: Project[] = [
     quote: { text: "The trailer made people feel how fast Pulse is before they ever opened it.", author: "Founder, Pulse", since: "Client since 2024" },
     story: {
       lead: "Giving a fast, fluid product the motion language it deserved.",
-      challenge: "Pulse lets creators edit video in the browser with surprisingly little lag, but its website and ads relied on static screenshots and a feature list. Prospects compared it to desktop editors on paper and assumed it would feel slow. The 2.0 release added real-time collaboration and a new keyframe editor — features that only make sense when you see them move. The team had six weeks until launch and no in-house motion designer.",
+      challenge: "Pulse lets creators edit video in the browser with surprisingly little lag, but its website and ads relied on static screenshots and a feature list. Prospects compared it to desktop editors on paper and assumed it would feel slow. The 2.0 release added real-time collaboration and a new keyframe editor - features that only make sense when you see them move. The team had six weeks until launch and no in-house motion designer.",
       approach: "We started by defining how Pulse should move: quick in, gentle out, with a little spring that echoes the keyframe curves at the heart of the product. That language shaped a ninety-second launch film, a set of short feature loops for social and the website, and a library of UI micro-interactions the product team implemented in the app. We storyboarded with the founders, captured real interface footage at high frame rates and composited it with bold typography so every claim was shown, not just said.",
       results: "The launch film passed 1.2 million views and became Pulse’s best-performing ad, while free-trial sign-ups rose by 58% in launch month. The product team now uses more than forty documented animations, so new features ship with motion that feels consistent from the first release. Sales demos open with the trailer, which saves several minutes of explanation on every call.",
       clientQuote: "“We’d been trying to describe how fast Pulse feels for a year. They showed it in ninety seconds.”",
@@ -764,8 +764,8 @@ export const workIntro = {
   eyebrow: "What we make",
   heading: "Work that earns its place on the screen",
   paragraphs: [
-    "Every project on this page started with a business problem, not a mood board. We are a remote-first digital agency that designs and builds brand identities, websites, product interfaces, motion and marketing campaigns for ambitious companies — from neighbourhood cafés finding their voice to fintech platforms explaining complex products in plain English.",
-    "Our portfolio spans food and drink, beauty and wellness, fintech and SaaS, real estate, hospitality and creative services. The sectors change, but the approach stays the same: we dig into who the audience really is, what they need to believe and where the brand has to show up. Then we design a system that works everywhere it lands — on a coffee cup, a dashboard, a billboard or a fifteen-second reel.",
+    "Every project on this page started with a business problem, not a mood board. We are a remote-first digital agency that designs and builds brand identities, websites, product interfaces, motion and marketing campaigns for ambitious companies - from neighbourhood cafés finding their voice to fintech platforms explaining complex products in plain English.",
+    "Our portfolio spans food and drink, beauty and wellness, fintech and SaaS, real estate, hospitality and creative services. The sectors change, but the approach stays the same: we dig into who the audience really is, what they need to believe and where the brand has to show up. Then we design a system that works everywhere it lands - on a coffee cup, a dashboard, a billboard or a fifteen-second reel.",
     "Most of our engagements combine several disciplines. A rebrand usually needs a new website; a product launch usually needs motion and paid social; a fresh interface usually needs copy that makes it click. Keeping strategy, design, development and content under one roof means fewer hand-offs, faster decisions and work that feels like it came from one confident voice.",
     "Use the filters above to browse by discipline, or open any case study to see the brief, the thinking behind it, the deliverables we shipped and the numbers that followed.",
   ],
@@ -773,7 +773,7 @@ export const workIntro = {
     eyebrow: "How we measure success",
     heading: "Pretty is not the finish line",
     cards: [
-      { title: "Business results", body: "We agree the metrics before we design a pixel — enquiries, sales, sign-ups, demo requests or footfall — and report against them after launch, not just on launch day." },
+      { title: "Business results", body: "We agree the metrics before we design a pixel - enquiries, sales, sign-ups, demo requests or footfall - and report against them after launch, not just on launch day." },
       { title: "Audience response", body: "Engagement, saves, shares and time on page tell us whether people actually care. We test early versions with real users and keep refining whatever lands best." },
       { title: "Brands that last", body: "Great work should still be working a year later. We hand over guidelines, components and CMS set-ups your team can run with long after the files are delivered." },
     ],
@@ -795,7 +795,7 @@ export const workTestimonials = {
   eyebrow: "Kind words",
   heading: "Clients who popped",
   items: [
-    { quote: "They didn’t just design a logo — they gave our café a personality people want to photograph.", role: "Founder", company: "Fifth Sip Café", initial: "F", card: "bg-white text-ink", mark: "text-blush-ink", avatar: "bg-blush text-white", tilt: "rotate-1", offset: "" },
+    { quote: "They didn’t just design a logo - they gave our café a personality people want to photograph.", role: "Founder", company: "Fifth Sip Café", initial: "F", card: "bg-white text-ink", mark: "text-blush-ink", avatar: "bg-blush text-white", tilt: "rotate-1", offset: "" },
     { quote: "Fast, funny and frighteningly good. Our new site doubled demo requests in the first month.", role: "Head of Marketing", company: "Liquidity", initial: "H", card: "bg-grape text-white", mark: "text-sunbeam", avatar: "bg-sunbeam text-ink", tilt: "-rotate-1", offset: "lg:mt-10" },
     { quote: "The reels they made for our launch outperformed everything we’d posted before.", role: "Brand Manager", company: "Radiance Beauty", initial: "B", card: "bg-white text-ink", mark: "text-lagoon", avatar: "bg-lagoon text-white", tilt: "rotate-1", offset: "" },
   ],
@@ -819,6 +819,6 @@ export const marquees = {
 export const workCta = {
   eyebrow: "Let’s build something",
   heading: ["Extraordinary", "together"],
-  body: "Got a project that deserves to pop? Tell us about it — we reply within a day.",
+  body: "Got a project that deserves to pop? Tell us about it - we reply within a day.",
   cta: { label: "Start a project", href: "/contact" },
 };

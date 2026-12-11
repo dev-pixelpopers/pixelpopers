@@ -12,14 +12,14 @@ class BrandIdentitySections
     use BuildsPageSectionsFromDefaults;
 
     public const SECTIONS = [
-        'hero' => 'Hero — brand book stack',
+        'hero' => 'Hero - brand book stack',
         'contents' => 'Brand book contents strip',
-        'logo' => 'Logo anatomy — “Every curve has a reason”',
-        'colour' => 'Colour system — swatches',
+        'logo' => 'Logo anatomy - “Every curve has a reason”',
+        'colour' => 'Colour system - swatches',
         'type' => 'Typography specimen',
-        'wild' => 'Brand in the wild — photos',
+        'wild' => 'Brand in the wild - photos',
         'kit' => 'Stationery kit (dark desk)',
-        'glow' => 'The glow-up — before & after slider',
+        'glow' => 'The glow-up - before & after slider',
         'chapters' => 'Four chapters (process books)',
     ];
 
@@ -131,11 +131,11 @@ has a reason',
         ],
         'type' => [
             'heading' => 'Typography',
-            'displayLabel' => 'Display — Nevera',
+            'displayLabel' => 'Display - Nevera',
             'displaySample' => 'Pop! Wow. Yes.',
-            'bodyLabel' => 'Body — Haas Grot Disp',
+            'bodyLabel' => 'Body - Haas Grot Disp',
             'bodySample' => 'A typeface pairing with attitude: loud, rounded headlines meet a crisp, friendly grotesk that stays readable at every size.',
-            'copyLabel' => 'Running copy — Archivo',
+            'copyLabel' => 'Running copy - Archivo',
             'weights' => [
                 [
                     'label' => 'Light',

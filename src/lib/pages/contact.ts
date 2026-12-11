@@ -10,7 +10,7 @@ export const CONTACT_EMAIL = "hello@pixelpopers.com";
 export const contactMeta = {
   title: "Contact Pixel Popers | Start a Project or Say Hello",
   description:
-    "Got a project? Tell Pixel Popers about it. Email hello@pixelpopers.com, book a free 30-minute call or send a brief — the founders reply within one working day.",
+    "Got a project? Tell Pixel Popers about it. Email hello@pixelpopers.com, book a free 30-minute call or send a brief - the founders reply within one working day.",
 };
 
 export const contactHero = {
@@ -42,7 +42,7 @@ export const nextSteps = {
   items: [
     { n: "1", title: "We read it", body: "A real human reads your brief and replies within a day.", card: "bg-blush text-white", tilt: "rotate-[1.5deg]" },
     { n: "2", title: "We chat", body: "A 30-minute call to understand your goals and vibe.", card: "bg-lagoon text-white", tilt: "-rotate-1" },
-    { n: "3", title: "We propose", body: "A clear plan, timeline and quote — no surprises.", card: "bg-sunbeam text-ink", tilt: "rotate-[1.5deg]" },
+    { n: "3", title: "We propose", body: "A clear plan, timeline and quote - no surprises.", card: "bg-sunbeam text-ink", tilt: "rotate-[1.5deg]" },
   ],
 };
 
@@ -59,11 +59,11 @@ export const channels = {
 
 export const chatFaq = {
   heading: ["Before you", "hit send"],
-  sub: "The questions we hear most — answered.",
+  sub: "The questions we hear most - answered.",
   items: [
-    { q: "What’s your minimum project size?", a: "Most projects start around $5k, but tell us your budget — we’ll find a way to make it pop.", bubble: "bg-blush" },
+    { q: "What’s your minimum project size?", a: "Most projects start around $5k, but tell us your budget - we’ll find a way to make it pop.", bubble: "bg-blush" },
     { q: "Do you work with clients abroad?", a: "Yes! We’re remote-first and work with brands all over the world.", bubble: "bg-grape" },
-    { q: "How fast can you start?", a: "Usually within 2 weeks of signing — sooner for small sprints.", bubble: "bg-lagoon" },
+    { q: "How fast can you start?", a: "Usually within 2 weeks of signing - sooner for small sprints.", bubble: "bg-lagoon" },
   ],
 };
 
@@ -78,15 +78,15 @@ export const afterSend = {
     },
     {
       title: "A real reply within one working day",
-      body: "Within one working day you will get a personal reply with a few follow-up questions and a link to book a free 30-minute discovery call at a time that suits you. If you have already shared a detailed brief, we may skip straight to suggested dates. Prefer to keep things on email? That is completely fine too — we will happily work at whatever pace suits you.",
+      body: "Within one working day you will get a personal reply with a few follow-up questions and a link to book a free 30-minute discovery call at a time that suits you. If you have already shared a detailed brief, we may skip straight to suggested dates. Prefer to keep things on email? That is completely fine too - we will happily work at whatever pace suits you.",
     },
     {
       title: "A friendly discovery call",
-      body: "On the call we talk through your goals, audience, timeline and budget, and you can ask us anything — how we work, who would be on your team and what similar projects have looked like. It is a conversation, not a sales pitch. Afterwards we send a short written recap, so everyone is on the same page before a single pixel moves.",
+      body: "On the call we talk through your goals, audience, timeline and budget, and you can ask us anything - how we work, who would be on your team and what similar projects have looked like. It is a conversation, not a sales pitch. Afterwards we send a short written recap, so everyone is on the same page before a single pixel moves.",
     },
     {
       title: "A clear, fixed proposal",
-      body: "Within three to five working days you receive a written proposal with a recommended scope, a fixed project price or monthly retainer, a realistic timeline and the names of the people who will do the work. Once you are happy, we sign, book a kick-off workshop and get poppin'. Nothing starts — and nothing is invoiced — until you have said yes.",
+      body: "Within three to five working days you receive a written proposal with a recommended scope, a fixed project price or monthly retainer, a realistic timeline and the names of the people who will do the work. Once you are happy, we sign, book a kick-off workshop and get poppin'. Nothing starts - and nothing is invoiced - until you have said yes.",
     },
   ],
 };
@@ -105,13 +105,13 @@ export const whereWhen = {
     {
       tag: "Mon–Fri · 9–6 UK",
       title: "Studio hours",
-      body: "Our core hours are Monday to Friday, 9am to 6pm UK time, with overlap built in for clients in other time zones. We avoid weekend work so the crew stays fresh and creative — but launches don't always respect calendars, so we always plan cover for go-live days.",
+      body: "Our core hours are Monday to Friday, 9am to 6pm UK time, with overlap built in for clients in other time zones. We avoid weekend work so the crew stays fresh and creative - but launches don't always respect calendars, so we always plan cover for go-live days.",
       chip: "bg-lagoon text-white",
     },
     {
       tag: "< 1 working day",
       title: "Response times",
-      body: "We answer new enquiries within one working day and existing clients within four working hours. Retainer clients get a shared Slack channel, and urgent fixes on live websites we build and host are picked up the same day — usually within the hour.",
+      body: "We answer new enquiries within one working day and existing clients within four working hours. Retainer clients get a shared Slack channel, and urgent fixes on live websites we build and host are picked up the same day - usually within the hour.",
       chip: "bg-sunbeam text-ink",
     },
   ],
@@ -122,7 +122,7 @@ export const contactTestimonials = {
   heading: "People who said hi first",
   items: [
     {
-      quote: "They didn’t just design a logo — they gave our café a personality people want to photograph.",
+      quote: "They didn’t just design a logo - they gave our café a personality people want to photograph.",
       role: "Founder",
       company: "Fifth Sip Café",
       initial: "F",

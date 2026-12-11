@@ -1,5 +1,5 @@
 /*
-  Blog data — Figma frames 335:21 "06 — Blog" and 336:21 "07 — Blog Post".
+  Blog data - Figma frames 335:21 "06 - Blog" and 336:21 "07 - Blog Post".
   The home page's blog section features four of these posts. The
   featured post ("How Digital Marketing…") carries the Figma article copy;
   every other post has its own original long-form article.
@@ -10,7 +10,10 @@ export type Category =
 export type Tone = "blush" | "lagoon" | "sunbeam" | "grape";
 
 export type Block =
+  /** `text` may hold simple inline HTML (bold, italic, links) from the CMS editor. */
   | { type: "p"; text: string }
+  /** A run of formatted text from the CMS editor or a Word import (cleaned HTML). */
+  | { type: "rich"; html: string }
   | { type: "h2"; text: string }
   | { type: "list"; items: string[] }
   | { type: "quote"; text: string }
@@ -89,12 +92,12 @@ export const authorBios: Record<
   "James Allen": {
     short:
       "Co-Founder & Head of Strategy at Pixel Popers. Turns fuzzy goals into plans that ship.",
-    long: "James co-founded Pixel Popers in 2019 and leads strategy across every project, from the first workshop to the launch-day dashboard. He has planned campaigns, content programmes and go-to-market launches for start-ups, retailers and service businesses, and is happiest when a sticky-note wall turns into a plan the whole team believes in. He writes about marketing, content and the numbers that actually matter — and keeps a running list of the worst jargon he hears in meetings.",
+    long: "James co-founded Pixel Popers in 2019 and leads strategy across every project, from the first workshop to the launch-day dashboard. He has planned campaigns, content programmes and go-to-market launches for start-ups, retailers and service businesses, and is happiest when a sticky-note wall turns into a plan the whole team believes in. He writes about marketing, content and the numbers that actually matter - and keeps a running list of the worst jargon he hears in meetings.",
   },
   "Adan J.": {
     short:
       "Partner & Technical Lead at Pixel Popers. Makes fast, accessible things that feel lovely to use.",
-    long: "Adan is a partner at Pixel Popers and leads the studio’s design-engineering team. He has shipped websites, web apps and design systems for brands across hospitality, property, finance and e-commerce, with a soft spot for performance budgets and well-named components. He writes about UI/UX, development and the small details that make digital products feel effortless — and will happily talk your ear off about accessibility over a long lunch.",
+    long: "Adan is a partner at Pixel Popers and leads the studio’s design-engineering team. He has shipped websites, web apps and design systems for brands across hospitality, property, finance and e-commerce, with a soft spot for performance budgets and well-named components. He writes about UI/UX, development and the small details that make digital products feel effortless - and will happily talk your ear off about accessibility over a long lunch.",
   },
 };
 
@@ -120,7 +123,7 @@ export const posts: Post[] = [
       height: 841,
     },
     excerpt:
-      "Having a great product is only one part of building a successful business. Customers also need to discover you, understand what you offer — and have a reason to choose you.",
+      "Having a great product is only one part of building a successful business. Customers also need to discover you, understand what you offer - and have a reason to choose you.",
     description:
       "A no-jargon guide to digital marketing for small businesses: get visible, know your audience, build a content engine, measure what matters and follow a simple 30-day plan.",
     tags: ["Marketing", "SEO", "Growth", "Branding"],
@@ -131,7 +134,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "That’s where digital marketing comes in. Done right, it turns strangers into fans and fans into loyal customers — without shouting louder than everyone else.",
+        text: "That’s where digital marketing comes in. Done right, it turns strangers into fans and fans into loyal customers - without shouting louder than everyone else.",
       },
       { type: "h2", text: "Why visibility matters" },
       {
@@ -140,7 +143,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "Visibility isn’t about being everywhere at once. It’s about being findable in the three or four places your customers already trust — a Google search, a friend’s Instagram story, a newsletter they actually open. When your brand turns up consistently in those moments, people start to recognise you before they ever need you, and that recognition makes the eventual click feel like an easy decision rather than a gamble.",
+        text: "Visibility isn’t about being everywhere at once. It’s about being findable in the three or four places your customers already trust - a Google search, a friend’s Instagram story, a newsletter they actually open. When your brand turns up consistently in those moments, people start to recognise you before they ever need you, and that recognition makes the eventual click feel like an easy decision rather than a gamble.",
       },
       {
         type: "p",
@@ -157,7 +160,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "The easiest way to get specific is to write a one-page audience snapshot — no jargon, no 40-slide persona deck. We ask every client to answer four questions before we plan a single campaign:",
+        text: "The easiest way to get specific is to write a one-page audience snapshot - no jargon, no 40-slide persona deck. We ask every client to answer four questions before we plan a single campaign:",
       },
       {
         type: "list",
@@ -185,13 +188,13 @@ export const posts: Post[] = [
           "Show up where your customers already are.",
           "Lead with a clear, memorable brand.",
           "Create content worth sharing.",
-          "Measure everything — then double down.",
+          "Measure everything - then double down.",
         ],
       },
       { type: "h2", text: "Content that converts" },
       {
         type: "p",
-        text: "Great content answers the questions your customers are already asking — then gives them one clear next step. Every post, reel or email should earn attention and point somewhere useful.",
+        text: "Great content answers the questions your customers are already asking - then gives them one clear next step. Every post, reel or email should earn attention and point somewhere useful.",
       },
       {
         type: "stats",
@@ -216,16 +219,16 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "Start with one “hero” piece a month — a guide, a case study or a short video — and slice it into smaller pieces for social, email and search. A 1,200-word guide can become five carousel posts, two short reels, a newsletter and a handful of answers for your FAQ page. Same idea, many doors in.",
+        text: "Start with one “hero” piece a month - a guide, a case study or a short video - and slice it into smaller pieces for social, email and search. A 1,200-word guide can become five carousel posts, two short reels, a newsletter and a handful of answers for your FAQ page. Same idea, many doors in.",
       },
       {
         type: "p",
-        text: "Keep your tone of voice consistent across all of them. If your website sounds like a bank and your Instagram sounds like a stand-up comedian, people won’t connect the two — and they definitely won’t remember either.",
+        text: "Keep your tone of voice consistent across all of them. If your website sounds like a bank and your Instagram sounds like a stand-up comedian, people won’t connect the two - and they definitely won’t remember either.",
       },
       { type: "h2", text: "Measure, then pop" },
       {
         type: "p",
-        text: "Pick three numbers that matter — not thirty. Track them monthly, kill what doesn’t work and double down on what does.",
+        text: "Pick three numbers that matter - not thirty. Track them monthly, kill what doesn’t work and double down on what does.",
       },
       {
         type: "steps",
@@ -237,7 +240,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "Most importantly, give every channel a single job. Social builds awareness, search captures intent and email nurtures the people who already like you. When each channel knows its role, reporting gets simpler — and your budget stops leaking into activity that looks busy but doesn’t move the needle.",
+        text: "Most importantly, give every channel a single job. Social builds awareness, search captures intent and email nurtures the people who already like you. When each channel knows its role, reporting gets simpler - and your budget stops leaking into activity that looks busy but doesn’t move the needle.",
       },
       {
         type: "callout",
@@ -266,7 +269,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "Digital marketing works best when it feels less like advertising and more like being genuinely useful in public. Be clear, be consistent, be a little bit brave — and your customers will happily do the rest of the talking for you.",
+        text: "Digital marketing works best when it feels less like advertising and more like being genuinely useful in public. Be clear, be consistent, be a little bit brave - and your customers will happily do the rest of the talking for you.",
       },
     ],
     comments: [
@@ -307,7 +310,7 @@ export const posts: Post[] = [
     excerpt:
       "Half a second is all you get. Here’s how a confident identity earns the pause.",
     description:
-      "Why distinctive, confident brands stop the scroll — what “bold” really means, the numbers behind recognition and a five-step plan to make your brand bolder this quarter.",
+      "Why distinctive, confident brands stop the scroll - what “bold” really means, the numbers behind recognition and a five-step plan to make your brand bolder this quarter.",
     tags: ["Branding", "Identity", "Social"],
     body: [
       {
@@ -321,7 +324,7 @@ export const posts: Post[] = [
       { type: "h2", text: "Recognition beats attention" },
       {
         type: "p",
-        text: "Attention is cheap — a loud sound or a flashing graphic can grab it for a moment. Recognition is different. It’s the moment someone sees a sliver of your feed or packaging and knows it’s you without reading a word. That’s what turns a passing glance into trust, and trust into a purchase.",
+        text: "Attention is cheap - a loud sound or a flashing graphic can grab it for a moment. Recognition is different. It’s the moment someone sees a sliver of your feed or packaging and knows it’s you without reading a word. That’s what turns a passing glance into trust, and trust into a purchase.",
       },
       {
         type: "p",
@@ -339,10 +342,10 @@ export const posts: Post[] = [
       {
         type: "list",
         items: [
-          "A clear point of view — they stand for something specific and say it plainly.",
-          "A restricted palette — two or three colours used with conviction, not twelve used timidly.",
-          "Type with character — at least one typeface that couldn’t belong to anyone else.",
-          "A voice that sounds human — copy you could imagine a real person saying out loud.",
+          "A clear point of view - they stand for something specific and say it plainly.",
+          "A restricted palette - two or three colours used with conviction, not twelve used timidly.",
+          "Type with character - at least one typeface that couldn’t belong to anyone else.",
+          "A voice that sounds human - copy you could imagine a real person saying out loud.",
         ],
       },
       { type: "h2", text: "The numbers behind distinctiveness" },
@@ -372,7 +375,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "None of these numbers come from being louder. They come from being clearer and more consistent — the identity does more of the work, so every individual post doesn’t have to.",
+        text: "None of these numbers come from being louder. They come from being clearer and more consistent - the identity does more of the work, so every individual post doesn’t have to.",
       },
       { type: "h2", text: "Make your brand bolder this quarter" },
       {
@@ -386,7 +389,7 @@ export const posts: Post[] = [
           "Pick one hero colour and use it everywhere for a month",
           "Rewrite your bio and homepage headline in plain, confident language",
           "Create three reusable post templates built on your assets",
-          "Notice what people comment on — then lean into it",
+          "Notice what people comment on - then lean into it",
         ],
       },
       {
@@ -407,7 +410,7 @@ export const posts: Post[] = [
       { type: "h2", text: "Brave, not reckless" },
       {
         type: "p",
-        text: "One last thing: bold brands still do their homework. Every brave choice we make for a client is rooted in research — who the audience is, what competitors look like and where the gaps are. Boldness without strategy is just noise; strategy without boldness is invisible. Put the two together and the scroll starts working for you, not against you.",
+        text: "One last thing: bold brands still do their homework. Every brave choice we make for a client is rooted in research - who the audience is, what competitors look like and where the gaps are. Boldness without strategy is just noise; strategy without boldness is invisible. Put the two together and the scroll starts working for you, not against you.",
       },
     ],
     comments: [
@@ -461,7 +464,7 @@ export const posts: Post[] = [
       { type: "h2", text: "2. Make the next step obvious" },
       {
         type: "p",
-        text: "Every screen should answer one question at a glance: what do I do now? We use a single primary action per view, a clear visual hierarchy and labels that describe outcomes (“Send invoice”) rather than mechanics (“Submit”). When we test prototypes, the first thing we watch for is hesitation — the half-second where someone’s cursor hovers, unsure.",
+        text: "Every screen should answer one question at a glance: what do I do now? We use a single primary action per view, a clear visual hierarchy and labels that describe outcomes (“Send invoice”) rather than mechanics (“Submit”). When we test prototypes, the first thing we watch for is hesitation - the half-second where someone’s cursor hovers, unsure.",
       },
       {
         type: "quote",
@@ -470,7 +473,7 @@ export const posts: Post[] = [
       { type: "h2", text: "3. Sweat the small feedback" },
       {
         type: "p",
-        text: "Micro-interactions do a lot of quiet heavy lifting. A button that subtly presses in, a form field that confirms a valid email as you type, a message that says exactly what just happened — these tiny moments build confidence. They tell people the product is listening.",
+        text: "Micro-interactions do a lot of quiet heavy lifting. A button that subtly presses in, a form field that confirms a valid email as you type, a message that says exactly what just happened - these tiny moments build confidence. They tell people the product is listening.",
       },
       {
         type: "list",
@@ -478,7 +481,7 @@ export const posts: Post[] = [
           "Respond to every tap or click within 100 milliseconds.",
           "Show progress for anything that takes longer than a second.",
           "Write error messages that explain how to fix the problem.",
-          "Celebrate completions — a little delight goes a long way.",
+          "Celebrate completions - a little delight goes a long way.",
         ],
       },
       { type: "h2", text: "4. Design with real content" },
@@ -526,7 +529,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "Don’t forget accessibility while you test. Check colour contrast, try every flow with only a keyboard and run a screen reader over the key pages. Accessible products are easier for everyone to use, not just the people who rely on assistive technology — and they tend to rank better in search, too.",
+        text: "Don’t forget accessibility while you test. Check colour contrast, try every flow with only a keyboard and run a screen reader over the key pages. Accessible products are easier for everyone to use, not just the people who rely on assistive technology - and they tend to rank better in search, too.",
       },
       {
         type: "callout",
@@ -538,7 +541,7 @@ export const posts: Post[] = [
       { type: "h2", text: "Enjoyment is a feature" },
       {
         type: "p",
-        text: "Usability gets people through the door; enjoyment brings them back. Once the fundamentals are solid, we look for small, appropriate moments of personality — a playful empty state, a satisfying animation when a task is done, a line of copy that makes someone smile. It’s the difference between a tool people tolerate and a product they recommend to their friends.",
+        text: "Usability gets people through the door; enjoyment brings them back. Once the fundamentals are solid, we look for small, appropriate moments of personality - a playful empty state, a satisfying animation when a task is done, a line of copy that makes someone smile. It’s the difference between a tool people tolerate and a product they recommend to their friends.",
       },
     ],
     comments: [
@@ -571,14 +574,14 @@ export const posts: Post[] = [
       bg: "sunbeam",
     },
     excerpt:
-      "From one scrappy idea to a full launch — the plan, the visuals and the results.",
+      "From one scrappy idea to a full launch - the plan, the visuals and the results.",
     description:
-      "How we launched Snack Bar on a tiny budget: one sharp campaign idea, thumb-stopping visuals, a three-wave launch plan and the results — plus what you can borrow.",
+      "How we launched Snack Bar on a tiny budget: one sharp campaign idea, thumb-stopping visuals, a three-wave launch plan and the results - plus what you can borrow.",
     tags: ["Marketing", "Campaigns", "Social"],
     body: [
       {
         type: "p",
-        text: "Snack Bar came to us with a great product, a tiny launch budget and a very crowded shelf. Their brief was refreshingly honest: “We need people to notice us, try us and tell their friends — in that order.”",
+        text: "Snack Bar came to us with a great product, a tiny launch budget and a very crowded shelf. Their brief was refreshingly honest: “We need people to notice us, try us and tell their friends - in that order.”",
       },
       {
         type: "p",
@@ -587,7 +590,7 @@ export const posts: Post[] = [
       { type: "h2", text: "Start with one sharp idea" },
       {
         type: "p",
-        text: "Every strong campaign hangs off a single idea you can explain in a sentence. After two workshops and a wall of sticky notes, we landed on “Bold flavour for boring afternoons” — a line that gave us a villain (the 3pm slump), a hero (the snack) and a tone of voice (cheeky, upbeat, a little rebellious).",
+        text: "Every strong campaign hangs off a single idea you can explain in a sentence. After two workshops and a wall of sticky notes, we landed on “Bold flavour for boring afternoons” - a line that gave us a villain (the 3pm slump), a hero (the snack) and a tone of voice (cheeky, upbeat, a little rebellious).",
       },
       {
         type: "p",
@@ -630,7 +633,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "Creators were briefed with a single page rather than a script. We shared the idea, the assets and three things we’d love them to show, then let them make it their own. The posts that performed best were the least polished — real afternoons, real desks, real slumps being rescued by a very green snack.",
+        text: "Creators were briefed with a single page rather than a script. We shared the idea, the assets and three things we’d love them to show, then let them make it their own. The posts that performed best were the least polished - real afternoons, real desks, real slumps being rescued by a very green snack.",
       },
       { type: "h2", text: "The results" },
       {
@@ -675,7 +678,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "And keep listening after launch. The best ideas for Snack Bar’s second campaign came straight from the comments on the first one — including a flavour name we’d never have dared to suggest ourselves.",
+        text: "And keep listening after launch. The best ideas for Snack Bar’s second campaign came straight from the comments on the first one - including a flavour name we’d never have dared to suggest ourselves.",
       },
     ],
     comments: [
@@ -707,14 +710,14 @@ export const posts: Post[] = [
       height: 980,
     },
     excerpt:
-      "Animation should explain, guide and delight — never just decorate. Here’s how.",
+      "Animation should explain, guide and delight - never just decorate. Here’s how.",
     description:
       "Meaningful motion design: the three jobs of animation, how to give your brand a motion language, performance-first web animation and where to start.",
     tags: ["Motion", "Animation", "Web"],
     body: [
       {
         type: "p",
-        text: "Motion is having a moment. Every brand wants animated logos, scroll-triggered effects and looping social videos. But a lot of motion on the web today is decoration for its own sake — things spin, bounce and fade simply because they can.",
+        text: "Motion is having a moment. Every brand wants animated logos, scroll-triggered effects and looping social videos. But a lot of motion on the web today is decoration for its own sake - things spin, bounce and fade simply because they can.",
       },
       {
         type: "p",
@@ -728,9 +731,9 @@ export const posts: Post[] = [
       {
         type: "list",
         items: [
-          "Explain — show how something works, how parts connect or how a process unfolds.",
-          "Guide — direct attention to what matters next, or show where something came from.",
-          "Delight — add personality at the right moment, so a brand feels human and memorable.",
+          "Explain - show how something works, how parts connect or how a process unfolds.",
+          "Guide - direct attention to what matters next, or show where something came from.",
+          "Delight - add personality at the right moment, so a brand feels human and memorable.",
         ],
       },
       {
@@ -768,7 +771,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "The result is motion that feels coherent whether it’s on a website, in a social ad or on a trade-show screen. People may not consciously notice it, but they feel the consistency — and it makes the brand feel more crafted and trustworthy.",
+        text: "The result is motion that feels coherent whether it’s on a website, in a social ad or on a trade-show screen. People may not consciously notice it, but they feel the consistency - and it makes the brand feel more crafted and trustworthy.",
       },
       { type: "h2", text: "Performance first, always" },
       {
@@ -781,7 +784,7 @@ export const posts: Post[] = [
           "Animate transform and opacity wherever possible",
           "Respect reduced-motion settings with calmer alternatives",
           "Load heavy animations only when they scroll into view",
-          "Test on real, slightly old devices — not just new laptops",
+          "Test on real, slightly old devices - not just new laptops",
         ],
       },
       {
@@ -791,7 +794,7 @@ export const posts: Post[] = [
       { type: "h2", text: "Motion beyond the website" },
       {
         type: "p",
-        text: "The same principles apply on social. Short, looping videos that make one point clearly will outperform long, busy edits almost every time. Design for the sound off, put the hook in the first second and make sure your brand assets — colour, type, logo — appear early enough that people know who they’re watching before they scroll on.",
+        text: "The same principles apply on social. Short, looping videos that make one point clearly will outperform long, busy edits almost every time. Design for the sound off, put the hook in the first second and make sure your brand assets - colour, type, logo - appear early enough that people know who they’re watching before they scroll on.",
       },
       {
         type: "p",
@@ -826,7 +829,7 @@ export const posts: Post[] = [
       {
         name: "Elif T.",
         when: "1 week ago",
-        text: "Explain, guide, delight — such a clean way to critique motion work.",
+        text: "Explain, guide, delight - such a clean way to critique motion work.",
         tone: "lagoon",
       },
       {
@@ -862,7 +865,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "Yet many small businesses still treat their site as an afterthought — a template set up years ago and left alone. Here’s why that’s costing you, and what a professional website should actually do.",
+        text: "Yet many small businesses still treat their site as an afterthought - a template set up years ago and left alone. Here’s why that’s costing you, and what a professional website should actually do.",
       },
       { type: "h2", text: "First impressions happen fast" },
       {
@@ -899,7 +902,7 @@ export const posts: Post[] = [
         items: [
           "Explain what you do, and who it’s for, within five seconds.",
           "Load quickly on any device, including patchy mobile connections.",
-          "Make the next step — call, book, buy or enquire — impossible to miss.",
+          "Make the next step - call, book, buy or enquire - impossible to miss.",
           "Be found on Google for the searches your customers actually make.",
           "Be easy for your team to update without calling a developer.",
         ],
@@ -911,7 +914,7 @@ export const posts: Post[] = [
       { type: "h2", text: "Speed, SEO and accessibility aren’t extras" },
       {
         type: "p",
-        text: "Search engines reward sites that are fast, well structured and accessible — and so do people. We build on modern frameworks like Next.js, optimise every image, write semantic HTML and follow accessibility guidelines from day one. That technical foundation means your content gets found, loads instantly and works for everyone, including people using screen readers or keyboards.",
+        text: "Search engines reward sites that are fast, well structured and accessible - and so do people. We build on modern frameworks like Next.js, optimise every image, write semantic HTML and follow accessibility guidelines from day one. That technical foundation means your content gets found, loads instantly and works for everyone, including people using screen readers or keyboards.",
       },
       {
         type: "p",
@@ -930,7 +933,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "Each stage has clear deliverables and sign-offs, so there are no surprises — and you end up with a site that’s easy to grow rather than one you’ll need to replace in two years.",
+        text: "Each stage has clear deliverables and sign-offs, so there are no surprises - and you end up with a site that’s easy to grow rather than one you’ll need to replace in two years.",
       },
       {
         type: "p",
@@ -946,7 +949,7 @@ export const posts: Post[] = [
       { type: "h2", text: "The bottom line" },
       {
         type: "p",
-        text: "A professional website isn’t a cost to minimise — it’s an asset that compounds. Every visitor it converts, every enquiry it captures and every search it ranks for keeps paying back long after launch day. If your current site is more of an apology than an advert, it might be time for a rethink.",
+        text: "A professional website isn’t a cost to minimise - it’s an asset that compounds. Every visitor it converts, every enquiry it captures and every search it ranks for keeps paying back long after launch day. If your current site is more of an apology than an advert, it might be time for a rethink.",
       },
       {
         type: "p",
@@ -984,7 +987,7 @@ export const posts: Post[] = [
     excerpt:
       "Swap corporate filler for words customers actually read, trust and act on.",
     description:
-      "How to write website copy that sounds human: write like you talk, lead with the reader, define your tone of voice, make pages scannable — and why good copy is good SEO.",
+      "How to write website copy that sounds human: write like you talk, lead with the reader, define your tone of voice, make pages scannable - and why good copy is good SEO.",
     tags: ["Content", "Copywriting", "SEO"],
     body: [
       {
@@ -993,7 +996,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "Great web copy does the opposite. It sounds like a real person who knows their stuff, talks to you directly and makes it obvious what to do next. Here’s how to write copy that sounds like you — on a good day.",
+        text: "Great web copy does the opposite. It sounds like a real person who knows their stuff, talks to you directly and makes it obvious what to do next. Here’s how to write copy that sounds like you - on a good day.",
       },
       { type: "h2", text: "Write like you talk (then tidy up)" },
       {
@@ -1007,7 +1010,7 @@ export const posts: Post[] = [
       { type: "h2", text: "Lead with the reader, not the company" },
       {
         type: "p",
-        text: "Count how many sentences on your homepage start with “we”. Then try flipping them. “We offer flexible plans” becomes “Pick a plan that fits your month.” Copy that focuses on the reader’s problem and outcome feels more relevant and more persuasive — and it naturally pushes you towards benefits rather than features.",
+        text: "Count how many sentences on your homepage start with “we”. Then try flipping them. “We offer flexible plans” becomes “Pick a plan that fits your month.” Copy that focuses on the reader’s problem and outcome feels more relevant and more persuasive - and it naturally pushes you towards benefits rather than features.",
       },
       { type: "h2", text: "A quick checklist for every page" },
       {
@@ -1020,7 +1023,7 @@ export const posts: Post[] = [
           "Would you be happy to read it aloud to a customer?",
         ],
       },
-      { type: "h2", text: "Find your voice — and write it down" },
+      { type: "h2", text: "Find your voice - and write it down" },
       {
         type: "p",
         text: "Your tone of voice is how your personality shows up in words. We help clients define theirs with three simple “this, not that” pairs, such as “confident, not arrogant”, “playful, not silly” and “clear, not clinical”. Add a short list of words you love and words you never use, and you have a voice guide anyone on your team can follow.",
@@ -1077,7 +1080,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "Most of all, be patient with yourself. Your first draft will sound stiff — everybody’s does. Read it aloud, cut the bits that make you cringe and keep the bits that sound like you on your best day.",
+        text: "Most of all, be patient with yourself. Your first draft will sound stiff - everybody’s does. Read it aloud, cut the bits that make you cringe and keep the bits that sound like you on your best day.",
       },
     ],
     comments: [
@@ -1098,9 +1101,9 @@ export const posts: Post[] = [
 ];
 
 export const blogMeta = {
-  title: "Blog — Ideas Worth Popping | Pixel Popers",
+  title: "Blog - Ideas Worth Popping | Pixel Popers",
   description:
-    "The Pixel Popers journal: practical guides on branding, UI/UX, web development, motion, content and digital marketing — written by the people doing the work.",
+    "The Pixel Popers journal: practical guides on branding, UI/UX, web development, motion, content and digital marketing - written by the people doing the work.",
 };
 
 export const blogHero = {
@@ -1111,7 +1114,7 @@ export const journalIntro = {
   eyebrow: "The journal",
   heading: "A playbook, not a press release",
   paragraphs: [
-    "The Pixel Popers journal is where our studio thinks out loud. Every article is written by the people doing the work — Adan, James and Barry — and draws on real projects, real launches and the occasional glorious mistake.",
+    "The Pixel Popers journal is where our studio thinks out loud. Every article is written by the people doing the work - Adan, James and Barry - and draws on real projects, real launches and the occasional glorious mistake.",
     "We write for founders, marketing leads and small teams who want practical advice they can use on Monday morning. You’ll find guides on brand identity and packaging, UI/UX and web design, digital marketing and SEO, motion graphics and the craft of writing copy that sounds human. No fluff, no recycled listicles and no jargon without an explanation.",
     "New articles land every couple of weeks, alongside free templates, checklists and behind-the-scenes breakdowns of how we approach a brief. Planning a rebrand, a new website or your next campaign? Start with the four guides below, or use the topic filters above to jump straight to what you need.",
   ],
@@ -1205,7 +1208,7 @@ export const trendingTags: { tag: string; tone: Tone | "white" }[] = [
 
 export const newsletter = {
   title: "Stay poppin’",
-  body: "One email a month with fresh ideas on branding, design and growth. No spam — pinky promise.",
+  body: "One email a month with fresh ideas on branding, design and growth. No spam - pinky promise.",
 };
 
 export function getPost(slug: string) {
@@ -1218,6 +1221,27 @@ export function relatedPosts(post: Post, n = 3) {
   const same = others.filter((p) => p.category === post.category);
   const rest = others.filter((p) => p.category !== post.category);
   return [...same, ...rest].slice(0, n);
+}
+
+/** Text without any HTML tags or entities (for counts, ids and labels). */
+export function stripTags(html: string) {
+  return html
+    .replace(/<[^>]*>/g, " ")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&[a-z#0-9]+;/gi, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/** The h2 headings inside a rich-text block, as plain text. */
+export function richHeadings(html: string) {
+  return [...html.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/gi)].map((m) => stripTags(m[1])).filter(Boolean);
+}
+
+/** Adds an id to every h2 in a rich-text block so the table of contents can link to it. */
+export function withHeadingIds(html: string) {
+  return html.replace(/<h2([^>]*)>([\s\S]*?)<\/h2>/gi, (_m, attrs: string, inner: string) => `<h2${attrs} id="${slugify(stripTags(inner))}">${inner}</h2>`);
 }
 
 export function slugify(text: string) {
@@ -1244,10 +1268,12 @@ export function wordCount(post: Post) {
         case "p":
         case "h2":
         case "quote":
-          return b.text;
+          return stripTags(b.text);
+        case "rich":
+          return stripTags(b.html);
         case "list":
         case "steps":
-          return b.items.join(" ");
+          return stripTags(b.items.join(" "));
         case "stats":
           return b.items.map((s) => `${s.value} ${s.label}`).join(" ");
         case "image":

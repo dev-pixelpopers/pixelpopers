@@ -20,7 +20,7 @@ import { dmCopy } from "./copy";
 import WhyUs from "@/components/inner/service/WhyUs";
 
 /*
-  Concept: the page is a growth dashboard. Figma frame 371:21 "03.3 — Service:
+  Concept: the page is a growth dashboard. Figma frame 371:21 "03.3 - Service:
   DIGITAL MARKETING". Collages (hero, channel orbit) are single-cell grids on
   desktop: every piece shares one cell and is placed with percentage margins,
   which resolve against the cell width so the collage scales as one. Below
@@ -246,7 +246,7 @@ export default function Sections({ service }: { service: ServiceDetail }) {
             />
           </div>
 
-          {/* Dashboard collage — 950 × 1023 Figma units, bleeding into the right gutter. */}
+          {/* Dashboard collage - 950 × 1023 Figma units, bleeding into the right gutter. */}
           <div
             aria-label="Live campaign dashboard with a sponsored post and new-result notifications"
             role="img"
@@ -486,7 +486,7 @@ export default function Sections({ service }: { service: ServiceDetail }) {
         </div>
       )}
 
-      {/* ── Process as story ads — hover / tap skips to the next frame ── */}
+      {/* ── Process as story ads - hover / tap skips to the next frame ── */}
       {service.hidden?.includes("process") ? null : (
       <section aria-labelledby="ads-title" className={`shell ${sectionGap}`}>
         <SectionTitle eyebrow={copy.ads.eyebrow} title={<span id="ads-title" className="whitespace-pre-line">{copy.ads.heading}</span>} />
@@ -505,7 +505,7 @@ export default function Sections({ service }: { service: ServiceDetail }) {
             const light = s.frame === "bg-sunbeam";
             return (
               <li key={i} className={`mx-auto w-full max-w-[22rem] sm:max-w-none ${s.tilt}`}>
-                <RevealCard as="div" label={`Step ${n}: ${step.title} — skip to the next frame`} className="block rounded-[2rem]">
+                <RevealCard as="div" label={`Step ${n}: ${step.title} - skip to the next frame`} className="block rounded-[2rem]">
                   <div className="grid overflow-hidden rounded-[2rem]">
                     <div className={`col-start-1 row-start-1 transition-[translate,opacity] duration-500 ease-[cubic-bezier(.2,.8,.2,1)] ${frontOut}`}>
                       <StoryAd story={{ ...s, tilt: "" }} slot={`story-${(i % stories.length) + 1}`} />

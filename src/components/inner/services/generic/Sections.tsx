@@ -5,7 +5,7 @@ import HeroSubheading from "@/components/inner/service/HeroSubheading";
 
 /*
   Hero for a service added in the CMS, which has no bespoke concept page of
-  its own (the six launch services each do — see ../registry.ts). Same
+  its own (the six launch services each do - see ../registry.ts). Same
   structure as theirs (breadcrumb, three-line headline, intro, button) so
   ServicePageMotion animates it the same way, with a big letter card in the
   service's accent colour as the art. The long-form copy, packages, FAQs and

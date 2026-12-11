@@ -2,7 +2,7 @@ import Image from "next/image";
 import Breadcrumb from "@/components/inner/Breadcrumb";
 import SectionTitle from "@/components/inner/SectionTitle";
 import { owners as defaultOwners, type Owner } from "@/lib/site-content";
-import { authorBios as defaultAuthorBios, formatDate, slugify, type Post } from "@/lib/pages/blog";
+import { authorBios as defaultAuthorBios, formatDate, richHeadings, slugify, stripTags, type Post } from "@/lib/pages/blog";
 import PostCard from "./PostCard";
 import PostCover from "./PostCover";
 
@@ -183,6 +183,10 @@ export function RelatedPosts({ posts }: { posts: Post[] }) {
 
 export function tocItems(post: Post) {
   return post.body.flatMap((b) =>
-    b.type === "h2" ? [{ id: slugify(b.text), label: b.text }] : [],
+    b.type === "h2"
+      ? [{ id: slugify(stripTags(b.text)), label: stripTags(b.text) }]
+      : b.type === "rich"
+        ? richHeadings(b.html).map((label) => ({ id: slugify(label), label }))
+        : [],
   );
 }

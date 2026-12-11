@@ -12,7 +12,7 @@ import SectionText from "@/components/inner/service/SectionText";
 import { brandCopy, type BrandCopy } from "./copy";
 
 /*
-  Concept: the page is a brand book. Figma frame 364:21 "03.1 — Service: BRAND
+  Concept: the page is a brand book. Figma frame 364:21 "03.1 - Service: BRAND
   IDENTITY". Collages (hero book stack, construction canvas, stationery
   flat-lay) are single-cell grids: every layer sits in the same cell and is
   placed with percentage margins (which resolve against the cell width, so
@@ -97,7 +97,7 @@ export default function Sections({ service }: { service: ServiceDetail }) {
             </a>
           </div>
 
-          {/* Book stack collage — 900 × ~930 Figma units, bleeding into the right gutter. */}
+          {/* Book stack collage - 900 × ~930 Figma units, bleeding into the right gutter. */}
           <div aria-hidden className="@container grid lg:-mt-[3.65vw] lg:-mr-[clamp(1.25rem,8.65vw,10.375rem)]">
             <div data-parallax="-6" className={`${layer} mt-[2.4%] ml-[37.06%] aspect-[500/660] w-[55.56%] rotate-[-10deg] rounded-[2.67cqw] bg-sunbeam ${cardShadow}`} />
             <div data-parallax="-3" className={`${layer} mt-[6.5%] ml-[18.7%] aspect-[500/660] w-[55.56%] rotate-[2deg] rounded-[2.67cqw] bg-lagoon ${cardShadow}`} />
@@ -308,7 +308,7 @@ export default function Sections({ service }: { service: ServiceDetail }) {
         </div>
       </section>
 
-      {/* ── Four chapters (process) — hover / tap flips a chapter to its page ── */}
+      {/* ── Four chapters (process) - hover / tap flips a chapter to its page ── */}
       {service.hidden?.includes("process") ? null : (
       <section id="chapters" aria-labelledby="chapters-title" className="shell mt-[clamp(4.5rem,9.4vw,11.25rem)] scroll-mt-8">
         <SectionTitle eyebrow={copy.chapters.eyebrow} title={<span id="chapters-title" className="whitespace-pre-line">{copy.chapters.heading}</span>} />
@@ -324,7 +324,7 @@ export default function Sections({ service }: { service: ServiceDetail }) {
             const n = String(i + 1).padStart(2, "0");
             return (
               <li key={i} className={`mx-auto w-full max-w-[24rem] sm:max-w-none ${c.tilt}`}>
-                <RevealCard as="div" label={`${copy.chapters.chapterWord} ${n}: ${step.title} — ${copy.chapters.flipLabel}`} className="block rounded-[clamp(0.625rem,0.73vw,0.875rem)] [perspective:1800px]">
+                <RevealCard as="div" label={`${copy.chapters.chapterWord} ${n}: ${step.title} - ${copy.chapters.flipLabel}`} className="block rounded-[clamp(0.625rem,0.73vw,0.875rem)] [perspective:1800px]">
                   <div className={`grid transition-transform duration-700 ease-[cubic-bezier(.2,.8,.2,1)] [transform-style:preserve-3d] ${flipOpen}`}>
                     {/* Front: the book spine */}
                     <div className={`@container col-start-1 row-start-1 overflow-hidden rounded-[clamp(0.625rem,0.73vw,0.875rem)] [backface-visibility:hidden] ${c.bg} ${c.tone} ${cardShadow}`}>
@@ -355,7 +355,7 @@ export default function Sections({ service }: { service: ServiceDetail }) {
                             {step.body}
                           </p>
                           <div className="mt-auto mb-[3.2cqw] flex items-center justify-between font-copy text-[max(0.625rem,3.4cqw)] text-ink/45">
-                            <span aria-hidden className="font-display">— {n} —</span>
+                            <span aria-hidden className="font-display">- {n} -</span>
                             <span aria-hidden className="font-bold">{copy.chapters.flipBack}</span>
                           </div>
                         </div>

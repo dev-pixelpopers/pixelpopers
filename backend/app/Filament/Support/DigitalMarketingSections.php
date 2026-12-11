@@ -64,7 +64,7 @@ class DigitalMarketingSections
         'social' => [
             'eyebrow' => 'Social media',
             'heading' => "Feeds that\nactually pop",
-            'intro' => 'We plan, shoot, design and post — a consistent feed with a clear look, a steady rhythm and content people save and share.',
+            'intro' => 'We plan, shoot, design and post - a consistent feed with a clear look, a steady rhythm and content people save and share.',
             'text' => 'As a social media marketing agency, we plan, design and create content that gives your brand a distinctive presence. From reels and carousels to campaigns and content calendars, we keep your feed consistent, your audience engaged and your brand worth following.',
             'calendar' => 'Content calendar · October',
         ],
@@ -91,12 +91,12 @@ class DigitalMarketingSections
             'query' => 'best specialty coffee near me',
             'result' => [
                 'url' => 'fifthsip.cafe › menu',
-                'title' => 'Fifth Sip — Specialty Coffee & Brunch | Order Online',
+                'title' => 'Fifth Sip - Specialty Coffee & Brunch | Order Online',
                 'rating' => '4.9 (1,204)',
                 'description' => 'Open now  ·  Freshly roasted beans, brunch all day and the best flat white in town.',
             ],
             'others' => [
-                ['url' => 'anothercafe.com › about', 'title' => 'Another Café — Coffee Shop'],
+                ['url' => 'anothercafe.com › about', 'title' => 'Another Café - Coffee Shop'],
                 ['url' => 'directory.com › coffee', 'title' => 'Top 10 Coffee Shops (2026)'],
             ],
         ],
@@ -117,33 +117,33 @@ class DigitalMarketingSections
     public static function schema(): array
     {
         return [
-            SchemaComponents\Text::make('Every word in the page’s design sections. Each box shows the design’s wording in grey — leave it empty to keep that, or type to replace it. Descriptions show under each section’s visual.'),
+            SchemaComponents\Text::make('Every word in the page’s design sections. Each box shows the design’s wording in grey - leave it empty to keep that, or type to replace it. Descriptions show under each section’s visual.'),
 
-            self::section('Hero — campaign dashboard', [
+            self::section('Hero - campaign dashboard', [
                 self::input('hero.dashboard.title', 'Dashboard title'),
                 self::input('hero.dashboard.period', 'Period'),
                 ...self::items('hero.dashboard.kpis', 3, 'KPI', ['label' => 'Label', 'value' => 'Value', 'delta' => 'Change']),
                 ...self::items('hero.toasts', 4, 'Notification', ['label' => 'Text']),
             ], collapsed: true),
 
-            self::section('Growth engine — “One brand. Six channels.”', [
+            self::section('Growth engine - “One brand. Six channels.”', [
                 ...self::titleFields('engine', 'engine'),
                 self::area('engine.center', 'Centre circle', 'engine', 2),
                 ...self::items('engine.channels', 6, 'Channel circle', ['name' => 'Name', 'note' => 'Note'], 'engine'),
             ]),
 
-            self::section('Funnel — “From who? to where do I pay?”', [
+            self::section('Funnel - “From who? to where do I pay?”', [
                 ...self::titleFields('funnel'),
                 ...self::items('funnel.stages', 5, 'Funnel bar', ['stage' => 'Stage', 'how' => 'How (left)', 'result' => 'Result (right)']),
             ]),
 
-            self::section('Social media — “Feeds that actually pop”', [
+            self::section('Social media - “Feeds that actually pop”', [
                 ...self::titleFields('social'),
                 self::area('social.intro', 'Intro (next to the phone)')->columnSpanFull(),
                 self::input('social.calendar', 'Calendar title'),
             ]),
 
-            self::section('Results — “Watch the bars go up”', [
+            self::section('Results - “Watch the bars go up”', [
                 ...self::titleFields('results'),
                 self::input('results.chartTitle', 'Chart title'),
                 self::input('results.highlight', 'Highlight (top bar)'),
@@ -153,7 +153,7 @@ class DigitalMarketingSections
                 ...self::items('results.stickers', 3, 'Sticker', ['value' => 'Number', 'label' => 'Label']),
             ]),
 
-            self::section('SEO — “Be the first thing they find”', [
+            self::section('SEO - “Be the first thing they find”', [
                 ...self::titleFields('seo', withSubheading: true),
                 self::input('seo.query', 'Search box'),
                 self::input('seo.result.url', '#1 result: address'),
@@ -163,7 +163,7 @@ class DigitalMarketingSections
                 ...self::items('seo.others', 2, 'Other result', ['url' => 'Address', 'title' => 'Title']),
             ]),
 
-            self::section('Process — “Four stories to growth”', [
+            self::section('Process - “Four stories to growth”', [
                 ...self::titleFields('ads'),
                 SchemaComponents\Text::make('The steps behind each story come from the Process tab.')->columnSpanFull(),
                 ...self::items('ads.stories', 4, 'Story ad', ['headline' => 'Headline', 'cta' => 'Button', 'alt' => 'Image description (alt)']),

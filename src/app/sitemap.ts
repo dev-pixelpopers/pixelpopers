@@ -1,10 +1,16 @@
 import type { MetadataRoute } from "next";
 
-import { getCustomPages, getHiddenPages, getPosts, getProjects, getServiceDetails, getSite } from "@/lib/content";
+import { getCustomPages, getHiddenPages, getProjects, getServiceDetails, getSitemapPosts, getSite } from "@/lib/content";
+
+/**
+ * Rebuilt at most once a minute (and straight away when the CMS saves, via
+ * /api/revalidate), so a new or renamed post shows up here quickly.
+ */
+export const revalidate = 60;
 
 /** /sitemap.xml — every page, including each service, case study and post (from the CMS when connected). */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [site, services, projects, posts, hidden, custom] = await Promise.all([getSite(), getServiceDetails(), getProjects(), getPosts(), getHiddenPages(), getCustomPages()]);
+  const [site, services, projects, posts, hidden, custom] = await Promise.all([getSite(), getServiceDetails(), getProjects(), getSitemapPosts(), getHiddenPages(), getCustomPages()]);
   const base = site.site_url.replace(/\/$/, "");
   const now = new Date();
   const page = (path: string, priority: number, changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"] = "monthly") => ({

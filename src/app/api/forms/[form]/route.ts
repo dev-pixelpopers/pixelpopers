@@ -25,11 +25,11 @@ export async function POST(request: NextRequest, ctx: RouteContext<"/api/forms/[
   const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? null;
   const result = await postToCms(path, body, ip);
   if (!result) {
-    return NextResponse.json({ message: "We couldn’t send that right now — please email us instead." }, { status: 503 });
+    return NextResponse.json({ message: "We couldn’t send that right now - please email us instead." }, { status: 503 });
   }
 
   if (result.status === 429) {
-    return NextResponse.json({ message: "You’ve sent a few of these in a row — give it a minute and try again." }, { status: 429 });
+    return NextResponse.json({ message: "You’ve sent a few of these in a row - give it a minute and try again." }, { status: 429 });
   }
   return NextResponse.json(result.body, { status: result.status });
 }

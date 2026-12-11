@@ -104,7 +104,7 @@ export default function ServiceTile({ service, fxTone }: ServiceTileProps) {
     >
       {/*
         Figma sets a 867px glyph on a 734px line inside a 586px box, so the
-        line box starts at the top of the tile rather than being centred —
+        line box starts at the top of the tile rather than being centred -
         reproduced here so the label offsets below land on the glyph.
 
         That line box hangs well below the tile, so the glyph ignores the
@@ -175,7 +175,7 @@ export default function ServiceTile({ service, fxTone }: ServiceTileProps) {
       */}
       <Link
         href={`/services/${service.id}`}
-        aria-label={`${title} — explore the service`}
+        aria-label={`${title} - explore the service`}
         className="absolute inset-0 z-30 size-full rounded-[6cqw] focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-grape"
       />
     </article>

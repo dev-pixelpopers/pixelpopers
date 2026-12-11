@@ -14,8 +14,8 @@ gsap.registerPlugin(useGSAP);
 
 /*
   The project form as a chat with the studio: Pixel Popers asks one thing at a
-  time (after a beat of "typing…"), the visitor answers in their own bubble —
-  typing, or tapping options for services and budget — and each question picks
+  time (after a beat of "typing…"), the visitor answers in their own bubble -
+  typing, or tapping options for services and budget - and each question picks
   up the earlier answers ("Nice to meet you, Jane!"). Every answer can be
   edited, the brief is read back before sending, and sending posts it to the
   CMS inbox exactly as the old form did (with the mail-app fallback when the
@@ -63,7 +63,7 @@ const steps: Step[] = [
     placeholder: "Type your name…",
     ask: () => (
       <>
-        Hey there 👋 We’re Pixel Popers — the crew that makes brands impossible to scroll past. <b>What should we call you?</b>
+        Hey there 👋 We’re Pixel Popers - the crew that makes brands impossible to scroll past. <b>What should we call you?</b>
       </>
     ),
   },
@@ -93,7 +93,7 @@ const steps: Step[] = [
         </>
       ) : (
         <>
-          Not sure yet? No stress — that’s exactly what our first chat is for. <b>Which brand are we talking about?</b>
+          Not sure yet? No stress - that’s exactly what our first chat is for. <b>Which brand are we talking about?</b>
         </>
       ),
   },
@@ -105,7 +105,7 @@ const steps: Step[] = [
     placeholder: "brand.com",
     ask: (a) => (
       <>
-        {a.company} — great name. <b>Got a website we can peek at?</b> Totally fine if not.
+        {a.company} - great name. <b>Got a website we can peek at?</b> Totally fine if not.
       </>
     ),
   },
@@ -114,7 +114,7 @@ const steps: Step[] = [
     kind: "single",
     ask: (a) => (
       <>
-        <b>What budget are you thinking for {a.company || "this"}?</b> A ballpark is perfect — there’s no wrong answer.
+        <b>What budget are you thinking for {a.company || "this"}?</b> A ballpark is perfect - there’s no wrong answer.
       </>
     ),
   },
@@ -124,7 +124,7 @@ const steps: Step[] = [
     placeholder: "Goals, timeline, links, the dream… anything goes.",
     ask: () => (
       <>
-        Now the fun part. <b>Tell us about the project</b> — your goals, the timeline, and anything that gets you excited.
+        Now the fun part. <b>Tell us about the project</b> - your goals, the timeline, and anything that gets you excited.
       </>
     ),
   },
@@ -146,7 +146,7 @@ const steps: Step[] = [
     placeholder: "+1 555 123 4567",
     ask: () => (
       <>
-        Last one — <b>what’s the best number to reach you on?</b> Include your country code so we can call or WhatsApp you.
+        Last one - <b>what’s the best number to reach you on?</b> Include your country code so we can call or WhatsApp you.
       </>
     ),
   },
@@ -329,11 +329,11 @@ export default function ContactForm({
       return;
     }
     if (current.kind === "email" && !emailOk(value)) {
-      setHint("Hmm, that email doesn’t look quite right — mind checking it?");
+      setHint("Hmm, that email doesn’t look quite right - mind checking it?");
       return;
     }
     if (current.kind === "tel" && !phoneOk(value)) {
-      setHint("That number looks a little short — add the full number with your country code, e.g. +1 555 123 4567.");
+      setHint("That number looks a little short - add the full number with your country code, e.g. +1 555 123 4567.");
       return;
     }
     answer(value);
@@ -388,7 +388,7 @@ export default function ContactForm({
       `Email: ${answers.email}`,
       `Phone: ${answers.phone}`,
       `Company / brand: ${answers.company}`,
-      `Website: ${answers.website || "—"}`,
+      `Website: ${answers.website || "-"}`,
       `Services: ${answers.services.length ? answers.services.join(", ") : NOT_SURE}`,
       `Budget: ${answers.budget || NOT_SURE}`,
       "",
@@ -425,7 +425,7 @@ export default function ContactForm({
           <h2 id={titleId} className={`font-display leading-tight text-grape uppercase ${widget ? "text-[1.375rem]" : "text-[clamp(1.5rem,1.88vw,2.25rem)]"}`}>
             {contactForm.title}
           </h2>
-          <p className="font-copy text-[0.875rem] text-ink/55">Pixel Popers · online — a real human reads every message</p>
+          <p className="font-copy text-[0.875rem] text-ink/55">Pixel Popers · online - a real human reads every message</p>
         </div>
       </div>
 
@@ -443,7 +443,7 @@ export default function ContactForm({
         {!sent && !typing && step === REVIEW ? (
           <>
             <Bot id={questionId}>
-              Here’s your brief, {f} — <b>all good?</b> Hit send and it lands straight in the founders’ inbox.
+              Here’s your brief, {f} - <b>all good?</b> Hit send and it lands straight in the founders’ inbox.
             </Bot>
             <li className={`self-stretch ${pop}`}>
               <dl className="grid gap-x-6 gap-y-2.5 rounded-[22px] border border-ink/10 bg-cream/40 p-[clamp(1rem,1.4vw,1.5rem)] font-copy text-[0.9375rem] sm:grid-cols-[auto_1fr]">
@@ -481,11 +481,11 @@ export default function ContactForm({
                 <p className="mt-2">
                   {sent === "inbox" ? (
                     <>
-                      Your brief is with the founders. Expect a reply within one working day at <b className="font-semibold text-grape">{answers.email}</b> — we’re already a little excited.
+                      Your brief is with the founders. Expect a reply within one working day at <b className="font-semibold text-grape">{answers.email}</b> - we’re already a little excited.
                     </>
                   ) : (
                     <>
-                      Your mail app should have opened with everything filled in — just hit send there. If nothing popped up, write to us at{" "}
+                      Your mail app should have opened with everything filled in - just hit send there. If nothing popped up, write to us at{" "}
                       <a href={`mailto:${CONTACT_EMAIL}`} className="font-medium text-grape underline">
                         {CONTACT_EMAIL}
                       </a>

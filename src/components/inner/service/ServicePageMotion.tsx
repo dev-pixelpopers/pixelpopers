@@ -27,15 +27,15 @@ gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 /*
   The shared motion layer of every service detail page (the six concept
-  pages keep their own effects — typing, floats, strikes, gauges… — on top).
+  pages keep their own effects - typing, floats, strikes, gauges… - on top).
 
   - The hero, found by its `#hero-title`, works on whatever markup the concept
     uses: on load the headline lines hop in a squash-and-stretch wave and the
-    rest settles into place — transform-only, since the hero holds the page's
+    rest settles into place - transform-only, since the hero holds the page's
     Largest Contentful Paint and must be visible from the first paint; on
     scroll the lines split apart and the hero eases away.
   - Every `data-reveal` block rises and untilts, every `data-reveal-stagger`
-    group's children tip up in 3D — scrubbed, so they play backwards on the
+    group's children tip up in 3D - scrubbed, so they play backwards on the
     way up. Headings (`data-wm="heading"`) rise word by word instead.
   - The shared long-form and closing blocks have their own pieces below.
 */

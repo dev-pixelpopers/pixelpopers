@@ -16,7 +16,7 @@ import { AppIcon, AppPhone, Notification, cardShadow } from "./Parts";
   one cell, placed with percentage margins so the collage scales as one);
   below `lg` they stack.
 
-  Every word comes from mobileCopy() — the design's wording with the CMS's
+  Every word comes from mobileCopy() - the design's wording with the CMS's
   edits laid over it (Services → Mobile App Development → Page sections).
 */
 
@@ -66,7 +66,7 @@ export default function Sections({ service }: { service: ServiceDetail }) {
             </p>
           </div>
 
-          {/* Phone collage — 800 × 900 units, bleeding into the right gutter. */}
+          {/* Phone collage - 800 × 900 units, bleeding into the right gutter. */}
           <div
             role="img"
             aria-label={`The ${copy.hero.phone.app} ordering app on a phone, with push notifications and a ${copy.hero.rating.value} store rating`}

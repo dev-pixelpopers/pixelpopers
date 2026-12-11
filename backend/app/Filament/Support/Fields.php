@@ -39,8 +39,8 @@ class Fields
         $isIcon = $kind === 'icon';
         [$fileLabel, $folder, $types, $maxKb] = match (true) {
             $isVideo => ['Video (MP4, keep it under ~3 MB)', 'uploads/videos', ['video/mp4', 'video/webm'], 20480],
-            $isIcon => ['Icon (ICO, PNG or SVG — square, at least 48 × 48)', 'uploads/icons', ['image/x-icon', 'image/vnd.microsoft.icon', 'image/png', 'image/svg+xml', 'image/webp'], 1024],
-            $isAnimation => ['Animation (GIF or a short MP4 — keep it under ~2 MB)', 'uploads/animations', ['image/gif', 'video/mp4', 'video/webm', 'image/webp', 'image/png'], 10240],
+            $isIcon => ['Icon (ICO, PNG or SVG - square, at least 48 × 48)', 'uploads/icons', ['image/x-icon', 'image/vnd.microsoft.icon', 'image/png', 'image/svg+xml', 'image/webp'], 1024],
+            $isAnimation => ['Animation (GIF or a short MP4 - keep it under ~2 MB)', 'uploads/animations', ['image/gif', 'video/mp4', 'video/webm', 'image/webp', 'image/png'], 10240],
             default => ['Image (WebP, AVIF, PNG, JPG or GIF)', 'uploads/images', ['image/webp', 'image/avif', 'image/png', 'image/jpeg', 'image/svg+xml', 'image/gif'], 8192],
         };
 

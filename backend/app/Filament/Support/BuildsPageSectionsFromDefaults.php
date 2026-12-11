@@ -28,7 +28,7 @@ trait BuildsPageSectionsFromDefaults
     {
         $notes = defined(static::class.'::NOTES') ? static::NOTES : [];
         $out = [
-            SchemaComponents\Text::make('Every word in this page’s design sections. Each box shows the design’s wording in grey — leave it empty to keep that, or type to replace it. Photos are on the Images tab; process steps, packages and FAQs on their own tabs.'),
+            SchemaComponents\Text::make('Every word in this page’s design sections. Each box shows the design’s wording in grey - leave it empty to keep that, or type to replace it. Photos are on the Images tab; process steps, packages and FAQs on their own tabs.'),
         ];
 
         foreach (static::DEFAULTS as $key => $value) {

@@ -51,6 +51,8 @@ class PostResource extends Resource
         return collect($state ?? [])
             ->values()
             ->map(fn (array $item) => ['type' => $item['type']] + ($item['data'] ?? []))
+            // Paragraphs from the rich editor: plain text unless they carry formatting.
+            ->map(fn (array $block) => $block['type'] === 'p' && isset($block['text']) ? ['text' => \App\Support\RichText::storedParagraph($block['text'])] + $block : $block)
             ->all();
     }
 
@@ -67,7 +69,22 @@ class PostResource extends Resource
 
         return [
             Block::make('p')->label(fn (?array $state) => self::preview('Paragraph', $state))->icon('heroicon-o-bars-3-bottom-left')
-                ->schema([Forms\Components\Textarea::make('text')->hiddenLabel()->rows(4)->autosize()->required()]),
+                ->schema([
+                    // Bold, italic and links inside a paragraph. Select text, then use the toolbar
+                    // (or Ctrl/Cmd + K for a link).
+                    Forms\Components\RichEditor::make('text')->hiddenLabel()->required()
+                        ->toolbarButtons([['bold', 'italic', 'underline', 'link'], ['undo', 'redo']])
+                        ->fileAttachments(false),
+                ]),
+            Block::make('rich')->label(fn (?array $state) => self::preview('Rich text', $state, 'html'))->icon('heroicon-o-document-text')
+                ->schema([
+                    // A free-form run of text — paste straight from Word or Google Docs and the
+                    // headings, lists, bold text and links come with it.
+                    Forms\Components\RichEditor::make('html')->hiddenLabel()->required()
+                        ->helperText('Paste from Word or Google Docs: headings, lists, bold and links are kept. Use the Image block for pictures.')
+                        ->toolbarButtons([['bold', 'italic', 'underline', 'link'], ['h2', 'h3'], ['bulletList', 'orderedList', 'blockquote'], ['undo', 'redo']])
+                        ->fileAttachments(false),
+                ]),
             Block::make('h2')->label(fn (?array $state) => self::preview('Heading', $state))->icon('heroicon-o-h2')
                 ->schema([Forms\Components\TextInput::make('text')->hiddenLabel()->required()]),
             Block::make('list')->label('Bulleted list')->icon('heroicon-o-list-bullet')

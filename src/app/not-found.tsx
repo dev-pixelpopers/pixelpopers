@@ -85,7 +85,7 @@ export default async function NotFound() {
           </div>
 
           <h1 id="nf-title" className="mt-[clamp(1.25rem,2.5vw,2.5rem)] max-w-[16ch] font-display text-h2 leading-[1.1] text-grape uppercase">
-            Oops — this page <span className="text-blush-ink">popped</span>
+            Oops - this page <span className="text-blush-ink">popped</span>
           </h1>
           <p className="mt-5 max-w-[38rem] font-copy text-body leading-[1.6] font-light text-ink/85">
             The link may be old, the address may have a typo, or we moved things around while making the site poppin’.

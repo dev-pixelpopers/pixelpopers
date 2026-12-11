@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: PageProps<"/services/[slug]">
 }
 
 /*
-  A service page: its concept sections (hero and the page's bespoke design —
+  A service page: its concept sections (hero and the page's bespoke design -
   a generic hero for services added in the CMS), then the shared long-form
   copy, packages, FAQs and CTA. Sections switched off in the CMS are skipped.
 */
@@ -51,7 +51,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
     provider: { "@type": "Organization", name: site.site_name, url: site.site_url },
     offers: (service.hidden?.includes("packages") ? [] : service.packages).map((p) => ({
       "@type": "Offer",
-      name: `${service.name} — ${p.name}`,
+      name: `${service.name} - ${p.name}`,
       description: p.summary,
     })),
   };

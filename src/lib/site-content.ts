@@ -250,7 +250,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     id: "snackbar",
-    title: "Snackbar — bold flavor meets cutting edge tech",
+    title: "Snackbar - bold flavor meets cutting edge tech",
     video: "/assets/videos/snackbar-video.mp4",
     poster: { src: "/assets/posters/snackbar-video.webp", small: "/assets/posters/snackbar-video-sm.webp", width: 960, height: 540 },
   },

@@ -9,14 +9,14 @@ import type { ServiceSlug } from "@/lib/service-content";
 export type Tone = "blush" | "grape" | "lagoon" | "sunbeam";
 
 export const servicesMeta = {
-  title: "Services | Branding, UI/UX, Web, Motion, Content & Marketing — Pixel Popers",
+  title: "Services | Branding, UI/UX, Web, Motion, Content & Marketing - Pixel Popers",
   description:
-    "Six disciplines, one crew. Explore Pixel Popers' services — brand identity, UI/UX design, digital marketing, web development, motion graphics and content writing — and how they work together.",
+    "Six disciplines, one crew. Explore Pixel Popers' services - brand identity, UI/UX design, digital marketing, web development, motion graphics and content writing - and how they work together.",
 };
 
 export const servicesHero = {
   lines: ["What we", "Do best", "& do loud"] as const,
-  intro: "Six disciplines, one crew. Mix and match what you need — from a sharp logo to a full launch campaign.",
+  intro: "Six disciplines, one crew. Mix and match what you need - from a sharp logo to a full launch campaign.",
   cta: { label: "Get a quote", href: "/contact" },
 };
 
@@ -29,10 +29,10 @@ export const servicesIntro = {
     { value: "1", label: "crew, start to finish" },
   ],
   paragraphs: [
-    "Pixel Popers is a full-service digital agency for brands that would rather be remembered than politely ignored. We bring brand identity, UI/UX design, digital marketing, web development, motion graphics and content writing under one roof — so the strategy, the look, the words and the code all come from the same crew, pulling in the same direction.",
-    "Most businesses don't need six separate suppliers; they need one team that understands how the pieces connect. A brand identity sets the tone. UI/UX design turns that tone into journeys people enjoy. Web development makes those journeys fast, accessible and easy to find on Google. Content writing gives everything a voice, motion graphics make it move, and digital marketing puts it in front of the right people — then tells us what to improve next.",
+    "Pixel Popers is a full-service digital agency for brands that would rather be remembered than politely ignored. We bring brand identity, UI/UX design, digital marketing, web development, motion graphics and content writing under one roof - so the strategy, the look, the words and the code all come from the same crew, pulling in the same direction.",
+    "Most businesses don't need six separate suppliers; they need one team that understands how the pieces connect. A brand identity sets the tone. UI/UX design turns that tone into journeys people enjoy. Web development makes those journeys fast, accessible and easy to find on Google. Content writing gives everything a voice, motion graphics make it move, and digital marketing puts it in front of the right people - then tells us what to improve next.",
     "That is why every project starts with the same short discovery phase, whatever you hire us for. We dig into your goals, your audience and your numbers, agree on what success looks like, and only then pick the services that will get you there. Some clients need a single sharp logo; others want a complete launch with a new website, a campaign and a library of social content. Either way you get a fixed scope, a clear timeline and weekly check-ins with the people actually doing the work.",
-    "We work with start-ups launching their first product, growing businesses that have outgrown a DIY look, and established companies ready for a refresh — across food and drink, beauty, real estate, fintech, e-commerce, SaaS, hospitality and education. Clients join us for a one-off project, a focused sprint or a monthly retainer, and plenty stay for years. Explore each service below, or tell us what you are planning and we will suggest the leanest mix to get it done.",
+    "We work with start-ups launching their first product, growing businesses that have outgrown a DIY look, and established companies ready for a refresh - across food and drink, beauty, real estate, fintech, e-commerce, SaaS, hospitality and education. Clients join us for a one-off project, a focused sprint or a monthly retainer, and plenty stay for years. Explore each service below, or tell us what you are planning and we will suggest the leanest mix to get it done.",
   ],
 };
 
@@ -59,7 +59,7 @@ export const serviceRows: ServiceRow[] = [
   {
     slug: "ui-ux-design",
     tone: "sunbeam",
-    blurb: "Interfaces people actually enjoy — researched, wireframed, prototyped and tested.",
+    blurb: "Interfaces people actually enjoy - researched, wireframed, prototyped and tested.",
     tags: ["UX research", "Wireframes", "Prototypes", "Design systems"],
     image: { src: "/assets/inner/ui-shop.webp", w: 1600, h: 900, alt: "A collage of e-commerce interface screens designed by Pixel Popers" },
     explained:
@@ -72,7 +72,7 @@ export const serviceRows: ServiceRow[] = [
     tags: ["Social media", "SEO", "Paid ads", "Analytics"],
     image: { src: "/assets/inner/marketing.webp", w: 1600, h: 1067, alt: "Social media reactions bursting from a laptop screen" },
     explained:
-      "Digital marketing puts your brand in front of the people most likely to buy — and proves it worked. We plan campaigns across social media, search and paid ads, build content calendars, optimise for SEO and set up analytics dashboards you can actually read. Every month we review the numbers, cut what isn't working and double down on what is, so your budget grows results rather than impressions.",
+      "Digital marketing puts your brand in front of the people most likely to buy - and proves it worked. We plan campaigns across social media, search and paid ads, build content calendars, optimise for SEO and set up analytics dashboards you can actually read. Every month we review the numbers, cut what isn't working and double down on what is, so your budget grows results rather than impressions.",
   },
   {
     slug: "web-development",
@@ -95,11 +95,11 @@ export const serviceRows: ServiceRow[] = [
   {
     slug: "content-writing",
     tone: "grape",
-    blurb: "Words that sound like you — web copy, blogs, scripts and social.",
+    blurb: "Words that sound like you - web copy, blogs, scripts and social.",
     tags: ["Web copy", "Blogs", "Scripts", "Tone of voice"],
     image: { src: "/assets/inner/writing.webp", w: 698, h: 611, alt: "A copywriter working on a laptop by a sunny window" },
     explained:
-      "Content writing gives your brand a voice people recognise and trust. We define your tone of voice, then write website copy, SEO blog articles, video scripts, emails and social posts that sound like you on a good day. Every piece is researched, structured for search engines and written to move readers towards a clear next step — whether that is a sign-up, a booking or a sale.",
+      "Content writing gives your brand a voice people recognise and trust. We define your tone of voice, then write website copy, SEO blog articles, video scripts, emails and social posts that sound like you on a good day. Every piece is researched, structured for search engines and written to move readers towards a clear next step - whether that is a sign-up, a booking or a sale.",
   },
 ];
 
@@ -117,7 +117,7 @@ export const explained = {
 export const servicesFaq = {
   eyebrow: "Good questions",
   heading: ["Before we", "get poppin’"],
-  body: "Can’t find what you’re after? Drop us a line — we reply within a day.",
+  body: "Can’t find what you’re after? Drop us a line - we reply within a day.",
   cta: { label: "Ask us anything", href: "/contact" },
   items: [
     {
@@ -130,7 +130,7 @@ export const servicesFaq = {
     },
     {
       q: "Can you take over an existing website?",
-      a: "Yes. We start with a quick audit of your code, hosting, speed and SEO, then either improve what you have or recommend a rebuild — with honest reasons either way.",
+      a: "Yes. We start with a quick audit of your code, hosting, speed and SEO, then either improve what you have or recommend a rebuild - with honest reasons either way.",
     },
     {
       q: "What does a project cost?",
@@ -189,7 +189,7 @@ export const models = {
   items: [
     { name: "Project", body: "Fixed scope, fixed timeline. Perfect for a launch, rebrand or new website.", chip: "4–12 weeks", tone: "blush" },
     { name: "Retainer", body: "A monthly crew on call for marketing, content and design.", chip: "Monthly", tone: "grape" },
-    { name: "Sprint", body: "Two focused weeks to solve one big problem — fast.", chip: "2 weeks", tone: "lagoon" },
+    { name: "Sprint", body: "Two focused weeks to solve one big problem - fast.", chip: "2 weeks", tone: "lagoon" },
   ] satisfies { name: string; body: string; chip: string; tone: Tone }[],
 };
 
@@ -217,7 +217,7 @@ export const servicesTestimonials = {
   heading: "Clients who popped",
   items: [
     {
-      quote: "They didn’t just design a logo — they gave our café a personality people want to photograph.",
+      quote: "They didn’t just design a logo - they gave our café a personality people want to photograph.",
       role: "Founder",
       company: "Fifth Sip Café",
       initial: "F",

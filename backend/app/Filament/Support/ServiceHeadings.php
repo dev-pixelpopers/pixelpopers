@@ -37,7 +37,7 @@ class ServiceHeadings
         'packages' => [
             'eyebrow' => 'Pick your pop',
             'heading' => 'Packages',
-            'note' => 'Prices are starting points — every project gets a fixed quote after a free 30-minute call.',
+            'note' => 'Prices are starting points - every project gets a fixed quote after a free 30-minute call.',
             'button' => 'Get a quote',
             'popular' => 'Most popular',
             'price' => 'Price',
@@ -54,14 +54,14 @@ answered',
         'cta' => [
             'eyebrow' => 'Ready to pop?',
             'lead' => 'Let\'s talk',
-            'text' => 'Tell us where you are and where you want to be — we reply within a day with next steps.',
+            'text' => 'Tell us where you are and where you want to be - we reply within a day with next steps.',
         ],
     ];
 
     public static function schema(): array
     {
         return [
-            SchemaComponents\Text::make('Headings of the shared blocks below this page’s design. Each box shows the default in grey — leave it empty to keep that, or type to replace it. A heading’s line breaks are kept.'),
+            SchemaComponents\Text::make('Headings of the shared blocks below this page’s design. Each box shows the default in grey - leave it empty to keep that, or type to replace it. A heading’s line breaks are kept.'),
 
             self::section('The full story', [
                 self::input('tools', 'Label above the tools', 'headings'),

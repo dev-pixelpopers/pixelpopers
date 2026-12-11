@@ -304,7 +304,7 @@ One launch.',
             'eyebrow' => 'Under the hood',
             'heading' => 'Built in layers
 that last',
-            'text' => 'Good apps are tidy on the inside. Each layer has one job, so new features slot in without breaking old ones — and your data stays locked down from the screen to the server.',
+            'text' => 'Good apps are tidy on the inside. Each layer has one job, so new features slot in without breaking old ones - and your data stays locked down from the screen to the server.',
             'items' => [
                 [
                     'name' => 'Interface',
@@ -336,7 +336,7 @@ that last',
             'eyebrow' => 'Have an app idea?',
             'heading' => 'Get a clear plan
 before you spend',
-            'text' => 'Tell us the idea and we’ll come back with a scoped build plan — features, platform, timeline and a fixed budget. Free, with no obligation.',
+            'text' => 'Tell us the idea and we’ll come back with a scoped build plan - features, platform, timeline and a fixed budget. Free, with no obligation.',
             'button' => 'Get your build plan',
             'card' => 'Your build plan',
             'checklist' => [
@@ -360,9 +360,9 @@ before you spend',
     public static function schema(): array
     {
         return [
-            SchemaComponents\Text::make('Every word in the page’s design sections. Each box shows the design’s wording in grey — leave it empty to keep that, or type to replace it. The photo inside the phone is on the Images tab.'),
+            SchemaComponents\Text::make('Every word in the page’s design sections. Each box shows the design’s wording in grey - leave it empty to keep that, or type to replace it. The photo inside the phone is on the Images tab.'),
 
-            self::section('Hero — phone app & notifications', [
+            self::section('Hero - phone app & notifications', [
                 self::input('hero.badge', 'Badge under the button')->columnSpanFull(),
                 self::input('hero.phone.time', 'Status bar time'),
                 self::input('hero.phone.imageAlt', 'Phone photo description (alt text)'),
@@ -380,7 +380,7 @@ before you spend',
                 self::input('hero.toast', 'Build toast')->columnSpanFull(),
             ], collapsed: true),
 
-            self::section('What’s included — Settings screen', [
+            self::section('What’s included - Settings screen', [
                 ...self::titleFields('included'),
                 self::input('included.screen', 'Screen title'),
                 self::input('included.search', 'Search box'),
@@ -391,26 +391,26 @@ before you spend',
                 ...array_map(fn ($i) => self::icon("included.icons.$i.icon", 'Setting '.($i + 1).' icon'), range(0, 7)),
             ], collapsed: true),
 
-            self::section('Platforms — “One crew. Every app store.”', [
+            self::section('Platforms - “One crew. Every app store.”', [
                 ...self::titleFields('platforms'),
                 ...self::items('platforms.cards', 4, 'Platform card', ['name' => 'Name', 'tag' => 'Tag', 'body' => 'Text']),
             ]),
 
-            self::section('Benefits — lock screen notifications', [
+            self::section('Benefits - lock screen notifications', [
                 ...self::titleFields('benefits'),
                 self::input('benefits.time', 'Lock screen time'),
                 self::input('benefits.date', 'Lock screen date'),
                 ...self::items('benefits.items', 4, 'Notification', ['app' => 'Label', 'title' => 'Title', 'body' => 'Message']),
             ]),
 
-            self::section('Process — version history', [
+            self::section('Process - version history', [
                 ...self::titleFields('process'),
                 self::input('process.history', 'Card subtitle'),
                 SchemaComponents\Text::make('Each step’s title and text come from the Process tab; set its version label and timing here.')->columnSpanFull(),
                 ...self::items('process.versions', 5, 'Step', ['version' => 'Version label', 'when' => 'Timing']),
             ]),
 
-            self::section('Features — home screen icons', [
+            self::section('Features - home screen icons', [
                 ...self::titleFields('features'),
                 ...array_map(fn ($i) => SchemaComponents\Fieldset::make('App icon '.($i + 1))->columns(2)->columnSpanFull()->schema([
                     self::icon("features.items.$i.icon", 'Icon'),
@@ -418,7 +418,7 @@ before you spend',
                 ]), range(0, 17)),
             ]),
 
-            self::section('Under the hood — layers', [
+            self::section('Under the hood - layers', [
                 ...self::titleFields('layers'),
                 ...self::items('layers.items', 6, 'Layer', ['name' => 'Name', 'body' => 'Text']),
             ]),

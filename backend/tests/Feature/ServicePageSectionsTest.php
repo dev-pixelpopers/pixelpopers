@@ -52,6 +52,34 @@ class ServicePageSectionsTest extends TestCase
         $this->assertSame('List edit', data_get($copy, $listed));
     }
 
+    public function test_the_ui_ux_hero_canvas_is_editable(): void
+    {
+        $this->actingAs(User::first());
+        $service = Service::where('slug', 'ui-ux-design')->firstOrFail();
+
+        Livewire::test(EditService::class, ['record' => $service->getRouteKey()])
+            ->fillForm([
+                'copy.hero.commentName' => 'Sara',
+                'copy.hero.comment' => 'Ship it!',
+                'copy.hero.cursors.0.name' => 'Ali',
+                'copy.hero.layersTitle' => 'Frames',
+                'copy.hero.layers.3.label' => 'Card / Hero',
+                'copy.hero.sticker' => 'LIVE EDITING',
+                'copy.hero.selection' => 'Card · 300 × 200',
+            ])
+            ->call('save')
+            ->assertHasNoFormErrors();
+
+        $hero = $this->getJson('/api/v1/services/ui-ux-design')->assertOk()->json('data.copy.hero');
+        $this->assertSame('Sara', $hero['commentName']);
+        $this->assertSame('Ship it!', $hero['comment']);
+        $this->assertSame('Ali', $hero['cursors'][0]['name']);
+        $this->assertSame('Frames', $hero['layersTitle']);
+        $this->assertSame('Card / Hero', $hero['layers'][3]['label']);
+        $this->assertSame('LIVE EDITING', $hero['sticker']);
+        $this->assertSame('Card · 300 × 200', $hero['selection']);
+    }
+
     /** @return array{0: ?string, 1: ?string} */
     private static function samplePaths(array $defaults): array
     {

@@ -33,7 +33,7 @@ export const homeLeadership = {
   eyebrow: "Our Story",
   headline: "Three Friends. One Loud Idea.",
   story:
-    "Pixel Popers started at a kitchen table with a simple belief: brands deserve to be felt, not just seen. Today we are a full-service crew of strategists, designers and developers who obsess over the details that make people stop scrolling — and keep coming back.",
+    "Pixel Popers started at a kitchen table with a simple belief: brands deserve to be felt, not just seen. Today we are a full-service crew of strategists, designers and developers who obsess over the details that make people stop scrolling - and keep coming back.",
   philosophy: "Strategy first. Craft always. Never boring.",
   stats: studioStats,
 };

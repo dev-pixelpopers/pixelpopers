@@ -8,7 +8,7 @@ import type { ServiceDetail } from "@/lib/service-content";
   left empty there falls back to the value here.
 
   Lists are fixed-length: each item has its place (and colour) in the design
-  — the six channel circles, the five funnel bars, the three stickers — so
+  - the six channel circles, the five funnel bars, the three stickers - so
   the CMS edits their text, never their number.
 */
 
@@ -54,7 +54,7 @@ export const DM_COPY = {
   social: {
     eyebrow: "Social media",
     heading: "Feeds that\nactually pop",
-    intro: "We plan, shoot, design and post — a consistent feed with a clear look, a steady rhythm and content people save and share.",
+    intro: "We plan, shoot, design and post - a consistent feed with a clear look, a steady rhythm and content people save and share.",
     text: "As a social media marketing agency, we plan, design and create content that gives your brand a distinctive presence. From reels and carousels to campaigns and content calendars, we keep your feed consistent, your audience engaged and your brand worth following.",
     calendar: "Content calendar · October",
   },
@@ -81,12 +81,12 @@ export const DM_COPY = {
     query: "best specialty coffee near me",
     result: {
       url: "fifthsip.cafe › menu",
-      title: "Fifth Sip — Specialty Coffee & Brunch | Order Online",
+      title: "Fifth Sip - Specialty Coffee & Brunch | Order Online",
       rating: "4.9 (1,204)",
       description: "Open now  ·  Freshly roasted beans, brunch all day and the best flat white in town.",
     },
     others: [
-      { url: "anothercafe.com › about", title: "Another Café — Coffee Shop" },
+      { url: "anothercafe.com › about", title: "Another Café - Coffee Shop" },
       { url: "directory.com › coffee", title: "Top 10 Coffee Shops (2026)" },
     ],
   },

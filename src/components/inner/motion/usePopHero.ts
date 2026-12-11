@@ -14,18 +14,18 @@ type Q = (selector: string) => Element[];
 type Extra = (tl: gsap.core.Timeline, q: Q) => void | (() => void);
 
 /*
-  The inner pages' hero motion — the same "pop" family as the home page hero.
+  The inner pages' hero motion - the same "pop" family as the home page hero.
   Markup hooks (`data-whero`):
     glow-out > glow       the background glows
     crumb-out > crumb     the breadcrumb
     reveal / data-whero-reveal   small extras that ship `invisible` so they
-                          don't flash before their entrance — never the
+                          don't flash before their entrance - never the
                           headline or anything large (LCP)
     [data-whero-line=1…3] the lines, each holding `char` letters
   The `*-out` wrappers and the line spans belong to the exit, what's inside
   them to the entrance, so the two never fight over a property.
 
-  Entrance, on load (the headline is visible from the first paint — it is
+  Entrance, on load (the headline is visible from the first paint - it is
   the page's Largest Contentful Paint, so it is never hidden):
     0.15  the glows bloom, the breadcrumb drops in
     0.25  a squash-and-stretch wave rolls through the letters, line by line

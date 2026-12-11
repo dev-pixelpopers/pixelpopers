@@ -25,7 +25,7 @@ import SectionText from "@/components/inner/service/SectionText";
 import { uxCopy } from "./copy";
 
 /*
-  Concept: the page is a design-tool canvas. Figma frame 367:78 "03.2 — Service:
+  Concept: the page is a design-tool canvas. Figma frame 367:78 "03.2 - Service:
   UI/UX DESIGN" (page background is paper, applied by the registry).
   Collages are single-cell grids: every layer shares one cell and is placed with
   percentage margins (they resolve against the cell width, so the collage
@@ -113,7 +113,7 @@ export default function Sections({ service }: { service: ServiceDetail }) {
             <PopButton href="/contact" label={service.heroCta} className="mt-[clamp(1.5rem,1.15vw,1.375rem)] [&>span:last-child]:text-ink" />
           </div>
 
-          {/* Canvas collage — 1130 Figma units wide, from the comment pin to the layers panel. */}
+          {/* Canvas collage - 1130 Figma units wide, from the comment pin to the layers panel. */}
           <div
             aria-hidden
             className="@container pointer-events-none col-start-1 row-start-2 mt-12 -ml-[52.7%] grid w-[152.7%] lg:row-start-1 lg:-mt-[0.5vw] lg:ml-[37.4%] lg:w-[71.16%]"
@@ -343,7 +343,7 @@ export default function Sections({ service }: { service: ServiceDetail }) {
         </figure>
       </section>
 
-      {/* ── Four artboards (process) — hover / tap reveals the dev notes ── */}
+      {/* ── Four artboards (process) - hover / tap reveals the dev notes ── */}
       {service.hidden?.includes("process") ? null : (
       <section aria-labelledby="artboards-title" className="shell mt-[clamp(4rem,9.4vw,11.25rem)]">
         <SectionTitle eyebrow={copy.artboards.eyebrow} title={<span id="artboards-title" className="whitespace-pre-line">{copy.artboards.heading}</span>} />
@@ -359,10 +359,10 @@ export default function Sections({ service }: { service: ServiceDetail }) {
             const n = String(i + 1).padStart(2, "0");
             return (
               <li key={i} className="mx-auto w-full max-w-[24rem] sm:max-w-none">
-                <RevealCard as="div" label={`${copy.artboards.artboardWord} ${n}: ${name} — ${copy.artboards.showNotes}`} className="block">
+                <RevealCard as="div" label={`${copy.artboards.artboardWord} ${n}: ${name} - ${copy.artboards.showNotes}`} className="block">
                   <div className="flex items-end justify-between gap-3">
                     <p className="font-copy text-[clamp(0.75rem,0.78vw,0.9375rem)] font-medium text-ink/50">
-                      #&nbsp; {n} — {name}
+                      #&nbsp; {n} - {name}
                     </p>
                     <span aria-hidden className={`rounded-[4px] bg-[#0d99ff] px-2 py-0.5 font-copy text-[0.75rem] font-medium text-white opacity-0 transition-opacity ${showOnOpen}`}>
                       {copy.artboards.size}

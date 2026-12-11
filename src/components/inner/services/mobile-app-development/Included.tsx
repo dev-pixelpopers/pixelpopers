@@ -10,7 +10,7 @@ import { mobileCopy } from "./copy";
   "What's included" as a phone's Settings screen: each thing in the box is a
   setting with its own app icon, and every toggle flips on as the phone
   scrolls into view ("Everything's switched on"). Tapping a setting opens
-  what it covers — under the row on phones, and on a big card beside the
+  what it covers - under the row on phones, and on a big card beside the
   phone on desktop.
 
   The items are the service's "What's included" list (Services → Included);

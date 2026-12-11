@@ -10,7 +10,7 @@ import SectionText from "@/components/inner/service/SectionText";
 import { webCopy } from "./copy";
 
 /*
-  Concept: code + browser. Figma frame 374:21 "03.4 — Service: WEB
+  Concept: code + browser. Figma frame 374:21 "03.4 - Service: WEB
   DEVELOPMENT". The hero sits on a dark "Dark hero" band (1920 × 1260 from the
   very top of the frame), so the band is pulled up behind the site header as
   a decorative layer. Collages are single-cell grids on desktop: pieces share
@@ -81,7 +81,7 @@ export default function Sections({ service }: { service: ServiceDetail }) {
             </p>
           </div>
 
-          {/* Code + browser collage — 900 × 904 Figma units, bleeding into the right gutter. */}
+          {/* Code + browser collage - 900 × 904 Figma units, bleeding into the right gutter. */}
           <div
             role="img"
             aria-label={copy.hero.description}
@@ -138,7 +138,7 @@ export default function Sections({ service }: { service: ServiceDetail }) {
             titleClassName="!text-[clamp(1.75rem,2.71vw,3.25rem)] !leading-[1.19]"
           />
           <p data-reveal className="mt-[clamp(1rem,1.56vw,1.875rem)] max-w-[32.5rem] font-copy text-body leading-[1.64] font-light">
-            {service.stack?.intro?.trim() || "We pick the right tool for the job — not the trendiest one — so your site is fast today and easy to grow tomorrow."}
+            {service.stack?.intro?.trim() || "We pick the right tool for the job - not the trendiest one - so your site is fast today and easy to grow tomorrow."}
           </p>
         </div>
         <Keyboard className="w-full" label={copy.stack.keyboardLabel} keys={service.stack?.keys?.length ? service.stack.keys : undefined} />

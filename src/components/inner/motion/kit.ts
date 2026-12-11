@@ -7,7 +7,7 @@ gsap.registerPlugin(ScrollTrigger);
   Shared scroll-motion pieces for the inner pages (Work, Services…). Pages mark
   their markup with `data-wm="…"` (and split headings with SplitWords
   `name="wm-words"`); a page's motion component wires these up. Everything is
-  scrubbed, so scrolling back plays it backwards, and nothing ships hidden —
+  scrubbed, so scrolling back plays it backwards, and nothing ships hidden -
   start states are set here, only when motion is allowed.
 */
 

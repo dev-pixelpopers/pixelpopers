@@ -6,7 +6,7 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.pixelp
 
 export const SITE_NAME = "Pixel Popers";
 
-export const SITE_TITLE = "Pixel Popers — We make your website poppin’";
+export const SITE_TITLE = "Pixel Popers - We make your website poppin’";
 
 export const SITE_DESCRIPTION =
   "A funky creative studio for brand identity, UI/UX, web development, motion, content and digital marketing. From strategy to execution, we make brands people notice.";

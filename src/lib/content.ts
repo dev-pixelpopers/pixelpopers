@@ -102,8 +102,8 @@ async function fromCms<T>(path: string, attempt = 1): Promise<Fetched<T>> {
       warned = true;
       console.warn(
         refused
-          ? `[cms] Nothing is answering at ${API} (${code}) — is the CMS running? Using the built-in content.`
-          : `[cms] ${API} unavailable (${(error as Error).message}) — using built-in content.`,
+          ? `[cms] Nothing is answering at ${API} (${code}) - is the CMS running? Using the built-in content.`
+          : `[cms] ${API} unavailable (${(error as Error).message}) - using built-in content.`,
       );
     }
     return { ok: false, reason: "unavailable" };
@@ -253,7 +253,7 @@ export const getSite = cache(async () => {
     nav_main: null as NavItem[] | null,
     nav_footer: null as NavItem[] | null,
     company_email: contactStatic.CONTACT_EMAIL,
-    footer_tagline: "A funky creative studio making brands impossible to scroll past — from strategy to the last pixel.",
+    footer_tagline: "A funky creative studio making brands impossible to scroll past - from strategy to the last pixel.",
     availability_label: "Available for new projects" as string | null,
     company_phone: null as string | null,
     // Site settings → Company: the floating “Call now” button (on unless switched off; needs a phone number).
@@ -485,6 +485,19 @@ function completePost<P extends Post>(p: P): P {
 }
 
 export const getPosts = cache(async () => (await collection<Post[]>("/posts", blogStatic.posts)).map(completePost));
+
+/**
+ * The posts for /sitemap.xml. Like getPosts, but when the CMS is configured
+ * and doesn't answer while the live site regenerates the sitemap, it throws
+ * instead of falling back to the built-in posts — so Next keeps serving the
+ * last good sitemap rather than one listing the old built-in slugs.
+ */
+export const getSitemapPosts = cache(async (): Promise<Post[]> => {
+  const res = await fromCms<Post[]>("/posts");
+  if (res.ok) return res.data.map(completePost);
+  if (API && !IS_BUILD) throw new Error("[cms] posts unavailable, keeping the previous sitemap");
+  return blogStatic.posts;
+});
 
 export const getPost = cache(async (slug: string): Promise<{ post: Post; related: Post[] } | null> => {
   const res = await fromCms<CmsPost>(`/posts/${slug}`);

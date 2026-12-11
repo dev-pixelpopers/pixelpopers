@@ -12,12 +12,12 @@ class UiUxSections
     use BuildsPageSectionsFromDefaults;
 
     public const SECTIONS = [
-        'hero' => 'Hero — design canvas (comment, cursors, layers panel)',
+        'hero' => 'Hero - design canvas (comment, cursors, layers panel)',
         'sketch' => 'Wireframe → hi-fi',
-        'system' => 'Design systems — component library',
-        'flow' => 'User flows — flow board',
+        'system' => 'Design systems - component library',
+        'flow' => 'User flows - flow board',
         'devices' => 'Responsive devices band',
-        'tested' => 'Tested with real humans — heatmap',
+        'tested' => 'Tested with real humans - heatmap',
         'artboards' => 'Four artboards (process)',
     ];
 
@@ -31,7 +31,7 @@ class UiUxSections
             'tag' => 'H1 / Display  ·  870 × 180',
             'pin' => 'A',
             'commentName' => 'Adan',
-            'comment' => 'Love it — can the CTA pop even more? 🔥',
+            'comment' => 'Love it - can the CTA pop even more? 🔥',
             'cursors' => [
                 [
                     'name' => 'James',
@@ -46,7 +46,7 @@ class UiUxSections
             'layersTitle' => 'Layers',
             'layers' => [
                 [
-                    'label' => 'Home — 390',
+                    'label' => 'Home - 390',
                 ],
                 [
                     'label' => 'Nav',
@@ -191,7 +191,7 @@ class UiUxSections
             'eyebrow' => 'User flows',
             'heading' => 'Journeys that feel obvious',
             'text' => '',
-            'caption' => 'Flow 01 — first-time user',
+            'caption' => 'Flow 01 - first-time user',
             'question' => 'Has an
 account?',
             'yes' => 'YES',
@@ -262,7 +262,7 @@ account?',
         'tested' => [
             'eyebrow' => 'Tested with',
             'heading' => 'Real humans',
-            'text' => 'Before anything ships we watch real people use it — tracking where they click, scroll and get stuck — then fix it.',
+            'text' => 'Before anything ships we watch real people use it - tracking where they click, scroll and get stuck - then fix it.',
             'checks' => [
                 [
                     'label' => 'Click & scroll heatmaps',
@@ -277,7 +277,7 @@ account?',
                     'label' => 'A/B variants',
                 ],
             ],
-            'browser' => 'liquidity.app — heatmap',
+            'browser' => 'liquidity.app - heatmap',
             'heatmapAlt' => 'Heatmap over a landing page: clicks cluster on the headline and the call-to-action button',
             'stat' => '73% clicked the CTA',
             'statNote' => 'after redesign (was 31%)',

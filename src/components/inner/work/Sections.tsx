@@ -10,7 +10,7 @@ import type { Client } from "@/lib/site-content";
 /*
   Markup only: the motion lives in WorkMotion (built on @/components/inner/motion/kit), which finds its pieces by
   `data-wm` and the split headings by `data-split='wm-words'`. Nothing ships
-  hidden — the start states are set by the animation itself, only when motion
+  hidden - the start states are set by the animation itself, only when motion
   is allowed.
 */
 

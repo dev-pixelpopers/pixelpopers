@@ -30,7 +30,7 @@ function Chars({ text }: { text: string }) {
   width (1588 at 1920): "WHAT WE" / "DO BEST" and the intro row start at
   x 495 (20.7%), "& DO LOUD" hangs out to x 324 (9.95%).
 
-  Motion: the shared pop hero (see `usePopHero`), plus the intro row — its
+  Motion: the shared pop hero (see `usePopHero`), plus the intro row - its
   words rise in and the quote button pops with a burst; on the way out the
   copy blurs down and the button spins away.
 */
@@ -108,7 +108,7 @@ export default function Hero({ servicesHero = defaultServicesHero, crumb = "Serv
               </Fragment>
             ))}
           </p>
-          {/* The button ships hidden (small — never the LCP) so it doesn't flash before it pops. */}
+          {/* The button ships hidden (small - never the LCP) so it doesn't flash before it pops. */}
           <div data-whero="cta-burst" data-whero-reveal className="invisible relative">
             <div data-whero="cta-out">
               <div data-whero="cta">

@@ -11,7 +11,7 @@ import SectionText from "@/components/inner/service/SectionText";
 import { contentCopy, type ContentCopy } from "./copy";
 
 /*
-  Concept: editorial paper. Figma frame 381:21 "03.6 — Service: CONTENT
+  Concept: editorial paper. Figma frame 381:21 "03.6 - Service: CONTENT
   WRITING". The hero desk (draft, paper behind, margin notes, pencil) is a
   single-cell grid: every layer shares one cell and is placed with percentage
   margins (resolved against the cell width), and the paper's text uses `cqw`

@@ -115,7 +115,7 @@ export default async function BlogPostPage({
       <Reveal className="flex flex-col pb-[clamp(5rem,8.33vw,10rem)]">
         <PostHero post={post} owners={team.owners} />
 
-        {/* TOC | article | share — Figma columns 340 / 880 / 56 with 140 / 120 gutters. */}
+        {/* TOC | article | share - Figma columns 340 / 880 / 56 with 140 / 120 gutters. */}
         <div className="mx-auto mt-[clamp(2.5rem,6.25vw,7.5rem)] grid w-full max-w-[1920px] gap-y-10 px-[clamp(1.25rem,6.25vw,7.5rem)] lg:grid-cols-[minmax(0,340fr)_minmax(0,140fr)_minmax(0,880fr)_minmax(0,120fr)_minmax(0,200fr)]">
           <aside className="hidden lg:col-start-1 lg:block">
             <div className="sticky top-8">

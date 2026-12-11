@@ -17,12 +17,12 @@ export async function submitForm(form: "contact" | "newsletter" | "comment", pay
     if (res.ok) return { ok: true, message: body.message ?? "Thanks!" };
     return {
       ok: false,
-      message: body.message ?? "Something went wrong — please try again.",
+      message: body.message ?? "Something went wrong - please try again.",
       errors: body.errors,
       // 503: no CMS configured or it's unreachable — callers can fall back (e.g. to email).
       offline: res.status === 503,
     };
   } catch {
-    return { ok: false, message: "Couldn’t reach us — check your connection and try again.", offline: true };
+    return { ok: false, message: "Couldn’t reach us - check your connection and try again.", offline: true };
   }
 }

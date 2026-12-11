@@ -18,7 +18,7 @@ import { aboutHero as defaultAboutHero } from "@/lib/pages/about";
   (171 / 1256 ≈ 13.6%). The image band is a single-cell grid: the
   three-photo collage and both stickers occupy the same cell.
 
-  Motion: the shared pop hero (see `usePopHero`), plus — the intro words rise
+  Motion: the shared pop hero (see `usePopHero`), plus - the intro words rise
   and the button pops with a burst; the three photos are dealt in (left and
   right swing in from the sides, the middle rises), and the stickers stamp
   down spinning. On the way out the photos fan apart and both stickers burst.
@@ -161,7 +161,7 @@ export default function Hero({ aboutHero = defaultAboutHero, crumb = "About" }: 
               </Fragment>
             ))}
           </p>
-          {/* The button ships hidden (small — never the LCP) so it doesn't flash before it pops. */}
+          {/* The button ships hidden (small - never the LCP) so it doesn't flash before it pops. */}
           <div data-whero="cta-burst" data-whero-reveal className="invisible relative mt-2.5">
             <div data-whero="cta-out">
               <div data-whero="cta">

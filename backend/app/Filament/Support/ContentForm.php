@@ -120,7 +120,7 @@ class ContentForm
         };
 
         if ($isStyle && method_exists($field, 'helperText')) {
-            $field->helperText('Styling value used by the design (e.g. a colour or Tailwind class) — change with care.');
+            $field->helperText('Styling value used by the design (e.g. a colour or Tailwind class) - change with care.');
         }
 
         return $field;

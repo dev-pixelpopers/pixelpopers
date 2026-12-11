@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: PageProps<"/work/[slug]">): P
   if (!found) return {};
   const p = found.project;
   const seo = (p as { seo?: { title?: string | null; description?: string | null; ogImage?: string | null } }).seo;
-  const title = fitTitle(seo?.title || `${p.name} — ${p.discipline} Case Study`);
+  const title = fitTitle(seo?.title || `${p.name} - ${p.discipline} Case Study`);
   const description = seo?.description || p.description;
   return {
     title,
@@ -53,7 +53,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CreativeWork",
-    name: `${project.name} — ${project.discipline}`,
+    name: `${project.name} - ${project.discipline}`,
     headline: `${project.name}: ${project.discipline}`,
     description: project.description,
     url: `${SITE}/work/${project.slug}`,

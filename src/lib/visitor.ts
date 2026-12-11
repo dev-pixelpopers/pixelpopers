@@ -5,10 +5,10 @@ import { useSyncExternalStore } from "react";
 /*
   The visitor's first name, as they told the welcome intro (or the contact
   chat). It lives only in this browser (localStorage) and is never sent
-  anywhere on its own — the contact form includes it only when the visitor
+  anywhere on its own - the contact form includes it only when the visitor
   sends a brief.
 
-  - `null` record: a first visit — the welcome intro asks for their name.
+  - `null` record: a first visit - the welcome intro asks for their name.
   - `{ name: "" }`: they skipped; no intro again, no greetings.
   - `{ name: "Sara" }`: greeted by name around the site.
 */

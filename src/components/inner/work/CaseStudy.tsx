@@ -6,7 +6,7 @@ import type { Project } from "@/lib/pages/work";
 import { accentBg, cardShadow, wide } from "./tokens";
 
 /*
-  Case-study template — Figma frame 334:21 "05 — Case Study (Fifth Sip)".
+  Case-study template - Figma frame 334:21 "05 - Case Study (Fifth Sip)".
   Every section reads its copy from the project record, so all case studies
   share this layout. Overlapping pieces (sticker and doodle on the cover)
   live in single-cell grids.
@@ -240,7 +240,7 @@ export function FullStory({ project }: { project: Project }) {
           <p>{p.story.clientQuote}</p>
         </blockquote>
         <p className="font-copy text-small font-bold text-ink/70">
-          {p.quote.author} — {p.quote.since.toLowerCase()}
+          {p.quote.author} - {p.quote.since.toLowerCase()}
         </p>
       </figure>
     </section>

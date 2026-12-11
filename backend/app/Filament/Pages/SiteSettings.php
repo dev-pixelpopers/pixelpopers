@@ -52,6 +52,32 @@ class SiteSettings extends Page implements HasForms
     /** @var array<string, mixed> */
     public ?array $data = [];
 
+    protected function getHeaderActions(): array
+    {
+        return [
+            \Filament\Actions\Action::make('replaceDashes')
+                ->label('Replace dashes (—)')
+                ->icon('heroicon-o-minus')
+                ->color('gray')
+                ->modalHeading('Replace long dashes with a simple hyphen')
+                ->modalDescription('Swaps every em dash (—) in the website’s content for a plain hyphen (-): pages, services, case studies, blog posts, team, testimonials and settings. Visitor comments, contact messages, code snippets and redirects are not touched. This can’t be undone automatically.')
+                ->schema([
+                    Forms\Components\Toggle::make('en')->label('Also replace short en dashes (–)')->default(false),
+                ])
+                ->modalSubmitActionLabel('Replace them')
+                ->action(function (array $data): void {
+                    ['dashes' => $count, 'tables' => $tables] = \App\Support\DashCleaner::run((bool) ($data['en'] ?? false));
+                    Notification::make()
+                        ->title($count === 0 ? 'No dashes found' : "$count dash".($count === 1 ? '' : 'es').' replaced')
+                        ->body($tables ? 'In: '.collect($tables)->map(fn ($n, $t) => str_replace('_', ' ', $t)." ($n)")->implode(' · ') : null)
+                        ->success()
+                        ->send();
+                    // Reload so the form shows the updated settings text.
+                    $this->mount();
+                }),
+        ];
+    }
+
     public function mount(): void
     {
         $values = collect(self::KEYS)->mapWithKeys(fn ($key) => [$key => Setting::get($key)])->all();

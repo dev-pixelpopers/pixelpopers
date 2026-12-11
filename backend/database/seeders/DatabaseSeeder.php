@@ -74,7 +74,7 @@ class DatabaseSeeder extends Seeder
             'social_dribbble' => '',
             'google_tag_manager_id' => 'GTM-TH5BHPLF',
             'google_site_verification' => 'iovpXedxjvgPXgl6_27CWY_2zatebyAcjYZXCfzR8T4',
-            'footer_tagline' => 'A funky creative studio making brands impossible to scroll past — from strategy to the last pixel.',
+            'footer_tagline' => 'A funky creative studio making brands impossible to scroll past - from strategy to the last pixel.',
             'availability_label' => 'Available for new projects',
             'smtp_mailer' => 'smtp',
             'smtp_port' => 587,

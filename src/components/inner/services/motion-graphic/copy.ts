@@ -30,7 +30,7 @@ export const MOTION_COPY = {
   timeline: {
     eyebrow: "The timeline",
     heading: "Keyframes with character",
-    text: "Every move has a reason: weight, timing and a little bounce — choreographed frame by frame.",
+    text: "Every move has a reason: weight, timing and a little bounce - choreographed frame by frame.",
     description:
       "Animation timeline over five seconds: the logo drops and squashes, the headline types on, the background gradient loops, sparkles burst twice and a sound waveform runs underneath.",
     lanes: [{ label: "Logo" }, { label: "Headline" }, { label: "Background" }, { label: "Sparkles" }],

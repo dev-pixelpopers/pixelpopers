@@ -95,7 +95,7 @@ export default function MenuOverlay({ open, onClose, hiddenPages = [], socials =
       }}
     >
       <div className="shell flex min-h-full flex-col py-6 md:py-10">
-        {/* Top bar — mirrors the site header so nothing jumps on open */}
+        {/* Top bar - mirrors the site header so nothing jumps on open */}
         <div className="flex items-center justify-between gap-4">
           <button
             ref={closeBtn}
@@ -108,7 +108,7 @@ export default function MenuOverlay({ open, onClose, hiddenPages = [], socials =
             </svg>
             Close
           </button>
-          <Link href="/" onClick={onClose} aria-label="Pixel Popers — home">
+          <Link href="/" onClick={onClose} aria-label="Pixel Popers - home">
             <BrandLogo onDark />
           </Link>
           <PopButton href="/contact" label="Lets Talk" size="sm" className="max-md:hidden" onClick={onClose} />
@@ -167,7 +167,7 @@ export default function MenuOverlay({ open, onClose, hiddenPages = [], socials =
           </nav>
 
           <aside className="flex flex-col gap-10">
-            {/* Tilted showcase card — hidden on small screens like the mobile Figma frame */}
+            {/* Tilted showcase card - hidden on small screens like the mobile Figma frame */}
             <div data-menu-aside className="grid max-lg:hidden">
               <div className="col-start-1 row-start-1 rotate-[7deg] overflow-hidden rounded-[2rem] border-[10px] border-white shadow-[0_30px_60px_rgb(0_0_0/0.35)]">
                 <Image

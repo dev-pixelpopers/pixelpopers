@@ -33,7 +33,7 @@ function Chars({ text }: { text: string }) {
   frame, "POPS OFF" at 324px; the yellow count badge sits in the same grid
   cell, pinned to the right edge.
 
-  Motion: the shared pop hero (see `usePopHero`), plus the badge — it stamps
+  Motion: the shared pop hero (see `usePopHero`), plus the badge - it stamps
   in spinning at 1.45s and counts up to the project total, and on the way out
   it strains, wobbles and bursts into a ring and confetti.
 */

@@ -2,7 +2,7 @@ import { Fragment } from "react";
 
 /*
   Markup helpers for the inner pages' scroll motion (see ./kit.ts). Server
-  components — they only add the `data-wm` hooks the motion looks for.
+  components - they only add the `data-wm` hooks the motion looks for.
 */
 
 const BURST_TONES = ["bg-blush", "bg-lagoon", "bg-sunbeam", "bg-grape"];

@@ -35,7 +35,7 @@ export default function SiteHeader({ ctaHref = "#contact", hiddenPages, socials,
         Menu
       </button>
 
-      <Link href="/" aria-label="Pixel Popers — home">
+      <Link href="/" aria-label="Pixel Popers - home">
         <BrandLogo priority />
       </Link>
 

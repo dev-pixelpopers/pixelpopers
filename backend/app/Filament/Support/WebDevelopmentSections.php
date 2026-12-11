@@ -13,12 +13,12 @@ class WebDevelopmentSections
     use BuildsPageSectionsFromDefaults;
 
     public const SECTIONS = [
-        'hero' => 'Hero — code editor & browser',
+        'hero' => 'Hero - code editor & browser',
         'scores' => 'Lighthouse scores',
         'stack' => 'The stack (keyboard)',
-        'devices' => 'One site. Every screen. — devices',
-        'ship' => 'Ship it — pipeline & terminal',
-        'cms' => 'A CMS your team will use — editor mock-up',
+        'devices' => 'One site. Every screen. - devices',
+        'ship' => 'Ship it - pipeline & terminal',
+        'cms' => 'A CMS your team will use - editor mock-up',
         'launch' => 'Launch checklist',
     ];
 
@@ -56,7 +56,7 @@ class WebDevelopmentSections
             'codeVibe' => 'funky',
             'codeComment' => '// lighthouse: 98 · a11y: 100 · seo: 100 ✨',
             'url' => '🔒 yourbrand.com',
-            'browserAlt' => 'The Elevate website — “Drop your design” — on a laptop and phone',
+            'browserAlt' => 'The Elevate website - “Drop your design” - on a laptop and phone',
             'description' => 'A code editor writing the Pixel Popers hero component next to a browser preview of the finished site',
         ],
         'scores' => [
@@ -81,7 +81,7 @@ class WebDevelopmentSections
                     'label' => 'SEO',
                 ],
             ],
-            'note' => 'Measured with Lighthouse on every release — not just launch day.',
+            'note' => 'Measured with Lighthouse on every release - not just launch day.',
         ],
         'stack' => [
             'keyboardLabel' => 'Our tech stack',
@@ -123,7 +123,7 @@ in minutes',
                     'step' => 'Deploy',
                 ],
             ],
-            'terminalTitle' => 'zsh — deploy',
+            'terminalTitle' => 'zsh - deploy',
             'terminal' => [
                 [
                     'line' => '$ git push origin main',
@@ -192,7 +192,7 @@ in minutes',
             'heading' => 'Nothing
 left to
 chance',
-            'text' => 'Every launch runs through the same 40-point checklist — security, SEO, speed, accessibility and tracking — so day one is a celebration, not a fire drill.',
+            'text' => 'Every launch runs through the same 40-point checklist - security, SEO, speed, accessibility and tracking - so day one is a celebration, not a fire drill.',
             'note' => '+ 3 months of free care after launch',
             'sticker' => 'Ready
 to

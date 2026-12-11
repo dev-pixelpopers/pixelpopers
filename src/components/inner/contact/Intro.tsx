@@ -34,7 +34,7 @@ function Chars({ text }: { text: string }) {
   offsets are percentages of the shell width (1588 at 1920): lines one and
   two start at x 495 (20.7%), "POP!" at x 324 (9.95%).
 
-  Motion: the shared pop hero (see `usePopHero`) for the headline, plus — the
+  Motion: the shared pop hero (see `usePopHero`) for the headline, plus - the
   "say hello" column builds item by item (the email rises, the response card
   pops with its green dot pulsing, the founders' avatars spin in one after
   another, the social pills pop, the doodle spins), and the form card rises

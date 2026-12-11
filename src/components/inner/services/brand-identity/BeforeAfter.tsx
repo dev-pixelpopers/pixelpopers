@@ -17,7 +17,7 @@ export default function BeforeAfter({ copy = BRAND_COPY.glow }: { copy?: BrandCo
 
   return (
     <figure className="@container grid aspect-[4/3] grid-cols-1 grid-rows-[minmax(0,1fr)] overflow-hidden rounded-[clamp(1.5rem,2.08vw,2.5rem)] bg-[#dcd6d3] shadow-[0_24px_60px_rgb(34_1_40/0.15)] md:aspect-[1588/640]">
-      {/* Before — generic, no system */}
+      {/* Before - generic, no system */}
       {before ? (
         <Image
           src={before}
@@ -34,7 +34,7 @@ export default function BeforeAfter({ copy = BRAND_COPY.glow }: { copy?: BrandCo
         </div>
       )}
 
-      {/* After — the finished identity */}
+      {/* After - the finished identity */}
       <div
         className="col-start-1 row-start-1 grid min-h-0 grid-rows-[minmax(0,1fr)] bg-[#e4effa]"
         style={{ clipPath: `inset(0 0 0 ${pos}%)`, "--from": `${Math.min(pos, 50)}%` } as CSSProperties}

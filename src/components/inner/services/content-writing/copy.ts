@@ -38,8 +38,8 @@ export const CONTENT_COPY = {
   tone: {
     eyebrow: "Tone of voice",
     heading: "Find your\nvoice",
-    text: "Every brand sits somewhere on these dials. We find your spot, write it down, and make sure every word — from homepage to error message — sounds like you.",
-    profile: "Fifth Sip — voice profile",
+    text: "Every brand sits somewhere on these dials. We find your spot, write it down, and make sure every word - from homepage to error message - sounds like you.",
+    profile: "Fifth Sip - voice profile",
     sliders: [
       { from: "Formal", to: "Casual", value: "78" },
       { from: "Serious", to: "Playful", value: "70" },
@@ -63,7 +63,7 @@ export const CONTENT_COPY = {
         text: "“We stopped describing ourselves as a provider of coffee solutions,” says the founder. “Now we just say what we are: the place that makes your Saturday.” Bookings are up, and so is the brunch queue.",
       },
       {
-        text: "Pixel Popers’ writers spent a week listening before writing a single line — interviews, customer reviews, even the chalkboard specials. The result: a voice guide, 12 pages of web copy and a blog people actually finish.",
+        text: "Pixel Popers’ writers spent a week listening before writing a single line - interviews, customer reviews, even the chalkboard specials. The result: a voice guide, 12 pages of web copy and a blog people actually finish.",
       },
     ],
     photoAlt: "A writer at a café table with a laptop and an iced latte",

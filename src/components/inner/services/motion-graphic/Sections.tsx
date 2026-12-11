@@ -12,7 +12,7 @@ import SectionText from "@/components/inner/service/SectionText";
 import { motionCopy, type MotionCopy } from "./copy";
 
 /*
-  Concept: the page is a video editor. Figma frame 378:21 "03.5 — Service:
+  Concept: the page is a video editor. Figma frame 378:21 "03.5 - Service:
   MOTION GRAPHIC". Collages (hero player + film strip, timeline, storyboard
   panels, reels) are single-cell grids: each layer shares one cell and is
   placed with percentage margins (resolved against the cell width) or `cqw`
@@ -167,7 +167,7 @@ export default function Sections({ service }: { service: ServiceDetail }) {
             <PopButton href="/contact" label={service.heroCta} className="mt-[clamp(1.5rem,1.67vw,2rem)] [&>span:last-child]:text-ink" />
           </div>
 
-          {/* Editor collage — 900 Figma px wide, bleeding into the right gutter. */}
+          {/* Editor collage - 900 Figma px wide, bleeding into the right gutter. */}
           <div className="grid lg:-mr-[clamp(1.1rem,7.6vw,9.125rem)]">
             <VideoPlayer copy={copy.hero} className={`${layer} w-[91.11%]`} />
             <div data-parallax="-12" className={`${layer} mt-[67.03%] w-full rotate-[5deg] lg:-ml-[12.15%] lg:w-[111.11%]`}>
@@ -243,7 +243,7 @@ export default function Sections({ service }: { service: ServiceDetail }) {
                   <Panel index={i} copy={copy.storyboard} />
                 </div>
                 <figcaption className="mt-[4cqw] font-display text-[clamp(0.8125rem,0.94vw,1.125rem)] text-grape">
-                  {copy.storyboard.prefix} {String(i + 1).padStart(2, "0")} — {s.caption}
+                  {copy.storyboard.prefix} {String(i + 1).padStart(2, "0")} - {s.caption}
                 </figcaption>
               </figure>
             </li>

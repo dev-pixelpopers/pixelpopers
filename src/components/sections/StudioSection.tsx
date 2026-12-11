@@ -389,7 +389,7 @@ export default function StudioSection({ content = homeStudio, projects }: Studio
         </svg>
 
         <div className="shell flex flex-col items-center gap-8 md:flex-row md:gap-10">
-          {/* Container for the cube's `cqw` sizing — its depth scales with it. */}
+          {/* Container for the cube's `cqw` sizing - its depth scales with it. */}
           <div className="@container relative flex w-[60%] justify-center md:w-[30%]">
             <GlowOrb
               data-studio="glow"

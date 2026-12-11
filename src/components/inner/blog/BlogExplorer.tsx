@@ -220,11 +220,11 @@ export default function BlogExplorer({ posts, owners = defaultOwners, categories
         </ul>
       ) : (
         <p className="mt-12 rounded-3xl bg-white/70 p-10 text-center font-copy text-copy font-light text-ink">
-          Nothing here yet — try another topic or search term.
+          Nothing here yet - try another topic or search term.
         </p>
       )}
 
-      {/* Pager — every article fits on one page for now. */}
+      {/* Pager - every article fits on one page for now. */}
       <nav
         aria-label="Pagination"
         className="mt-[clamp(2.5rem,5.2vw,6.25rem)] flex justify-center gap-2"

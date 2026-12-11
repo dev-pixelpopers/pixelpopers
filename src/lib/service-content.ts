@@ -101,9 +101,9 @@ export const serviceDetails: ServiceDetail[] = [
     name: "Brand Identity",
     heroLines: ["BRAND", "IDENTITY", "THAT STICKS"],
     heroIntro:
-      "Logos, palettes, type and brand books that make you instantly recognisable — on a cup, a screen or a billboard.",
+      "Logos, palettes, type and brand books that make you instantly recognisable - on a cup, a screen or a billboard.",
     heroCta: "Start your brand",
-    metaTitle: "Brand Identity Design — Logos, Colour & Guidelines",
+    metaTitle: "Brand Identity Design - Logos, Colour & Guidelines",
     metaDescription:
       "Pixel Popers designs brand identities that stick: brand strategy, logo design, colour systems, typography and brand guidelines for start-ups and growing businesses.",
     accent: "blush",
@@ -111,7 +111,7 @@ export const serviceDetails: ServiceDetail[] = [
       eyebrow: "THE FULL STORY",
       heading: "A BRAND IS A PROMISE YOU CAN SEE",
       paragraphs: [
-        "Your brand identity is the first thing people meet and the last thing they remember. Long before anyone reads your About page, they have already judged you on a logo in a browser tab, the colour of a coffee cup or the feel of a box arriving at their door. Brand identity design is how we make sure that judgement lands in your favour — every single time, on every single surface.",
+        "Your brand identity is the first thing people meet and the last thing they remember. Long before anyone reads your About page, they have already judged you on a logo in a browser tab, the colour of a coffee cup or the feel of a box arriving at their door. Brand identity design is how we make sure that judgement lands in your favour - every single time, on every single surface.",
         "At Pixel Popers we treat identity as a system, not a single logo. We start with strategy: who you are for, what you stand for and the one idea your business should own in people's heads. From there we design a mark that is simple enough to work at sixteen pixels and bold enough to hold a billboard, then build the colour palette, typography, illustration style, photography direction and graphic elements that let that idea travel.",
         "The result is not a pretty file that sits in a folder. It is a toolkit your team can actually use: a brand book that explains the why behind every rule, ready-to-go templates for social posts, presentations and stationery, and assets exported in every format you will ever need. When your marketing team, your developer and your printer all pull from the same system, consistency stops being a struggle and starts being automatic.",
         "Whether you are a start-up launching your first product, a growing company that has outgrown a DIY logo, or an established business that needs a refresh without losing its loyal customers, our brand identity process is designed to give you clarity, confidence and a look that is unmistakably yours.",
@@ -136,7 +136,7 @@ export const serviceDetails: ServiceDetail[] = [
       },
       {
         title: "Brand guidelines book",
-        body: "A practical brand book covering logo usage, clear space, minimum sizes, the don'ts, colour ratios, typography, imagery, tone of voice and real examples — written so anyone on your team can follow it.",
+        body: "A practical brand book covering logo usage, clear space, minimum sizes, the don'ts, colour ratios, typography, imagery, tone of voice and real examples - written so anyone on your team can follow it.",
       },
       {
         title: "Applications & templates",
@@ -186,7 +186,7 @@ export const serviceDetails: ServiceDetail[] = [
       },
       {
         title: "Brand identity vs. brand strategy",
-        body: "Strategy is the thinking — who you serve, what you promise and how you are different. Identity is the expression of that thinking through visuals and voice. A strong identity without strategy is decoration; strategy without identity stays invisible. Our projects always connect the two.",
+        body: "Strategy is the thinking - who you serve, what you promise and how you are different. Identity is the expression of that thinking through visuals and voice. A strong identity without strategy is decoration; strategy without identity stays invisible. Our projects always connect the two.",
       },
       {
         title: "Why consistency builds trust",
@@ -196,7 +196,7 @@ export const serviceDetails: ServiceDetail[] = [
     whyUs: {
       heading: "WHY BRANDS POP WITH US",
       paragraphs: [
-        "We are a small, senior team, so the people in your kick-off call are the people designing your brand. There are no hand-offs to juniors and no endless chains of account managers — just direct conversations with the designers doing the work.",
+        "We are a small, senior team, so the people in your kick-off call are the people designing your brand. There are no hand-offs to juniors and no endless chains of account managers - just direct conversations with the designers doing the work.",
         "We also design for the real world. Every identity we deliver is tested on packaging, websites, social feeds and signage before we call it finished, and our guidelines are written in plain language. That is why our clients keep using their brand books long after launch instead of letting them gather dust.",
       ],
     },
@@ -233,7 +233,7 @@ export const serviceDetails: ServiceDetail[] = [
     faqs: [
       {
         q: "How many logo concepts do we get?",
-        a: "Three distinct routes. You pick a favourite and we refine it over two rounds of feedback until it feels exactly right — no endless revisions, just focused iteration.",
+        a: "Three distinct routes. You pick a favourite and we refine it over two rounds of feedback until it feels exactly right - no endless revisions, just focused iteration.",
       },
       {
         q: "Do we own the final files?",
@@ -266,9 +266,9 @@ export const serviceDetails: ServiceDetail[] = [
     name: "UI/UX Design",
     heroLines: ["UI/UX", "DESIGN", "PEOPLE ENJOY"],
     heroIntro:
-      "Interfaces that are researched, prototyped and tested — then handed to developers with every state and breakpoint covered.",
+      "Interfaces that are researched, prototyped and tested - then handed to developers with every state and breakpoint covered.",
     heroCta: "Design my product",
-    metaTitle: "UI/UX Design Agency — App, Web & Product Design",
+    metaTitle: "UI/UX Design Agency - App, Web & Product Design",
     metaDescription:
       "Pixel Popers is a UI/UX design studio for apps, SaaS dashboards and websites: user research, wireframes, prototypes, design systems and usability testing.",
     accent: "grape",
@@ -276,9 +276,9 @@ export const serviceDetails: ServiceDetail[] = [
       eyebrow: "THE FULL STORY",
       heading: "DESIGN THAT FEELS OBVIOUS (THAT'S THE HARD PART)",
       paragraphs: [
-        "Good UI/UX design is invisible. People do not notice the button that is exactly where they expected it, the form that only asks for what it needs or the dashboard that answers their question at a glance. They only notice when something is confusing — and then they leave. User experience design is the craft of removing that friction so your product feels obvious, fast and even a little bit delightful.",
+        "Good UI/UX design is invisible. People do not notice the button that is exactly where they expected it, the form that only asks for what it needs or the dashboard that answers their question at a glance. They only notice when something is confusing - and then they leave. User experience design is the craft of removing that friction so your product feels obvious, fast and even a little bit delightful.",
         "Our UI/UX design process starts with people, not pixels. We interview users, study analytics, map journeys and look closely at where people struggle today. That research turns into user flows and wireframes that define structure and priority before any colour is added. Only when the skeleton works do we bring in the visual layer: typography, colour, iconography, motion and the small interactions that give an interface its personality.",
-        "Everything we design lives in a shared, organised Figma file with a proper component library and design tokens. That means your developers get consistent, well-named components with every state documented — hover, focus, error, empty and loading — instead of a pile of one-off screens. Clickable prototypes let you and your users try the product before a single line of code is written, which saves weeks of rework later.",
+        "Everything we design lives in a shared, organised Figma file with a proper component library and design tokens. That means your developers get consistent, well-named components with every state documented - hover, focus, error, empty and loading - instead of a pile of one-off screens. Clickable prototypes let you and your users try the product before a single line of code is written, which saves weeks of rework later.",
         "From mobile apps and SaaS platforms to e-commerce stores and marketing websites, we design interfaces that are accessible, responsive and on-brand. The goal is simple: more people completing the thing they came to do, and enjoying it while they do it.",
       ],
     },
@@ -347,7 +347,7 @@ export const serviceDetails: ServiceDetail[] = [
     insights: [
       {
         title: "Why UX is a growth lever",
-        body: "Every extra step, unclear label or slow screen costs you users. Improving the experience of key journeys — sign-up, onboarding, checkout — is often the cheapest way to grow revenue, because you convert more of the traffic you already pay for.",
+        body: "Every extra step, unclear label or slow screen costs you users. Improving the experience of key journeys - sign-up, onboarding, checkout - is often the cheapest way to grow revenue, because you convert more of the traffic you already pay for.",
       },
       {
         title: "Accessibility is good design",
@@ -361,7 +361,7 @@ export const serviceDetails: ServiceDetail[] = [
     whyUs: {
       heading: "WHY TEAMS DESIGN WITH US",
       paragraphs: [
-        "We combine brand designers' eye for detail with product designers' obsession with usability. That means your product does not have to choose between looking beautiful and working beautifully — you get both, backed by research rather than guesswork.",
+        "We combine brand designers' eye for detail with product designers' obsession with usability. That means your product does not have to choose between looking beautiful and working beautifully - you get both, backed by research rather than guesswork.",
         "We also speak developer. Our design systems are built the way modern front-end frameworks think, with tokens, variants and documented states, which keeps the build fast and the final product faithful to the design.",
       ],
     },
@@ -398,7 +398,7 @@ export const serviceDetails: ServiceDetail[] = [
     faqs: [
       {
         q: "What is the difference between UI and UX design?",
-        a: "UX design is how a product works — the structure, flows and logic that help people complete tasks. UI design is how it looks and feels — the visual layer of type, colour and interaction. We do both together.",
+        a: "UX design is how a product works - the structure, flows and logic that help people complete tasks. UI design is how it looks and feels - the visual layer of type, colour and interaction. We do both together.",
       },
       {
         q: "Do you design for both iOS and Android?",
@@ -418,7 +418,7 @@ export const serviceDetails: ServiceDetail[] = [
       },
       {
         q: "Can you build the product as well?",
-        a: "Yes — our web development team can turn the designs into a fast, accessible front end, which keeps design and code in perfect sync from start to launch.",
+        a: "Yes - our web development team can turn the designs into a fast, accessible front end, which keeps design and code in perfect sync from start to launch.",
       },
     ],
     ctaHeading: "UI/UX DESIGN",
@@ -431,9 +431,9 @@ export const serviceDetails: ServiceDetail[] = [
     name: "Digital Marketing",
     heroLines: ["DIGITAL", "MARKETING", "THAT CONVERTS"],
     heroIntro:
-      "Social, search, ads and email — planned with data, made with personality and measured every single month.",
+      "Social, search, ads and email - planned with data, made with personality and measured every single month.",
     heroCta: "Grow my brand",
-    metaTitle: "Digital Marketing Agency — Social, SEO & Paid Ads",
+    metaTitle: "Digital Marketing Agency - Social, SEO & Paid Ads",
     metaDescription:
       "Pixel Popers runs data-driven digital marketing: social media management, SEO, Google and Meta ads, email marketing and content campaigns that grow traffic and sales.",
     accent: "lagoon",
@@ -441,10 +441,10 @@ export const serviceDetails: ServiceDetail[] = [
       eyebrow: "THE FULL STORY",
       heading: "MARKETING THAT EARNS ATTENTION (AND KEEPS IT)",
       paragraphs: [
-        "People scroll past thousands of posts and ads every day. Digital marketing that works is not about shouting louder — it is about showing up in the right place, at the right moment, with something worth stopping for. That takes a mix of creativity and discipline: ideas people want to share, and the data to know which ideas actually move the numbers.",
+        "People scroll past thousands of posts and ads every day. Digital marketing that works is not about shouting louder - it is about showing up in the right place, at the right moment, with something worth stopping for. That takes a mix of creativity and discipline: ideas people want to share, and the data to know which ideas actually move the numbers.",
         "Our digital marketing service brings strategy, content and performance under one roof. We start by understanding your customers, your competitors and your current funnel, then build a channel plan that might include social media marketing, search engine optimisation, paid search and social ads, email marketing and influencer partnerships. Every channel has a clear job, a clear budget and a clear metric.",
-        "Because we are also a design studio, the creative never feels like an afterthought. Scroll-stopping social posts, short-form video, ad variations and landing pages are designed in-house and tested constantly. We run A/B tests on hooks, visuals and offers, move budget towards what performs and cut what does not — so your marketing budget works harder every month.",
-        "You get transparent reporting in plain language: a live dashboard plus a monthly review that explains what happened, why it happened and what we will do next. No vanity metrics, no jargon — just steady growth in reach, traffic, leads and revenue.",
+        "Because we are also a design studio, the creative never feels like an afterthought. Scroll-stopping social posts, short-form video, ad variations and landing pages are designed in-house and tested constantly. We run A/B tests on hooks, visuals and offers, move budget towards what performs and cut what does not - so your marketing budget works harder every month.",
+        "You get transparent reporting in plain language: a live dashboard plus a monthly review that explains what happened, why it happened and what we will do next. No vanity metrics, no jargon - just steady growth in reach, traffic, leads and revenue.",
       ],
     },
     included: [
@@ -506,7 +506,7 @@ export const serviceDetails: ServiceDetail[] = [
       },
       {
         title: "Brands launching something new",
-        body: "Product drops, openings and launches that need buzz fast — and a plan for after.",
+        body: "Product drops, openings and launches that need buzz fast - and a plan for after.",
       },
     ],
     insights: [
@@ -527,7 +527,7 @@ export const serviceDetails: ServiceDetail[] = [
       heading: "WHY BRANDS GROW WITH US",
       paragraphs: [
         "Most agencies are either creative or analytical. We are both. Our designers, writers and media buyers sit in the same team, so the insight from last week's ad results shapes this week's creative straight away.",
-        "We also keep things honest. You own your ad accounts and data, there are no long lock-in contracts and our reports focus on the numbers that matter to your business — leads, sales and cost per acquisition — not just likes.",
+        "We also keep things honest. You own your ad accounts and data, there are no long lock-in contracts and our reports focus on the numbers that matter to your business - leads, sales and cost per acquisition - not just likes.",
       ],
     },
     tools: ["Google Ads", "Meta Ads", "GA4", "Semrush", "Klaviyo", "Later"],
@@ -563,7 +563,7 @@ export const serviceDetails: ServiceDetail[] = [
     faqs: [
       {
         q: "How soon will we see results?",
-        a: "Paid campaigns usually show data within the first two weeks and settle into steady performance after a month or two. SEO is a longer game — most clients see meaningful organic growth within three to six months.",
+        a: "Paid campaigns usually show data within the first two weeks and settle into steady performance after a month or two. SEO is a longer game - most clients see meaningful organic growth within three to six months.",
       },
       {
         q: "Is the ad budget included in your fee?",
@@ -596,9 +596,9 @@ export const serviceDetails: ServiceDetail[] = [
     name: "Web Development",
     heroLines: ["WEB", "DEVELOPMENT", "BUILT TO SCALE"],
     heroIntro:
-      "Fast, accessible websites and web apps built on modern stacks — easy for your team to update, impossible for Google to ignore.",
+      "Fast, accessible websites and web apps built on modern stacks - easy for your team to update, impossible for Google to ignore.",
     heroCta: "Build my site",
-    metaTitle: "Web Development Agency — Fast, SEO-Friendly Sites",
+    metaTitle: "Web Development Agency - Fast, SEO-Friendly Sites",
     metaDescription:
       "Pixel Popers builds fast, responsive websites and web apps with Next.js and headless CMS: custom development, e-commerce, performance optimisation and technical SEO.",
     accent: "grape",
@@ -691,7 +691,7 @@ export const serviceDetails: ServiceDetail[] = [
     whyUs: {
       heading: "WHY TEAMS SHIP WITH US",
       paragraphs: [
-        "Our developers work side by side with our designers, so the details that make a design special — the type, the spacing, the animation — survive all the way into production instead of getting lost in translation.",
+        "Our developers work side by side with our designers, so the details that make a design special - the type, the spacing, the animation - survive all the way into production instead of getting lost in translation.",
         "We write clean, documented, maintainable code and hand over full ownership of the repository. No proprietary page builders, no lock-in, and no mystery about how your site works.",
       ],
     },
@@ -761,9 +761,9 @@ export const serviceDetails: ServiceDetail[] = [
     name: "Motion Graphic",
     heroLines: ["MOTION", "GRAPHICS", "WITH BOUNCE"],
     heroIntro:
-      "Logo stings, explainers, reels and UI animation that give your brand rhythm — and keep people watching till the very last frame.",
+      "Logo stings, explainers, reels and UI animation that give your brand rhythm - and keep people watching till the very last frame.",
     heroCta: "Make it move",
-    metaTitle: "Motion Graphics Studio — Explainers & Social Video",
+    metaTitle: "Motion Graphics Studio - Explainers & Social Video",
     metaDescription:
       "Pixel Popers creates motion graphics: logo animations, 2D and 3D explainer videos, product animations, UI motion and short-form social video for brands.",
     accent: "sunbeam",
@@ -773,14 +773,14 @@ export const serviceDetails: ServiceDetail[] = [
       paragraphs: [
         "Movement is the fastest way to catch an eye. On a crowded feed, a still image gets a glance; a few seconds of well-crafted motion gets attention, emotion and memory. Motion graphics turn complicated ideas into simple stories, give your brand a recognisable rhythm and make every product launch feel like an event.",
         "Our motion graphics studio produces animated logos, 2D and 3D explainer videos, product animations, UI and app animations, kinetic typography and short-form social video. Every project starts with a script and a storyboard, because great animation is built on a clear story. Then we design style frames that match your brand identity before a single keyframe is set.",
-        "Animation is where the craft lives. We obsess over timing, easing and rhythm — the spring in a logo reveal, the bounce on a button, the pacing of an explainer that keeps people watching to the end. Sound design and music are matched to every beat, and captions are added so your videos work with the sound off, which is how most people watch on social.",
+        "Animation is where the craft lives. We obsess over timing, easing and rhythm - the spring in a logo reveal, the bounce on a button, the pacing of an explainer that keeps people watching to the end. Sound design and music are matched to every beat, and captions are added so your videos work with the sound off, which is how most people watch on social.",
         "We deliver every video in every format you need: 16:9 for YouTube and websites, 1:1 and 4:5 for feeds, 9:16 for Reels, TikTok and Stories, plus lightweight Lottie and web animations for your website and app. One project, ready for every screen.",
       ],
     },
     included: [
       {
         title: "Logo animation",
-        body: "A signature animated version of your logo for video intros, outros, website loaders and social posts — the sonic and visual sting people remember.",
+        body: "A signature animated version of your logo for video intros, outros, website loaders and social posts - the sonic and visual sting people remember.",
       },
       {
         title: "Explainer videos",
@@ -818,7 +818,7 @@ export const serviceDetails: ServiceDetail[] = [
       },
       {
         title: "Sound & deliver",
-        body: "We add voice-over, music and sound effects, mix the audio and export final files for every platform and aspect ratio — ready to post, play and share.",
+        body: "We add voice-over, music and sound effects, mix the audio and export final files for every platform and aspect ratio - ready to post, play and share.",
       },
     ],
     audience: [
@@ -905,7 +905,7 @@ export const serviceDetails: ServiceDetail[] = [
       },
       {
         q: "How many revisions are included?",
-        a: "Each stage — script, storyboard and animation — includes two rounds of feedback. Because you approve every stage before the next begins, late surprises are rare.",
+        a: "Each stage - script, storyboard and animation - includes two rounds of feedback. Because you approve every stage before the next begins, late surprises are rare.",
       },
       {
         q: "Can you animate for our website or app?",
@@ -926,9 +926,9 @@ export const serviceDetails: ServiceDetail[] = [
     name: "Content Writing",
     heroLines: ["CONTENT", "WRITING", "IN YOUR VOICE"],
     heroIntro:
-      "Web copy, blogs, scripts and captions that sound like you on your best day — and rank, convert and get shared.",
+      "Web copy, blogs, scripts and captions that sound like you on your best day - and rank, convert and get shared.",
     heroCta: "Find my voice",
-    metaTitle: "Content Writing Services — SEO Blogs & Web Copy",
+    metaTitle: "Content Writing Services - SEO Blogs & Web Copy",
     metaDescription:
       "Pixel Popers offers content writing and copywriting: website copy, SEO blog articles, brand tone of voice, social captions, email and video scripts that convert.",
     accent: "blush",
@@ -936,10 +936,10 @@ export const serviceDetails: ServiceDetail[] = [
       eyebrow: "THE FULL STORY",
       heading: "WORDS THAT WORK AS HARD AS YOUR DESIGN",
       paragraphs: [
-        "Beautiful design gets attention, but words do the convincing. A clear headline tells people they are in the right place, a sharp product description answers their questions before they ask, and a well-written blog article brings them to your website in the first place. Content writing is where your brand finds its voice — and where visitors become customers.",
+        "Beautiful design gets attention, but words do the convincing. A clear headline tells people they are in the right place, a sharp product description answers their questions before they ask, and a well-written blog article brings them to your website in the first place. Content writing is where your brand finds its voice - and where visitors become customers.",
         "Our content writing and copywriting team writes website copy, landing pages, SEO blog articles, product descriptions, email campaigns, social media captions, video scripts and brand messaging. Every piece starts with research into your audience, your competitors and the questions people are searching for, so the content is useful, original and built to perform.",
         "Search engine optimisation is woven into everything we write. We research keywords and search intent, structure articles with clear headings, write meta titles and descriptions, add internal links and answer the questions people ask Google. But we write for humans first: content that ranks and reads well, rather than keyword-stuffed text nobody wants to finish.",
-        "We also help you sound like yourself, consistently. Our tone of voice guides define your personality, vocabulary and dos and don'ts, so every writer, team member and agency you work with can create content that sounds unmistakably like your brand — whether it is a two-word button label, a 2,000-word guide or a caption written five minutes before a post goes live.",
+        "We also help you sound like yourself, consistently. Our tone of voice guides define your personality, vocabulary and dos and don'ts, so every writer, team member and agency you work with can create content that sounds unmistakably like your brand - whether it is a two-word button label, a 2,000-word guide or a caption written five minutes before a post goes live.",
       ],
     },
     included: [
@@ -965,7 +965,7 @@ export const serviceDetails: ServiceDetail[] = [
       },
       {
         title: "Scripts & product copy",
-        body: "Video scripts, ad copy, product descriptions and UX microcopy — the small words on buttons and forms that make a big difference to conversion.",
+        body: "Video scripts, ad copy, product descriptions and UX microcopy - the small words on buttons and forms that make a big difference to conversion.",
       },
     ],
     process: [
@@ -1021,7 +1021,7 @@ export const serviceDetails: ServiceDetail[] = [
     whyUs: {
       heading: "WHY BRANDS WRITE WITH US",
       paragraphs: [
-        "Our writers work inside a design studio, so they think about how words look on the page — headline lengths, scannable structure, button labels — not just what the words say.",
+        "Our writers work inside a design studio, so they think about how words look on the page - headline lengths, scannable structure, button labels - not just what the words say.",
         "Every word is written by real, experienced writers and edited by a second pair of eyes. We research thoroughly, check facts, avoid fluff and make sure each piece has a clear purpose and a clear call to action.",
       ],
     },
@@ -1058,7 +1058,7 @@ export const serviceDetails: ServiceDetail[] = [
     faqs: [
       {
         q: "Do you write SEO-optimised content?",
-        a: "Yes. Every article and page is based on keyword and search-intent research, with optimised headings, meta titles, descriptions and internal links — while still reading naturally.",
+        a: "Yes. Every article and page is based on keyword and search-intent research, with optimised headings, meta titles, descriptions and internal links - while still reading naturally.",
       },
       {
         q: "Who writes the content?",

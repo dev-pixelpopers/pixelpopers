@@ -112,7 +112,7 @@ export const MOBILE_COPY = {
   layers: {
     eyebrow: "Under the hood",
     heading: "Built in layers\nthat last",
-    text: "Good apps are tidy on the inside. Each layer has one job, so new features slot in without breaking old ones — and your data stays locked down from the screen to the server.",
+    text: "Good apps are tidy on the inside. Each layer has one job, so new features slot in without breaking old ones - and your data stays locked down from the screen to the server.",
     items: [
       { name: "Interface", body: "Screens and components from one design system" },
       { name: "App logic", body: "State and business rules, tested away from the UI" },
@@ -125,7 +125,7 @@ export const MOBILE_COPY = {
   plan: {
     eyebrow: "Have an app idea?",
     heading: "Get a clear plan\nbefore you spend",
-    text: "Tell us the idea and we’ll come back with a scoped build plan — features, platform, timeline and a fixed budget. Free, with no obligation.",
+    text: "Tell us the idea and we’ll come back with a scoped build plan - features, platform, timeline and a fixed budget. Free, with no obligation.",
     button: "Get your build plan",
     card: "Your build plan",
     checklist: [{ label: "Feature list" }, { label: "iOS, Android or both" }, { label: "Week-by-week timeline" }, { label: "Fixed budget" }],

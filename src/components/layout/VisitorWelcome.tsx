@@ -15,7 +15,7 @@ import { armIntro, finishIntro, firstName, introPending, liftIntroCover, markGre
 
 /*
   The welcome: on a first visit, a full-screen intro warms up ("warming up
-  the pixels…") and then chats — Pixel Popers asks the visitor's name, says
+  the pixels…") and then chats - Pixel Popers asks the visitor's name, says
   hello, and sweeps away into the page (whose own entrance waits for it; see
   `holdForIntro`). From then on every page greets them by name, once per page
   per visit. The name stays in their browser (see lib/visitor).
@@ -327,7 +327,7 @@ function Intro({ gifs }: { gifs: GreetingGifs }) {
     The show (≈3s): a pixel storm pops in from the centre and settles into a
     twinkling dot field while a giant counter races to 100 under a ticker of
     "warming up…" lines; at 100 the number squashes into POP!, a shockwave
-    rings out and every pixel explodes off screen in a burst of confetti —
+    rings out and every pixel explodes off screen in a burst of confetti -
     then the chat. Reduced motion skips straight to the question.
   */
   useEffect(() => {
@@ -445,7 +445,7 @@ function Intro({ gifs }: { gifs: GreetingGifs }) {
     if (left.current) return;
     left.current = true;
     setPhase("leaving");
-    markGreeted(pathname); // they've just been greeted — no toast on this page too
+    markGreeted(pathname); // they've just been greeted - no toast on this page too
     if (reduceMotion()) finishIntro();
   };
 
@@ -557,7 +557,7 @@ function Intro({ gifs }: { gifs: GreetingGifs }) {
               <Bot>Hey there! 👋 Welcome to Pixel Popers.</Bot>
               {askTyped ? (
                 <Bot id="pp-intro-question">
-                  Before we pop in — <b>what should we call you?</b>
+                  Before we pop in - <b>what should we call you?</b>
                 </Bot>
               ) : (
                 <Typing />
@@ -601,10 +601,10 @@ function Intro({ gifs }: { gifs: GreetingGifs }) {
                 </div>
                 <div className="mt-3 flex flex-wrap items-center justify-between gap-2 font-copy text-[0.875rem]">
                   <p className={hint ? "text-sunbeam" : "text-cream/50"} role={hint ? "alert" : undefined}>
-                    {hint ? "Just a first name is perfect 🙂" : "Only saved in your browser — we use it to say hi."}
+                    {hint ? "Just a first name is perfect 🙂" : "Only saved in your browser - we use it to say hi."}
                   </p>
                   <button type="button" onClick={skip} className="text-cream/70 underline-offset-4 hover:text-cream hover:underline">
-                    Skip — just looking
+                    Skip - just looking
                   </button>
                 </div>
               </form>
@@ -655,16 +655,16 @@ const hi = (n: string) => <span className="text-sunbeam">{n}</span>;
 
 /** What each page says, by path. */
 function greetingFor(path: string): Greet {
-  if (path === "/") return { key: "home", emoji: "👋", title: (n) => <>Welcome back, {hi(n)}!</>, line: "Good to see you again — grab a scroll, we’ve been busy.", tone: "bg-blush", bar: "bg-blush" };
-  if (path === "/work") return { key: "work", emoji: "🔥", title: (n) => <>{hi(n)}, here’s the good stuff</>, line: "Our freshest work — every project built to pop.", tone: "bg-lagoon", bar: "bg-lagoon" };
-  if (path.startsWith("/work/")) return { key: "caseStudy", emoji: "✨", title: (n) => <>Enjoy this one, {hi(n)}!</>, line: "It was a fun build — the results speak for themselves.", tone: "bg-sunbeam", bar: "bg-sunbeam" };
-  if (path === "/services") return { key: "services", emoji: "🎨", title: (n) => <>Hey {hi(n)}, pick your pop!</>, line: "Brand, web, motion and more — everything we can make for you.", tone: "bg-grape", bar: "bg-lav" };
+  if (path === "/") return { key: "home", emoji: "👋", title: (n) => <>Welcome back, {hi(n)}!</>, line: "Good to see you again - grab a scroll, we’ve been busy.", tone: "bg-blush", bar: "bg-blush" };
+  if (path === "/work") return { key: "work", emoji: "🔥", title: (n) => <>{hi(n)}, here’s the good stuff</>, line: "Our freshest work - every project built to pop.", tone: "bg-lagoon", bar: "bg-lagoon" };
+  if (path.startsWith("/work/")) return { key: "caseStudy", emoji: "✨", title: (n) => <>Enjoy this one, {hi(n)}!</>, line: "It was a fun build - the results speak for themselves.", tone: "bg-sunbeam", bar: "bg-sunbeam" };
+  if (path === "/services") return { key: "services", emoji: "🎨", title: (n) => <>Hey {hi(n)}, pick your pop!</>, line: "Brand, web, motion and more - everything we can make for you.", tone: "bg-grape", bar: "bg-lav" };
   if (path.startsWith("/services/")) return { key: "service", emoji: "🎯", title: (n) => <>Good pick, {hi(n)}!</>, line: "This one’s a studio favourite. Scroll on to see how we do it.", tone: "bg-blush", bar: "bg-blush" };
-  if (path === "/about") return { key: "about", emoji: "🙌", title: (n) => <>Meet the crew, {hi(n)}!</>, line: "The funky bunch behind every pixel — say hi.", tone: "bg-lagoon", bar: "bg-lagoon" };
-  if (path === "/blog") return { key: "blog", emoji: "📚", title: (n) => <>Fresh reads for you, {hi(n)}</>, line: "Ideas on branding, design and growth — no fluff.", tone: "bg-sunbeam", bar: "bg-sunbeam" };
-  if (path.startsWith("/blog/")) return { key: "post", emoji: "☕️", title: (n) => <>Grab a coffee, {hi(n)}</>, line: "This one’s a good read — we think you’ll like it.", tone: "bg-grape", bar: "bg-lav" };
-  if (path === "/contact") return { key: "contact", emoji: "🚀", title: (n) => <>Ready when you are, {hi(n)}!</>, line: "Tell us what you’re dreaming up — we reply within a day.", tone: "bg-blush", bar: "bg-blush" };
-  return { key: "home", emoji: "👋", title: (n) => <>Hey {hi(n)}, glad you’re here!</>, line: "Have a look around — we made it pop just for you.", tone: "bg-blush", bar: "bg-blush" };
+  if (path === "/about") return { key: "about", emoji: "🙌", title: (n) => <>Meet the crew, {hi(n)}!</>, line: "The funky bunch behind every pixel - say hi.", tone: "bg-lagoon", bar: "bg-lagoon" };
+  if (path === "/blog") return { key: "blog", emoji: "📚", title: (n) => <>Fresh reads for you, {hi(n)}</>, line: "Ideas on branding, design and growth - no fluff.", tone: "bg-sunbeam", bar: "bg-sunbeam" };
+  if (path.startsWith("/blog/")) return { key: "post", emoji: "☕️", title: (n) => <>Grab a coffee, {hi(n)}</>, line: "This one’s a good read - we think you’ll like it.", tone: "bg-grape", bar: "bg-lav" };
+  if (path === "/contact") return { key: "contact", emoji: "🚀", title: (n) => <>Ready when you are, {hi(n)}!</>, line: "Tell us what you’re dreaming up - we reply within a day.", tone: "bg-blush", bar: "bg-blush" };
+  return { key: "home", emoji: "👋", title: (n) => <>Hey {hi(n)}, glad you’re here!</>, line: "Have a look around - we made it pop just for you.", tone: "bg-blush", bar: "bg-blush" };
 }
 
 /** How long a greeting stays (the countdown bar; hovering pauses it). */

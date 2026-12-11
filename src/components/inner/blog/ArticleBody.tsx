@@ -1,6 +1,6 @@
 import Image from "next/image";
 import PopButton from "@/components/ui/PopButton";
-import { slugify, type Block } from "@/lib/pages/blog";
+import { slugify, stripTags, withHeadingIds, type Block } from "@/lib/pages/blog";
 import { toneFill } from "./tones";
 
 const dotTones = ["bg-blush", "bg-lagoon", "bg-sunbeam", "bg-grape"];
@@ -14,6 +14,38 @@ const pText =
   "font-copy text-[clamp(1.0625rem,1.146vw,1.375rem)] leading-[1.73] font-light text-ink";
 const itemText =
   "font-copy text-[clamp(1.0625rem,1.146vw,1.375rem)] leading-[1.64] font-medium text-ink";
+
+/** Links and formatting inside CMS rich text (the HTML is cleaned by the CMS API). */
+const inlineRich =
+  "[&_a]:font-medium [&_a]:text-blush-deep [&_a]:underline [&_a]:decoration-[0.08em] [&_a]:underline-offset-[0.2em] [&_a:hover]:text-grape [&_strong]:font-semibold [&_b]:font-semibold [&_em]:italic [&_u]:underline";
+
+/** True when CMS text carries markup (otherwise it renders as plain text, as before). */
+const hasHtml = (text: string) => /<[a-z][^>]*>/i.test(text);
+
+/** Plain text as-is, or the CMS's cleaned inline HTML. */
+function Rich({ text, className, as: Tag = "span" }: { text: string; className: string; as?: "p" | "span" }) {
+  return hasHtml(text) ? (
+    <Tag className={`${className} ${inlineRich}`} dangerouslySetInnerHTML={{ __html: text }} />
+  ) : (
+    <Tag className={className}>{text}</Tag>
+  );
+}
+
+/** A rich-text block: paragraphs, h2/h3 headings, lists and quotes in the article's styles. */
+const richBlock = [
+  "flex flex-col gap-[clamp(1.25rem,1.67vw,2rem)]",
+  "[&_p]:font-copy [&_p]:text-[clamp(1.0625rem,1.146vw,1.375rem)] [&_p]:leading-[1.73] [&_p]:font-light [&_p]:text-ink",
+  "[&_h2]:mt-[clamp(1.25rem,1.25vw,1.5rem)] [&_h2]:scroll-mt-8 [&_h2]:font-display [&_h2]:text-[clamp(1.5rem,2.1875vw,2.625rem)] [&_h2]:leading-[1.24] [&_h2]:text-grape [&_h2]:uppercase",
+  "[&_h3]:mt-2 [&_h3]:font-haas [&_h3]:text-[clamp(1.25rem,1.46vw,1.75rem)] [&_h3]:leading-[1.3] [&_h3]:text-ink",
+  "[&_h4]:font-haas [&_h4]:text-[clamp(1.0625rem,1.146vw,1.375rem)] [&_h4]:text-ink",
+  "[&_ul]:flex [&_ul]:list-disc [&_ul]:flex-col [&_ul]:gap-3 [&_ul]:pl-6 [&_ul]:marker:text-blush",
+  "[&_ol]:flex [&_ol]:list-decimal [&_ol]:flex-col [&_ol]:gap-3 [&_ol]:pl-6 [&_ol]:marker:font-display [&_ol]:marker:text-grape",
+  "[&_li]:pl-1 [&_li]:font-copy [&_li]:text-[clamp(1.0625rem,1.146vw,1.375rem)] [&_li]:leading-[1.64] [&_li]:font-medium [&_li]:text-ink",
+  "[&_blockquote]:border-l-8 [&_blockquote]:border-blush [&_blockquote]:pl-[clamp(1.25rem,1.875vw,2.25rem)] [&_blockquote]:font-display [&_blockquote]:text-[clamp(1.25rem,1.667vw,2rem)] [&_blockquote]:leading-[1.44] [&_blockquote]:text-blush-ink",
+  "[&_blockquote_p]:!font-display [&_blockquote_p]:!text-[clamp(1.25rem,1.667vw,2rem)] [&_blockquote_p]:!leading-[1.44] [&_blockquote_p]:!text-blush-ink",
+  "[&_hr]:border-ink/15",
+  inlineRich,
+].join(" ");
 
 /**
  * Renders a post's structured body with the Figma 336:21 article styles:
@@ -33,16 +65,20 @@ export default function ArticleBody({ blocks }: { blocks: Block[] }) {
               : "mt-[clamp(1.25rem,1.67vw,2rem)]";
         switch (b.type) {
           case "p":
+            return <Rich key={key} as="p" text={b.text} className={`${gap} ${pText}`} />;
+          case "rich":
             return (
-              <p key={key} className={`${gap} ${pText}`}>
-                {b.text}
-              </p>
+              <div
+                key={key}
+                className={`${gap} ${richBlock}`}
+                dangerouslySetInnerHTML={{ __html: withHeadingIds(b.html) }}
+              />
             );
           case "h2":
             return (
               <h2
                 key={key}
-                id={slugify(b.text)}
+                id={slugify(stripTags(b.text))}
                 className={`${gap} scroll-mt-8 font-display text-[clamp(1.5rem,2.1875vw,2.625rem)] leading-[1.24] text-grape uppercase`}
               >
                 {b.text}
@@ -75,7 +111,7 @@ export default function ArticleBody({ blocks }: { blocks: Block[] }) {
                       aria-hidden
                       className={`mt-[0.6em] size-4 shrink-0 rounded-full ${dotTones[j % 4]}`}
                     />
-                    <span className={itemText}>{item}</span>
+                    <Rich text={item} className={itemText} />
                   </li>
                 ))}
               </ul>
@@ -91,7 +127,7 @@ export default function ArticleBody({ blocks }: { blocks: Block[] }) {
                     >
                       {j + 1}
                     </span>
-                    <span className={itemText}>{item}</span>
+                    <Rich text={item} className={itemText} />
                   </li>
                 ))}
               </ol>

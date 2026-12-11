@@ -20,7 +20,7 @@ export const WEB_COPY = {
     codeVibe: "funky",
     codeComment: "// lighthouse: 98 · a11y: 100 · seo: 100 ✨",
     url: "🔒 yourbrand.com",
-    browserAlt: "The Elevate website — “Drop your design” — on a laptop and phone",
+    browserAlt: "The Elevate website - “Drop your design” - on a laptop and phone",
     description: "A code editor writing the Pixel Popers hero component next to a browser preview of the finished site",
   },
   scores: {
@@ -33,7 +33,7 @@ export const WEB_COPY = {
       { score: "100", label: "Best practices" },
       { score: "100", label: "SEO" },
     ],
-    note: "Measured with Lighthouse on every release — not just launch day.",
+    note: "Measured with Lighthouse on every release - not just launch day.",
   },
   stack: {
     keyboardLabel: "Our tech stack",
@@ -50,7 +50,7 @@ export const WEB_COPY = {
     heading: "Push to\nproduction\nin minutes",
     text: "",
     pipeline: [{ step: "Commit" }, { step: "Build" }, { step: "Test" }, { step: "Deploy" }],
-    terminalTitle: "zsh — deploy",
+    terminalTitle: "zsh - deploy",
     terminal: [
       { line: "$ git push origin main" },
       { line: "→ Building yourbrand.com…" },
@@ -87,7 +87,7 @@ export const WEB_COPY = {
   },
   launch: {
     heading: "Nothing\nleft to\nchance",
-    text: "Every launch runs through the same 40-point checklist — security, SEO, speed, accessibility and tracking — so day one is a celebration, not a fire drill.",
+    text: "Every launch runs through the same 40-point checklist - security, SEO, speed, accessibility and tracking - so day one is a celebration, not a fire drill.",
     note: "+ 3 months of free care after launch",
     sticker: "Ready\nto\nship",
     checklistTitle: "Launch checklist",

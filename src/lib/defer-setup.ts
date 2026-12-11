@@ -17,7 +17,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
   clicks or presses a key), or straight away when the page opens already
   scrolled (a reload part-way down, a #hash link). These sections sit
   several screens below the fold and nothing pins, so set-up order doesn't
-  shift layout, and they're ready long before they're reached — but none
+  shift layout, and they're ready long before they're reached - but none
   of their work lands on load, where it cost a phone half a second of
   blocked main thread.
 
@@ -27,7 +27,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
   when its effect is cleaned up (unmounted, or React re-running the effect)
   must not run. Run anyway, it built a second set of timelines over the
   first, whose `from` tweens recorded the first set's hidden start states as
-  their end states — content that never appeared. (useGSAP keeps one context
+  their end states - content that never appeared. (useGSAP keeps one context
   across re-runs, so the context's own reverted flag can't tell.)
 */
 

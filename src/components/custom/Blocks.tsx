@@ -47,7 +47,7 @@ import { workTestimonials } from "@/lib/pages/work";
 
 /*
   Pages built in the CMS (Pages → New page) are a list of sections copied
-  from the site's other pages — "About → Values", "Services → FAQ", … — each
+  from the site's other pages - "About → Values", "Services → FAQ", … - each
   with its own editable copy. A block's `type` names the section it was
   copied from ("about:values"); it renders with that section's own component
   and that page's own scroll motion, so it looks and moves exactly like the

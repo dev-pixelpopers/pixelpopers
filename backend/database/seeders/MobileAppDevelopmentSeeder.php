@@ -36,7 +36,7 @@ class MobileAppDevelopmentSeeder extends Seeder
     private function seedService(): void
     {
         if (Service::where('slug', self::SLUG)->exists()) {
-            $this->command?->info('Mobile App Development already exists — left as it is.');
+            $this->command?->info('Mobile App Development already exists - left as it is.');
 
             return;
         }
@@ -57,7 +57,7 @@ class MobileAppDevelopmentSeeder extends Seeder
     {
         $section = Page::where('slug', 'services')->first()?->sections()->where('key', 'rows')->first();
         if (! $section) {
-            $this->command?->warn('No Services page "rows" section found — run the main DatabaseSeeder first to list the service there.');
+            $this->command?->warn('No Services page "rows" section found - run the main DatabaseSeeder first to list the service there.');
 
             return;
         }
@@ -101,18 +101,18 @@ class MobileAppDevelopmentSeeder extends Seeder
             'accent' => 'grape',
             'hero_lines' => ['MOBILE APPS', 'PEOPLE', 'KEEP OPENING'],
             'hero_subheading' => 'Mobile app development for iOS, Android and cross-platform',
-            'hero_intro' => 'Native and cross-platform apps for iPhone and Android — planned, designed, built, launched on the stores and looked after long after launch day.',
+            'hero_intro' => 'Native and cross-platform apps for iPhone and Android - planned, designed, built, launched on the stores and looked after long after launch day.',
             'hero_cta' => 'Start your app',
-            'meta_title' => 'Mobile App Development — iOS, Android & Flutter Apps',
+            'meta_title' => 'Mobile App Development - iOS, Android & Flutter Apps',
             'meta_description' => 'Pixel Popers builds mobile apps people love: native iOS and Android, Flutter and React Native, app UI/UX design, backend and APIs, MVPs and App Store launch.',
 
             'overview' => [
                 'eyebrow' => 'THE FULL STORY',
                 'heading' => 'AN APP LIVES IN THEIR POCKET',
                 'paragraphs' => [
-                    'A website waits to be visited. An app sits on someone’s home screen, a thumb’s reach away, between their messages and their music. That is a privileged spot — and people are quick to delete anything that wastes it. Mobile app development is how we make sure your app earns its place: fast to open, obvious to use and genuinely useful every time it is tapped.',
+                    'A website waits to be visited. An app sits on someone’s home screen, a thumb’s reach away, between their messages and their music. That is a privileged spot - and people are quick to delete anything that wastes it. Mobile app development is how we make sure your app earns its place: fast to open, obvious to use and genuinely useful every time it is tapped.',
                     'At Pixel Popers we build apps the way we build brands: strategy first. Before anyone writes code, we work out who the app is for, the one job it must do brilliantly and the features that can wait for version two. That scoping turns a big idea into a clear plan with a timeline and a fixed budget, so you know exactly what you are getting before the build begins.',
-                    'Then our designers and developers work as one team. We design the journeys and screens, test them as clickable prototypes, and build them as native iOS and Android apps or one cross-platform app in Flutter or React Native — whichever suits your audience, budget and plans. Behind the screens we build what makes an app work in the real world: secure sign-in, payments, push notifications, offline sync, an admin panel your team can run, and the APIs that connect it all.',
+                    'Then our designers and developers work as one team. We design the journeys and screens, test them as clickable prototypes, and build them as native iOS and Android apps or one cross-platform app in Flutter or React Native - whichever suits your audience, budget and plans. Behind the screens we build what makes an app work in the real world: secure sign-in, payments, push notifications, offline sync, an admin panel your team can run, and the APIs that connect it all.',
                     'Every two weeks you get a new build on your own phone, so you see real progress rather than status reports. We test on real devices, run a beta with your first users, handle App Store and Google Play submission, and keep watching crash reports and reviews after launch. Whether you are a start-up proving an idea with an MVP, a business putting its services in customers’ pockets or a team replacing an app that has fallen behind, we build apps people keep opening.',
                 ],
             ],
@@ -152,7 +152,7 @@ class MobileAppDevelopmentSeeder extends Seeder
             'why_us' => [
                 'heading' => 'WHY TEAMS BUILD APPS WITH US',
                 'paragraphs' => [
-                    'Our designers and developers sit on the same team, so the details that make an app feel great — the smooth animations, the clear buttons, the satisfying little moments — make it all the way from the prototype into the stores.',
+                    'Our designers and developers sit on the same team, so the details that make an app feel great - the smooth animations, the clear buttons, the satisfying little moments - make it all the way from the prototype into the stores.',
                     'You see progress, not promises: a new build on your phone every two weeks, a shared channel with the people actually building your app, and honest advice about what to build now and what can wait.',
                     'And the app is yours. You own the code, the store accounts and the backend from day one, with documentation that lets any developer pick it up.',
                 ],
@@ -195,12 +195,12 @@ class MobileAppDevelopmentSeeder extends Seeder
                 ['q' => 'How much does it cost to build a mobile app?', 'a' => 'It depends on the features, the number of screens, the platforms and the integrations. Our MVP apps start from $6,000, full products from $15,000 and custom platforms from $30,000. After a free scoping call we give you a fixed price, so there are no surprises.'],
                 ['q' => 'How long does mobile app development take?', 'a' => 'A focused MVP usually takes 8–12 weeks from kick-off to store submission, and a full product 3–6 months. You get a working build on your phone every two weeks along the way, so you can see and test progress as it happens.'],
                 ['q' => 'Should we build a native or a cross-platform app?', 'a' => 'Cross-platform (Flutter or React Native) suits most business apps: one codebase, faster delivery and lower maintenance. Native iOS and Android apps make sense when the app relies heavily on the camera, graphics, hardware or the newest platform features. We recommend the right option during discovery.'],
-                ['q' => 'Flutter or React Native — which do you use?', 'a' => 'Both. Flutter is great for pixel-perfect custom designs and smooth animation; React Native is a strong fit when your team already works in JavaScript or shares code with a website. We pick based on your design, team and long-term plans, not habit.'],
+                ['q' => 'Flutter or React Native - which do you use?', 'a' => 'Both. Flutter is great for pixel-perfect custom designs and smooth animation; React Native is a strong fit when your team already works in JavaScript or shares code with a website. We pick based on your design, team and long-term plans, not habit.'],
                 ['q' => 'Do you publish the app on the App Store and Google Play?', 'a' => 'Yes. We prepare the store listings, screenshots and privacy details, submit the app and handle any questions from Apple or Google during review. The app is published under your own developer accounts, so you stay in control.'],
                 ['q' => 'Do you build the backend and admin panel too?', 'a' => 'Yes. We build the APIs, database, sign-in, payments and an admin panel for your team, or connect the app to the systems you already use, such as your website, CRM or ERP.'],
                 ['q' => 'What support do you offer after launch?', 'a' => 'We offer monthly care plans covering OS and library updates, crash monitoring, bug fixes, store policy changes and a bank of hours for new features, so your app keeps working well as phones and platforms change.'],
                 ['q' => 'Who owns the app and its code?', 'a' => 'You do. You own the source code, designs, store listings and backend from day one, and we are happy to sign an NDA before we hear your idea.'],
-                ['q' => 'Can you take over or rebuild our existing app?', 'a' => 'Yes. We start with an audit of the code, performance and reviews, then recommend whether to improve the current app step by step or rebuild it — always keeping your users, ratings and data safe during the move.'],
+                ['q' => 'Can you take over or rebuild our existing app?', 'a' => 'Yes. We start with an audit of the code, performance and reviews, then recommend whether to improve the current app step by step or rebuild it - always keeping your users, ratings and data safe during the move.'],
             ],
 
             'cta_heading' => 'MOBILE APPS',

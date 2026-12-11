@@ -12,10 +12,10 @@ class MotionGraphicSections
     use BuildsPageSectionsFromDefaults;
 
     public const SECTIONS = [
-        'hero' => 'Hero — video player & film strip',
-        'timeline' => 'The timeline — keyframes',
+        'hero' => 'Hero - video player & film strip',
+        'timeline' => 'The timeline - keyframes',
         'easing' => 'Easing curves',
-        'storyboard' => 'Storyboard — six panels',
+        'storyboard' => 'Storyboard - six panels',
         'reels' => 'Social reels',
         'formats' => 'Every format',
     ];
@@ -68,7 +68,7 @@ class MotionGraphicSections
         'timeline' => [
             'eyebrow' => 'The timeline',
             'heading' => 'Keyframes with character',
-            'text' => 'Every move has a reason: weight, timing and a little bounce — choreographed frame by frame.',
+            'text' => 'Every move has a reason: weight, timing and a little bounce - choreographed frame by frame.',
             'description' => 'Animation timeline over five seconds: the logo drops and squashes, the headline types on, the background gradient loops, sparkles burst twice and a sound waveform runs underneath.',
             'lanes' => [
                 [

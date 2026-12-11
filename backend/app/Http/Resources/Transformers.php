@@ -223,11 +223,42 @@ class Transformers
         }
 
         return $card + [
-            'body' => $p->body ?? [],
+            'body' => self::postBody($p->body ?? []),
             'comments' => $p->approvedComments->map(fn (Comment $c) => self::comment($c))->all(),
             'authorBio' => $p->author ? ['short' => $p->author->bio_short, 'long' => $p->author->bio_long, 'avatar' => $p->author->avatar] : null,
             'seo' => ['title' => $p->seo_title, 'ogImage' => $p->og_image],
             'updatedAt' => $p->updated_at?->toIso8601String(),
         ];
+    }
+
+    /**
+     * Article blocks as the website renders them, with any rich text (from the
+     * editor or a Word import) cleaned down to simple, safe formatting.
+     *
+     * @param  array<int, array<string, mixed>>  $blocks
+     * @return array<int, array<string, mixed>>
+     */
+    private static function postBody(array $blocks): array
+    {
+        return array_values(array_filter(array_map(function ($block) {
+            if (! is_array($block)) {
+                return null;
+            }
+            $type = $block['type'] ?? 'p';
+            if (in_array($type, ['p', 'h2', 'quote'], true) && isset($block['text'])) {
+                $block['text'] = $type === 'p' ? \App\Support\RichText::inline($block['text']) : trim(strip_tags((string) $block['text']));
+            }
+            if ($type === 'rich') {
+                $block['html'] = \App\Support\RichText::block($block['html'] ?? '');
+                if ($block['html'] === '') {
+                    return null;
+                }
+            }
+            if (in_array($type, ['list', 'steps'], true) && is_array($block['items'] ?? null)) {
+                $block['items'] = array_values(array_map(fn ($item) => \App\Support\RichText::inline(is_string($item) ? $item : (string) ($item['value'] ?? '')), $block['items']));
+            }
+
+            return $block;
+        }, $blocks)));
     }
 }

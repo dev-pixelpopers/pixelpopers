@@ -18,7 +18,7 @@ export const SERVICE_HEADINGS = {
   packages: {
     eyebrow: "Pick your pop",
     heading: "Packages",
-    note: "Prices are starting points — every project gets a fixed quote after a free 30-minute call.",
+    note: "Prices are starting points - every project gets a fixed quote after a free 30-minute call.",
     button: "Get a quote",
     popular: "Most popular",
     price: "Price",
@@ -29,7 +29,7 @@ export const SERVICE_HEADINGS = {
   cta: {
     eyebrow: "Ready to pop?",
     lead: "Let's talk",
-    text: "Tell us where you are and where you want to be — we reply within a day with next steps.",
+    text: "Tell us where you are and where you want to be - we reply within a day with next steps.",
   },
 };
 
