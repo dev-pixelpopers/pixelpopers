@@ -18,7 +18,10 @@ class RichText
     private const INLINE = ['a', 'strong', 'b', 'em', 'i', 'u', 's', 'br', 'code', 'sup', 'sub', 'mark'];
 
     /** Extra tags allowed in a full rich-text block. */
-    private const BLOCK = ['p', 'h2', 'h3', 'h4', 'ul', 'ol', 'li', 'blockquote', 'hr'];
+    private const BLOCK = ['p', 'h2', 'h3', 'h4', 'ul', 'ol', 'li', 'blockquote', 'hr', 'table', 'thead', 'tbody', 'tfoot', 'tr', 'th', 'td', 'caption'];
+
+    /** Table-cell attributes worth keeping (whole numbers only). */
+    private const CELL_SPANS = ['colspan', 'rowspan'];
 
     /** Whether a string holds any markup at all (plain text is returned as is). */
     public static function isHtml(?string $text): bool
@@ -123,8 +126,20 @@ class RichText
                 continue;
             }
             $href = $tag === 'a' ? self::safeHref($child->getAttribute('href')) : null;
+            $spans = [];
+            if ($tag === 'th' || $tag === 'td') {
+                foreach (self::CELL_SPANS as $name) {
+                    $value = (int) $child->getAttribute($name);
+                    if ($value > 1 && $value <= 50) {
+                        $spans[$name] = (string) $value;
+                    }
+                }
+            }
             foreach (iterator_to_array($child->attributes) as $attribute) {
                 $child->removeAttribute($attribute->nodeName);
+            }
+            foreach ($spans as $name => $value) {
+                $child->setAttribute($name, $value);
             }
             if ($tag === 'a') {
                 if ($href === null) {

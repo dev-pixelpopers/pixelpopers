@@ -44,8 +44,21 @@ const richBlock = [
   "[&_blockquote]:border-l-8 [&_blockquote]:border-blush [&_blockquote]:pl-[clamp(1.25rem,1.875vw,2.25rem)] [&_blockquote]:font-display [&_blockquote]:text-[clamp(1.25rem,1.667vw,2rem)] [&_blockquote]:leading-[1.44] [&_blockquote]:text-blush-ink",
   "[&_blockquote_p]:!font-display [&_blockquote_p]:!text-[clamp(1.25rem,1.667vw,2rem)] [&_blockquote_p]:!leading-[1.44] [&_blockquote_p]:!text-blush-ink",
   "[&_hr]:border-ink/15",
+  // Tables (pasted from Word / Google Docs): scroll sideways on small screens.
+  "[&_.table-scroll]:-mx-1 [&_.table-scroll]:overflow-x-auto [&_.table-scroll]:px-1 [&_.table-scroll]:pb-1",
+  "[&_table]:w-full [&_table]:min-w-[32rem] [&_table]:border-separate [&_table]:border-spacing-0 [&_table]:overflow-hidden [&_table]:rounded-[clamp(1rem,1.25vw,1.5rem)] [&_table]:border [&_table]:border-ink/15",
+  "[&_caption]:caption-bottom [&_caption]:pt-3 [&_caption]:text-left [&_caption]:font-copy [&_caption]:text-micro [&_caption]:text-ink/60",
+  "[&_th]:bg-grape [&_th]:px-4 [&_th]:py-3 [&_th]:text-left [&_th]:align-bottom [&_th]:font-haas [&_th]:text-[clamp(0.9375rem,0.99vw,1.1875rem)] [&_th]:font-semibold [&_th]:text-white",
+  "[&_td]:border-t [&_td]:border-ink/10 [&_td]:px-4 [&_td]:py-3 [&_td]:align-top [&_td]:font-copy [&_td]:text-[clamp(0.9375rem,0.99vw,1.1875rem)] [&_td]:leading-[1.55] [&_td]:text-ink",
+  "[&_td+td]:border-l [&_th+th]:border-l [&_th+th]:border-white/15",
+  "[&_tbody_tr:nth-child(even)_td]:bg-ink/[0.03]",
+  "[&_th_p]:!font-[inherit] [&_th_p]:!text-[length:inherit] [&_th_p]:!leading-[inherit] [&_th_p]:!text-[color:inherit] [&_td_p]:!text-[length:inherit] [&_td_p]:!leading-[inherit]",
   inlineRich,
 ].join(" ");
+
+/** Wraps each table so a wide one scrolls inside the article instead of breaking the layout. */
+const withTableScroll = (html: string) =>
+  html.replace(/<table[\s\S]*?<\/table>/gi, (table) => `<div class="table-scroll">${table}</div>`);
 
 /**
  * Renders a post's structured body with the Figma 336:21 article styles:
@@ -71,7 +84,7 @@ export default function ArticleBody({ blocks }: { blocks: Block[] }) {
               <div
                 key={key}
                 className={`${gap} ${richBlock}`}
-                dangerouslySetInnerHTML={{ __html: withHeadingIds(b.html) }}
+                dangerouslySetInnerHTML={{ __html: withTableScroll(withHeadingIds(b.html)) }}
               />
             );
           case "h2":
@@ -159,7 +172,7 @@ export default function ArticleBody({ blocks }: { blocks: Block[] }) {
                   width={b.width}
                   height={b.height}
                   sizes="(min-width: 1920px) 880px, (min-width: 1024px) 46vw, 100vw"
-                  className="aspect-[880/500] w-full rounded-[clamp(1.25rem,1.67vw,2rem)] object-cover"
+                  className="h-auto w-full rounded-[clamp(1.25rem,1.67vw,2rem)]"
                 />
                 {b.caption ? (
                   <figcaption className="font-copy text-micro text-ink/60">
