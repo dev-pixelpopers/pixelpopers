@@ -66,7 +66,7 @@ class RichText
         if (! self::isHtml($html)) {
             $text = trim((string) $html);
 
-            return $text === '' ? '' : '<p>'.e($text).'</p>';
+            return $text === '' ? '' : '<p>' . e($text) . '</p>';
         }
 
         return self::clean((string) $html, [...self::INLINE, ...self::BLOCK]);
@@ -77,7 +77,7 @@ class RichText
     {
         $doc = new DOMDocument('1.0', 'UTF-8');
         $previous = libxml_use_internal_errors(true);
-        $doc->loadHTML('<?xml encoding="UTF-8"><div id="rt-root">'.$html.'</div>', LIBXML_HTML_NOIMPLIED | LIBXML_HTML_NODEFDTD);
+        $doc->loadHTML('<?xml encoding="UTF-8"><div id="rt-root">' . $html . '</div>', LIBXML_HTML_NOIMPLIED | LIBXML_HTML_NODEFDTD);
         libxml_clear_errors();
         libxml_use_internal_errors($previous);
 
@@ -170,7 +170,7 @@ class RichText
         }
         // "www.example.com" → https://…
         if (preg_match('#^[a-z0-9-]+(\.[a-z0-9-]+)+(/|$)#i', $href)) {
-            return 'https://'.$href;
+            return 'https://' . $href;
         }
 
         return null;
