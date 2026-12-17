@@ -77,7 +77,7 @@ class ContentCache
         }
 
         return match (true) {
-            $response->successful() => ['ok' => true, 'message' => 'Every page will be rebuilt with the latest content on its next visit.'],
+            $response->successful() => ['ok' => true, 'message' => 'Every page and the sitemap will be rebuilt with the latest content on their next visit.'],
             $response->status() === 401 => ['ok' => false, 'message' => 'The website rejected the shared secret. It must match REVALIDATE_SECRET in the website’s environment.'],
             default => ['ok' => false, 'message' => 'The website answered with an error (HTTP '.$response->status().').'],
         };

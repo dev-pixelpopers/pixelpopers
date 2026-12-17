@@ -118,6 +118,6 @@ export const config = {
   // Every page address, but not the site's own files: built assets, images,
   // API routes and the files in /public (assets, icons, fonts, favicon…).
   matcher: [
-    "/((?!_next/|api/|assets/|icons/|favicon\\.ico|icon-|apple-touch-icon|manifest\\.webmanifest|robots\\.txt|sitemap\\.xml|opengraph-image).*)",
+    "/((?!_next/|api/|assets/|icons/|favicon\\.ico|icon-|apple-touch-icon|manifest\\.webmanifest|robots\\.txt|sitemap\\.xml|llms\\.txt|opengraph-image).*)",
   ],
 };

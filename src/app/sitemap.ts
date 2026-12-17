@@ -1,15 +1,20 @@
 import type { MetadataRoute } from "next";
+import { connection } from "next/server";
 
 import { getCustomPages, getHiddenPages, getProjects, getServiceDetails, getSitemapPosts, getSite } from "@/lib/content";
 
 /**
- * Rebuilt at most once a minute (and straight away when the CMS saves, via
- * /api/revalidate), so a new or renamed post shows up here quickly.
+ * /sitemap.xml — every page, including each service, case study and post (from the CMS when connected).
+ *
+ * Built on every request (`connection()`) rather than prerendered. As a
+ * prerendered (ISR) file, Vercel kept serving the copy made at deploy time and
+ * never regenerated it, so new posts and pages only appeared after a redeploy.
+ * The CMS calls behind it keep their own cache (5 minutes, tag "cms"), so this
+ * stays cheap, and every CMS save or the admin's "Refresh website" button (via
+ * /api/revalidate) clears that cache: the next crawl sees the change at once.
  */
-export const revalidate = 60;
-
-/** /sitemap.xml — every page, including each service, case study and post (from the CMS when connected). */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  await connection();
   const [site, services, projects, posts, hidden, custom] = await Promise.all([getSite(), getServiceDetails(), getProjects(), getSitemapPosts(), getHiddenPages(), getCustomPages()]);
   const base = site.site_url.replace(/\/$/, "");
   const now = new Date();

@@ -488,9 +488,10 @@ export const getPosts = cache(async () => (await collection<Post[]>("/posts", bl
 
 /**
  * The posts for /sitemap.xml. Like getPosts, but when the CMS is configured
- * and doesn't answer while the live site regenerates the sitemap, it throws
- * instead of falling back to the built-in posts — so Next keeps serving the
- * last good sitemap rather than one listing the old built-in slugs.
+ * and doesn't answer on the live site, it throws instead of falling back to
+ * the built-in posts — crawlers get an error and retry later rather than a
+ * sitemap listing the old built-in slugs. (Rare: the cached CMS response is
+ * normally served while a fresh one is fetched.)
  */
 export const getSitemapPosts = cache(async (): Promise<Post[]> => {
   const res = await fromCms<Post[]>("/posts");
